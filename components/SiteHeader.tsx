@@ -46,6 +46,7 @@ const PORTFOLIO_SHORTCUTS = [
 
 const LIVE_PLATFORMS = [
   { label: "HOA-hub.cloud", href: "https://www.hoa-hub.cloud/", status: "Beta" },
+  { label: "Kingfisher", href: "https://kingfisher.ibislabs.cloud", status: "Live" },
   { label: "Thoth's Notebook", href: "https://thoths-notebook.ibislabs.cloud", status: "Live" },
   { label: "Trainer Notebook Pro", href: "https://trainer-notebook-pro.ibislabs.cloud", status: "Live" },
 ];

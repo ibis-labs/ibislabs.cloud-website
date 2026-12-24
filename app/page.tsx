@@ -69,20 +69,22 @@ export default function Home() {
         <h3 className="text-center text-gray-200 mb-8 uppercase tracking-widest text-lg md:text-xl">Current Product Lineup</h3>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Card 1 */}
-          <div className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] transition-all duration-200">
-            <div className="flex justify-between items-start mb-4">
-              <div className="flex items-center gap-3">
-                <Image src="/HOA-hub-icon-512x512.png" alt="HOA-hub logo" width={36} height={36} className="rounded" />
-                <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">HOA-hub.cloud</h4>
+          {/* Card 1: HOA-hub.cloud */}
+          <div className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div className="flex justify-between items-start mb-4">
+                <div className="flex items-center gap-3">
+                  <Image src="/HOA-hub-icon-512x512.png" alt="HOA-hub logo" width={36} height={36} className="rounded" />
+                  <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">HOA-hub.cloud</h4>
+                </div>
+                <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live in Beta</span>
               </div>
-              <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live in Beta</span>
-            </div>
-            <p className="text-gray-400 text-sm">
-              Facilitating transparent and accountable community management.
-            </p>
-            <div className="mt-3 border border-cyber-cyan/30 bg-cyber-cyan/5 rounded px-3 py-2 text-xs text-cyber-cyan">
-              <span className="font-bold">Get started for free!</span> We&apos;re looking for 5 small to medium HOAs based in Washington State to join our beta program.
+              <p className="text-gray-400 text-sm">
+                Facilitating transparent and accountable community management.
+              </p>
+              <div className="mt-3 border border-cyber-cyan/30 bg-cyber-cyan/5 rounded px-3 py-2 text-xs text-cyber-cyan">
+                <span className="font-bold">Get started for free!</span> We&apos;re looking for 5 small to medium HOAs based in Washington State to join our beta program.
+              </div>
             </div>
             <div className="mt-4 flex items-center justify-between gap-2 text-xs">
               <a
@@ -103,36 +105,73 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Card 2 */}
-          <a href="https://thoths-notebook.ibislabs.cloud" target="_blank" rel="noopener noreferrer" className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] active:scale-[0.97] transition-all duration-200 block">
-            <div className="flex justify-between items-start mb-4">
-              <div className="flex items-center gap-3">
-                <Image src="/thoth-icon-192x192.png" alt="Thoth's Notebook logo" width={36} height={36} className="rounded" />
-                <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">Thoth's Notebook</h4>
+          {/* Card 2: Kingfisher */}
+          <div className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div className="flex justify-between items-start mb-4">
+                <div className="flex items-center gap-3">
+                  <Image src="/kingfisher-icon-192.png" alt="Kingfisher logo" width={36} height={36} className="rounded" />
+                  <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">Kingfisher</h4>
+                </div>
+                <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live</span>
               </div>
-              <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live</span>
+              <p className="text-gray-400 text-sm">
+                Lean, audit-ready double-entry accounting for HOAs, small businesses, and nonprofits — all the accounting you need, and none of what you don&apos;t. Guided 12-month budgeting, bank reconciliation &amp; Audit Vault packets, printable board financial reports, and seamless QuickBooks migration.
+              </p>
             </div>
-            <p className="text-gray-400 text-sm">
-              Cyber-Egyptian productivity suite: Tasks, daily recurring rituals, secure notes, E2E encrypted messaging, and complete workout system.
-            </p>
+            <div className="mt-4 flex items-center justify-between gap-2 text-xs">
+              <a
+                href="mailto:pete@ibislabs.cloud?subject=Kingfisher%20Demo%20Request&body=Hi%20Pete%2C%0A%0AI%27d%20like%20to%20schedule%20a%20demo%20for%20Kingfisher.%0A%0A---%20My%20Information%20---%0AName%3A%20%0APhone%3A%20%0AEmail%3A%20%0A%0APreferred%20Contact%20Method%20(mark%20one)%3A%0A%5B%20%5D%20Call%20%20%5B%20%5D%20Text%20%20%5B%20%5D%20Email%0A%0A---%20Preferred%20Demo%20Time%20---%0ADate%3A%20%0ATime%3A%20%0ATime%20Zone%3A%20%0A%0AAdditional%20notes%3A%0A"
+                className="text-cyber-cyan/70 hover:text-cyber-cyan border border-cyber-cyan/40 hover:border-cyber-cyan px-2 py-1 rounded tracking-wider uppercase transition-colors"
+              >
+                Schedule a Demo
+              </a>
+              <a
+                href="https://kingfisher.ibislabs.cloud"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1 text-cyber-cyan hover:drop-shadow-[0_0_6px_rgba(0,255,255,0.9)] transition-all"
+              >
+                <span className="tracking-wider uppercase">Visit</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          {/* Card 3: Thoth's Notebook */}
+          <a href="https://thoths-notebook.ibislabs.cloud" target="_blank" rel="noopener noreferrer" className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] active:scale-[0.97] transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div className="flex justify-between items-start mb-4">
+                <div className="flex items-center gap-3">
+                  <Image src="/thoth-icon-192x192.png" alt="Thoth's Notebook logo" width={36} height={36} className="rounded" />
+                  <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">Thoth&apos;s Notebook</h4>
+                </div>
+                <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live</span>
+              </div>
+              <p className="text-gray-400 text-sm">
+                Cyber-Egyptian productivity suite: Tasks, daily recurring rituals, secure notes, E2E encrypted messaging, and complete workout system.
+              </p>
+            </div>
             <div className="mt-4 flex items-center justify-end gap-1 text-xs text-cyber-cyan group-hover:drop-shadow-[0_0_6px_rgba(0,255,255,0.9)] transition-all">
               <span className="tracking-wider uppercase">Visit</span>
               <span>↗</span>
             </div>
           </a>
 
-          {/* Card 3 */}
-          <div className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] transition-all duration-200">
-            <div className="flex justify-between items-start mb-4">
-              <div className="flex items-center gap-3">
-                <Image src="/trainer-notebook-pro-icon-512.png" alt="Trainer Notebook Pro logo" width={36} height={36} className="rounded bg-white p-0.5" />
-                <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">Trainer Notebook Pro</h4>
+          {/* Card 4: Trainer Notebook Pro */}
+          <div className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div className="flex justify-between items-start mb-4">
+                <div className="flex items-center gap-3">
+                  <Image src="/trainer-notebook-pro-icon-512.png" alt="Trainer Notebook Pro logo" width={36} height={36} className="rounded bg-white p-0.5" />
+                  <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">Trainer Notebook Pro</h4>
+                </div>
+                <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live</span>
               </div>
-              <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live</span>
+              <p className="text-gray-400 text-sm">
+                Zero-knowledge architecture fitness platform for trainers and their clients, as well as individual athletes and their friends — program workouts, log sessions, and track progress.
+              </p>
             </div>
-            <p className="text-gray-400 text-sm">
-              Zero-knowledge architecture fitness platform for trainers and their clients, as well as individual athletes and their friends — program workouts, log sessions, and track progress.
-            </p>
             <div className="mt-4 flex items-center justify-between gap-2 text-xs">
               <a
                 href="mailto:pete@ibislabs.cloud?subject=Trainer%20Notebook%20Pro%20Demo%20Request&body=Hi%20Pete%2C%0A%0AI%27d%20like%20to%20schedule%20a%20demo%20for%20Trainer%20Notebook%20Pro.%0A%0A---%20My%20Information%20---%0AName%3A%20%0APhone%3A%20%0AEmail%3A%20%0A%0APreferred%20Contact%20Method%20(mark%20one)%3A%0A%5B%20%5D%20Call%20%20%5B%20%5D%20Text%20%20%5B%20%5D%20Email%0A%0A---%20Preferred%20Demo%20Time%20---%0ADate%3A%20%0ATime%3A%20%0ATime%20Zone%3A%20%0A%0AAdditional%20notes%3A%0A"
@@ -152,19 +191,19 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Card 4 */}
-          <Link href="/shop" className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] active:scale-[0.97] transition-all duration-200 block">
+          {/* Card 5: Studio Merch & E-commerce Showcase */}
+          <Link href="/shop" className="md:col-span-2 group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] active:scale-[0.99] transition-all duration-200 block">
             <div className="flex justify-between items-start mb-4">
               <div className="flex items-center gap-3">
                 <div className="w-9 h-9 rounded bg-cyber-cyan/20 border border-cyber-cyan flex items-center justify-center text-cyber-cyan font-bold text-sm">
                   ⚡
                 </div>
-                <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">Studio Merch & E-commerce</h4>
+                <h4 className="text-xl text-white group-hover:text-cyber-cyan transition-colors">Studio Merch &amp; E-commerce</h4>
               </div>
               <span className="text-xs border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded">Live Demo</span>
             </div>
             <p className="text-gray-400 text-sm">
-              Headless e-commerce architecture showcase featuring real-time switching between Shopify Direct and Fourthwall Automated fulfillment engines.
+              Headless e-commerce architecture showcase featuring real-time switching between Shopify Direct, Fourthwall Automated, and Stripe Checkout fulfillment engines.
             </p>
             <div className="mt-4 flex items-center justify-end gap-1 text-xs text-cyber-cyan group-hover:drop-shadow-[0_0_6px_rgba(0,255,255,0.9)] transition-all">
               <span className="tracking-wider uppercase font-mono">Explore Showcase</span>

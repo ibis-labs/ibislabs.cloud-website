@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This is the official **Ibis Labs LLC** (`ibislabs.cloud`) Next.js web application. See [ROADMAP.md](./ROADMAP.md) for the current platform snapshot and active worklist.
 
 ## Getting Started
 
