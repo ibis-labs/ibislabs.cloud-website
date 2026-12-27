@@ -11,7 +11,8 @@
   --color-foreground: var(--foreground);
   --color-cyber-cyan: var(--cyber-cyan);
 
-  --font-sans: var(--font-orbitron);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-orbitron), ui-sans-serif, system-ui, sans-serif;
 
   --animation-pulse-glow: pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
@@ -32,6 +33,14 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
   overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
 }
 
 /* Custom Scrollbar for that Cyberpunk feel */

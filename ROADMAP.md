@@ -23,15 +23,15 @@
 - [x] Hidden knock-gated internal operations countdown tracker (`/ops/iris-countdown`, triple-knock on Kingfisher menu item).
 
 ### P0 — Commercialization & Conversion Readiness (HOA-hub.cloud & Kingfisher Launch)
-- [ ] **Typography Pairing for Buyer Readability:** Keep `Orbitron` strictly for headings/badges (`--font-display`) and pair a clean sans-serif body font (`Inter` or `Geist`) for paragraphs, product cards, and legal policies so HOA board directors, treasurers, CPAs, and escrow officers can scan effortlessly.
-- [ ] **Expand HOA-hub.cloud Value Proposition & "Operations Suite" Pairing:** Replace the 7-word HOA-hub blurb on `/` with concrete buyer outcomes (Washington WUCIOA / RCW 64.90 readiness, Resale Certificates, time-boxed Realtor/Escrow portals, Private Unit Dossiers, HH-SIG e-signatures) and highlight how **HOA-hub + Kingfisher** work together.
-- [ ] **Hero Copy & Above-the-Fold CTA Upgrade:** Shift hero messaging from dev-agency technical phrasing ("progressive web applications on Firebase") to customer outcomes ("Governance, accounting, and zero-knowledge software for community associations and small organizations") with direct `Explore Platforms` and `Book a Demo` CTAs.
-- [ ] **Frictionless Demo Booking & Lead Capture:** Replace raw `mailto:` demo buttons (which fail silently when visitors lack a configured desktop mail handler) with an on-site Demo Request modal/form (or embedded Cal.com / Google Calendar booking link).
-- [ ] **Separate Commercial Apps from Architecture Demos:** Move `Studio Merch & E-commerce (Live Demo)` out of `Current Product Lineup` into an `Engineering & Design Showcases` tier alongside the Vector Portfolio so prospective HOA/accounting buyers see only real commercial SaaS products in the primary lineup.
+- [x] **Typography Pairing for Buyer Readability:** Keep `Orbitron` strictly for headings/badges (`--font-display`) and pair `Inter` (`--font-sans`) for paragraphs, product cards, and legal policies.
+- [x] **Expand HOA-hub.cloud Value Proposition & "Operations Suite" Pairing:** Upgraded homepage HOA-hub copy with WUCIOA / RCW 64.90 readiness, Resale Certificates, time-boxed Realtor/Escrow portals, Private Unit Dossiers, HH-SIG seals, and Kingfisher publishing.
+- [x] **Hero Copy & Above-the-Fold CTA Upgrade:** Shifted hero messaging to customer outcomes with direct `Explore Platforms` and `Book a Walkthrough` CTAs, plus a fiduciary trust strip.
+- [x] **Separate Commercial Apps from Architecture Demos:** Moved `Headless E-Commerce Sandbox` (`/shop`) out of `Cloud Software Lineup` into `Engineering & Design Showcases` alongside `/portfolio`.
+- [ ] **Frictionless Demo Booking & Lead Capture:** Replace raw `mailto:` demo buttons with chosen booking/form flow (Google Calendar Appointment Schedule, Cal.com embed, or on-site Next.js inquiry modal).
 
 ### P1 — Product Marketing Pages, Pricing & SEO Discovery
-- [ ] **Dedicated `/hoa-hub` & `/kingfisher` Product Pages:** Feature tours, screenshots, security/isolation architecture callouts, QuickBooks Desktop/Online migration highlights, and transparent unit-tier pricing / beta onboarding FAQs.
-- [ ] **SEO Metadata, OpenGraph & JSON-LD Schema:** Update `app/layout.tsx` and `app/opengraph-image.tsx` descriptions to explicitly name HOA-hub.cloud, Kingfisher, HOA governance, and small-organization accounting; add `Organization` and `SoftwareApplication` JSON-LD structured data.
+- [x] **Dedicated `/hoa-hub` & `/kingfisher` Product Pages:** Shipped initial `/hoa-hub` and `/kingfisher` overview & pricing/onboarding pages, wired into `SiteHeader` and `sitemap.ts`; expand next with product screenshots and interactive tour callouts.
+- [ ] **SEO OpenGraph Image & JSON-LD Schema:** Update `app/opengraph-image.tsx` subtitle and add `Organization` + `SoftwareApplication` JSON-LD structured data on `/`, `/hoa-hub`, and `/kingfisher`.
 - [ ] **Canonical Host Alignment:** Standardize `https://www.ibislabs.cloud` vs `https://ibislabs.cloud` across `metadataBase`, `sitemap.ts`, `robots.ts`, and legal canonical tags.
 - [ ] **Trust & Fiduciary Assurance Strip:** Add a concise trust bar on `/` highlighting Google Cloud SOC 2 Type II / ISO 27001 infrastructure, SHA-256 document sealing, zero ad-tracking, and Washington State LLC stewardship.
 
