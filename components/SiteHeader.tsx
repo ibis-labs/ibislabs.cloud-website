@@ -18,31 +18,37 @@ const PRIMARY_NAV: NavItem[] = [
   {
     label: "Main Terminal",
     href: "/",
-    desc: "Digital Stewardship, Core Values & Product Lineup",
+    desc: "Digital Stewardship, Core Values & Software Lineup",
+  },
+  {
+    label: "HOA-hub.cloud",
+    href: "/hoa-hub",
+    desc: "Calm HOA Governance, WUCIOA Disclosures & WA Founding Beta",
+    badge: "Beta",
+  },
+  {
+    label: "Kingfisher Accounting",
+    href: "/kingfisher",
+    desc: "Lean Double-Entry Books, Annual Budgets & QuickBooks Migration",
+    badge: "Live",
   },
   {
     label: "Vector & Motion Portfolio",
     href: "/portfolio",
     desc: "Custom SVG Graphics, Khepri Scarab & Seshat Chronometer",
-    badge: "New",
   },
   {
-    label: "Studio Merch & E-Commerce",
-    href: "/shop",
-    desc: "Normalized Shopify & Fourthwall Headless Showcase",
-  },
-  {
-    label: "Contact Principal",
+    label: "Contact & Walkthroughs",
     href: "/#contact",
-    desc: "Direct Inquiries & Platform Demo Requests",
+    desc: "Direct Principal Inquiries & Platform Demo Requests",
   },
 ];
 
 const PORTFOLIO_SHORTCUTS = [
   { label: "Khepri Scarab Etch", href: "/portfolio#khepri-scarab" },
   { label: "Seshat Chronometer", href: "/portfolio#seshat-chronometer" },
-  { label: "Interactive Rituals", href: "/portfolio#interactive-rituals" },
   { label: "34-Asset Vector Vault", href: "/portfolio#vector-vault" },
+  { label: "Headless Commerce Demo", href: "/shop" },
 ];
 
 const LIVE_PLATFORMS = [
@@ -167,7 +173,7 @@ export default function SiteHeader() {
                 className="rounded-sm"
               />
             </div>
-            <div className="flex flex-col">
+            <div className="flex flex-col font-display">
               <span className="text-sm sm:text-base font-bold tracking-[0.2em] uppercase text-white group-hover:text-cyber-cyan transition-colors">
                 Ibis Labs LLC
               </span>
@@ -181,7 +187,7 @@ export default function SiteHeader() {
           <div className="flex items-center gap-3 sm:gap-6">
             <nav
               aria-label="Primary quick links"
-              className="hidden lg:flex items-center gap-6 text-xs uppercase tracking-widest"
+              className="hidden lg:flex items-center gap-6 text-xs font-display uppercase tracking-widest"
             >
               <Link
                 href="/"
@@ -194,27 +200,34 @@ export default function SiteHeader() {
                 Home
               </Link>
               <Link
+                href="/hoa-hub"
+                className={`transition-colors ${
+                  pathname?.startsWith("/hoa-hub")
+                    ? "text-cyber-cyan drop-shadow-[0_0_6px_rgba(31,170,254,0.7)]"
+                    : "text-gray-300 hover:text-cyber-cyan"
+                }`}
+              >
+                HOA-hub
+              </Link>
+              <Link
+                href="/kingfisher"
+                className={`transition-colors ${
+                  pathname?.startsWith("/kingfisher")
+                    ? "text-cyber-cyan drop-shadow-[0_0_6px_rgba(31,170,254,0.7)]"
+                    : "text-gray-300 hover:text-cyber-cyan"
+                }`}
+              >
+                Kingfisher
+              </Link>
+              <Link
                 href="/portfolio"
-                className={`inline-flex items-center gap-2 transition-colors ${
+                className={`transition-colors ${
                   pathname?.startsWith("/portfolio")
                     ? "text-cyber-cyan drop-shadow-[0_0_6px_rgba(31,170,254,0.7)]"
                     : "text-gray-300 hover:text-cyber-cyan"
                 }`}
               >
-                <span>Vector &amp; Motion</span>
-                <span className="text-[9px] border border-cyber-cyan/70 bg-cyber-cyan/10 text-cyber-cyan px-1.5 py-0.5 rounded">
-                  Portfolio
-                </span>
-              </Link>
-              <Link
-                href="/shop"
-                className={`transition-colors ${
-                  pathname?.startsWith("/shop")
-                    ? "text-cyber-cyan drop-shadow-[0_0_6px_rgba(31,170,254,0.7)]"
-                    : "text-gray-300 hover:text-cyber-cyan"
-                }`}
-              >
-                Merch Demo
+                Portfolio
               </Link>
               <Link
                 href="/#contact"
@@ -338,10 +351,10 @@ export default function SiteHeader() {
                   </div>
                 </div>
 
-                {/* Portfolio Deep-Links */}
+                {/* Portfolio & Engineering Showcases */}
                 <div>
                   <h3 className="text-[11px] font-mono uppercase tracking-[0.25em] text-cyber-cyan border-b border-gray-800 pb-2 mb-3">
-                    Portfolio Exhibits
+                    Engineering &amp; Design Showcases
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {PORTFOLIO_SHORTCUTS.map((sub) => (
