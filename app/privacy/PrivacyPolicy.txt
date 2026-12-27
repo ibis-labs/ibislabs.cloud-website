@@ -1,36 +1,57 @@
+Privacy Policy
+Effective Date: December 2026 · Version 2026.12
+Canonical URL: https://www.ibislabs.cloud/privacy
+
 Introduction
-Ibis Labs LLC is a boutique software company committed to the idea that digital tools should serve you, not exploit you. This Privacy Policy applies to ibislabs.cloud and all products offered by Ibis Labs, including HOA-hub.cloud, Trainer Notebook Pro, and Thoth's Notebook. By using our services, you entrust me with your data, and I take that responsibility seriously.
-gi 
+Ibis Labs LLC is a boutique software company committed to the idea that the digital tools we provide should serve and protect you, the customer, and your data. This Privacy Policy applies to ibislabs.cloud and all products offered by Ibis Labs LLC, including HOA-hub.cloud, Kingfisher, Trainer Notebook Pro, and Thoth's Notebook. By using our services, you entrust us with your business and personal data, and we take that responsibility seriously.
+
 Information We Collect
-I collect only what is necessary to provide the service. This includes: (a) Account Information: the name and email address you provide during registration; passwords are never stored in plaintext and are handled via secure hashing. (b) Product-Specific Data: HOA community records and financial summaries for HOA-hub; workout and session logs for Trainer Notebook Pro; and personal tasks or notes for Thoth's Notebook. (c) Usage Data: I utilize standard platform logs provided by Google Cloud and Firebase to monitor system health and feature usage. I do not create advertising profiles, track you across the web, or sell your personal information to third parties.
+Ibis Labs LLC collects only the information necessary to provide and support our services. When you correspond with us, we collect the contact details you provide, such as your name and email address. When you create accounts for our products, the following standards apply:
+
+▹ Account Information:
+Your email address is stored securely within Google Cloud/Firebase and is not accessed by Ibis Labs LLC for any purpose other than account management and user-initiated support. Passwords are never stored in plaintext and are handled exclusively through industry-standard secure hashing.
+
+▹ Product-Specific Data:
+Ibis Labs LLC does not access, mine, or monetize your application data. HOA community records, accounting ledgers and budgets (in Kingfisher), financial summaries, workout logs, session data, and personal notes are stored securely within your designated Google Cloud infrastructure, where they remain under your exclusive control.
+
+▹ Electronic Signature & Statutory Consent Attribution (HOA-hub.cloud & Kingfisher):
+When you affirmatively execute a legally binding electronic signature (such as an HH-SIG / KF-SIG cryptographic document seal, Power of Attorney acknowledgment, or statutory Electronic Notification Consent), the platform records your authenticated account identifier, UTC timestamp, SHA-256 document hash, IP address, and browser User-Agent string strictly as part of the association's or organization's immutable compliance and audit certificate under the U.S. ESIGN Act, UETA, and applicable state HOA statutes.
+
+▹ Usage Data:
+We utilize standard platform logs provided by Google Cloud, Firebase, and Vercel solely to monitor system health and feature performance. We do not create advertising profiles, track user behavior across the web, or sell personal information to third parties.
 
 Zero-Knowledge Architecture
-For Trainer Notebook Pro and Thoth’s Notebook, I utilize a zero-knowledge architecture. This means your sensitive content is encrypted on your device before it is ever sent to my servers. I do not hold the keys to this data, and I physically cannot access or read your workout content, personal notes, or private messages. Your privacy is protected by the strength of your own encryption keys.
+For Trainer Notebook Pro and Thoth's Notebook, we utilize a zero-knowledge architecture. This means your sensitive content is encrypted on your device before it is ever sent to the database hosted in the Google Cloud. Ibis Labs LLC never possesses the data and does not hold the keys to decrypt the data, and cannot access readable versions of your workout content, personal notes, or private messages. Your privacy is protected by the strength of your own encryption keys.
+
+Entity-Owned Governance & Financial Workspaces (HOA-hub.cloud & Kingfisher)
+For HOA-hub.cloud and Kingfisher, community governance documents, accounting ledgers, budgets, meeting records, and official communications belong to the community association or organization as an ongoing legal entity and must remain accessible to authorized succeeding Boards, treasurers, and statutory records inspections. Accordingly, HOA-hub.cloud and Kingfisher utilize strict multi-tenant access controls, TLS encryption in transit, and Google Cloud AES-256 encryption at rest rather than single-user zero-knowledge keys. Temporary Professional and Prospective Buyer accounts (such as real estate agents, escrow officers, CPAs, and home shoppers) are restricted to time-boxed, read-only disclosure views and are strictly segregated from private homeowner directories, personal unit dossiers, voting, and community messaging.
 
 How We Use Your Information
-Your data is used solely to deliver the services you signed up for. This includes managing your account, providing technical support, and ensuring the platform remains performant. I do not use your information for targeted advertising, and it is never shared with third parties for marketing purposes.
+Your data is used solely to deliver the services you signed up for. This includes managing your account, enforcing tenant and role permissions, providing technical support, and ensuring the platform remains performant. We do not use your information for targeted advertising, and it is never shared with third parties for marketing purposes.
 
 Third-Party Services
-Ibis Labs relies on Google Cloud and Firebase for all infrastructure, data storage, and authentication. These platforms are industry standards that provide secure, managed environments.
+Ibis Labs relies on Google Cloud and Firebase for core infrastructure, data storage, and authentication, paired with Vercel Inc. for stateless web application delivery and edge functions (such as stateless e-signature timestamping and document-bundle streaming that never persistently store user files). These platforms are industry standards that provide secure, managed environments.
 
 To ensure application stability and rapidly identify software bugs, we also utilize Sentry (Functional Software, Inc.) to collect anonymous diagnostic and error telemetry data.
 
-While these third parties process data on our behalf, they are bound by strict contractual obligations and their own privacy policies (policies.google.com/privacy, sentry.io/privacy). Ibis Labs does not use any other third-party tracking networks or advertising analytics.
+While these third parties process data on our behalf, they are bound by strict contractual obligations and their own privacy policies (policies.google.com/privacy, vercel.com/legal/privacy-policy, sentry.io/privacy). Ibis Labs does not use any other third-party tracking networks or advertising analytics.
 
 Data Retention
-I maintain your data only as long as your account is active, plus a 90-day grace period to allow for account restoration or in accordance with applicable state laws. You may request the deletion of your account and associated data at any time by contacting me directly. For HOA-hub, this request must come from an authorized HOA representative.
+For individual personal accounts, your data is only maintained as long as your account is active, plus a 90-day grace period to allow for account restoration or in accordance with applicable state laws. You may request the deletion of your account and associated data at any time by contacting us directly.
+
+For HOA-hub.cloud and Kingfisher organizational workspaces, community association governance records, financial packets, budgets, meeting minutes, electronic notice consents, and cryptographic e-signature audit ledgers are retained in secure archive storage for a minimum of five (5) to seven (7) years to support statutory HOA record-retention requirements (such as RCW 64.90.495 and applicable tax/audit laws). For HOA-hub and Kingfisher, permanent deletion requests for association-owned records must come from an authorized HOA representative or workspace owner, and we reserve the right to require signed confirmation for all HOA-hub data deletion requests.
 
 Your Rights
-As a user, you have the right to access, correct, or delete your personal information. Under the California Consumer Privacy Act (CCPA) and consistent with the spirit of the Washington My Health My Data Act, I strive to provide full transparency regarding how your data is handled. Submit access or deletion requests to pete@ibislabs.cloud, and I will respond within 30 days.
+As a user, you have the right to access, correct, or delete your personal information. Under the California Consumer Privacy Act (CCPA) and consistent with the spirit of the Washington My Health My Data Act, we strive to provide full transparency regarding how your data is handled. Submit access or deletion requests to pete@ibislabs.cloud, and we will respond within 5 business days.
 
 Security
-I personally oversee all security protocols for Ibis Labs. My approach to security is architectural, focusing on robust data isolation and leveraging the proven infrastructure of Google Cloud. I am committed to maintaining a secure environment and will notify you promptly if I discover any unauthorized access to your account data.
+Ibis Labs LLC principal Peter Blunk personally oversees and takes final responsibility for all security protocols for Ibis Labs LLC. Our approach to security is architectural, focusing on robust data isolation and leveraging the proven infrastructure of Google Cloud. We are committed to maintaining a secure environment and will notify you promptly if any unauthorized access to your account data is discovered. Please see our Security Stance (https://www.ibislabs.cloud/security) for details.
 
 Children's Privacy
-Ibis Labs services are not directed at children under the age of 13. I do not knowingly collect personal information from minors. If you believe a child has provided data through our platform, please contact me immediately so that I can remove it.
+Ibis Labs services are not directed at children under the age of 13. We do not knowingly collect personal information from minors. If you believe a child has provided data through our platform, please contact us immediately so that it can be removed.
 
 Changes to This Policy
-As Ibis Labs grows, this policy may be updated. Material changes will be communicated via email or through a notice on the website. Continued use of our services after such changes constitutes your acceptance of the updated policy.
+As Ibis Labs grows, this policy may be updated. Material changes will be communicated via email or through a notice on the website or application with an updated version identifier. Continued use of our services after such changes constitutes your acknowledgment and acceptance of the updated policy.
 
 Contact Us
-pete@ibislabs.cloud | 206-353-3981 | 127 SW 154th St, Suite 307, Burien, WA 98166
+pete@ibislabs.cloud · 206-353-3981 · 127 SW 154th St, Suite 307, Burien, WA 98166

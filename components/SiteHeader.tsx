@@ -1,10 +1,11 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
+import { IRIS_KNOCK_SESSION_KEY } from "@/components/ops/IrisCountdownClient";
 
 interface NavItem {
   label: string;
@@ -59,7 +60,19 @@ const LEGAL_LINKS = [
 
 export default function SiteHeader() {
   const pathname = usePathname();
+  const router = useRouter();
   const [isOpen, setIsOpen] = useState(false);
+  const [knockCount, setKnockCount] = useState(0);
+  const knockTimerRef = useRef<number | null>(null);
+
+  // Clean up any pending knock timer on unmount
+  useEffect(() => {
+    return () => {
+      if (knockTimerRef.current !== null) {
+        window.clearTimeout(knockTimerRef.current);
+      }
+    };
+  }, []);
 
   // Close drawer on Esc key
   useEffect(() => {
@@ -83,7 +96,57 @@ export default function SiteHeader() {
     };
   }, [isOpen]);
 
-  const closeMenu = () => setIsOpen(false);
+  const closeMenu = () => {
+    if (knockTimerRef.current !== null) {
+      window.clearTimeout(knockTimerRef.current);
+      knockTimerRef.current = null;
+    }
+    setKnockCount(0);
+    setIsOpen(false);
+  };
+
+  const handleKingfisherKnock = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    e.preventDefault();
+    if (knockTimerRef.current !== null) {
+      window.clearTimeout(knockTimerRef.current);
+      knockTimerRef.current = null;
+    }
+
+    const nextCount = knockCount + 1;
+
+    if (nextCount >= 3) {
+      setKnockCount(0);
+      try {
+        window.sessionStorage.setItem(IRIS_KNOCK_SESSION_KEY, "1");
+      } catch {
+        // Ignore storage errors
+      }
+      setIsOpen(false);
+      router.push("/ops/iris-countdown");
+      return;
+    }
+
+    setKnockCount(nextCount);
+
+    if (nextCount === 1) {
+      // Single click: wait briefly to distinguish a normal click from a triple-knock
+      knockTimerRef.current = window.setTimeout(() => {
+        knockTimerRef.current = null;
+        setKnockCount(0);
+        setIsOpen(false);
+        window.location.assign(href);
+      }, 420);
+    } else {
+      // Second knock registered: allow a comfortable window for the third knock
+      knockTimerRef.current = window.setTimeout(() => {
+        knockTimerRef.current = null;
+        setKnockCount(0);
+      }, 900);
+    }
+  };
 
   return (
     <>
@@ -301,24 +364,37 @@ export default function SiteHeader() {
                     Live Cloud Platforms
                   </h3>
                   <div className="flex flex-col gap-2">
-                    {LIVE_PLATFORMS.map((plat) => (
-                      <a
-                        key={plat.href}
-                        href={plat.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={closeMenu}
-                        className="flex items-center justify-between px-3 py-2 rounded border border-gray-800/90 hover:border-cyber-cyan/60 text-xs text-gray-300 hover:text-cyber-cyan transition-colors"
-                      >
-                        <span className="tracking-wider">{plat.label}</span>
-                        <span className="flex items-center gap-2">
-                          <span className="text-[10px] text-cyber-cyan/80 border border-cyber-cyan/40 px-1.5 py-0.5 rounded uppercase">
-                            {plat.status}
+                    {LIVE_PLATFORMS.map((plat) => {
+                      const isKingfisher = plat.label === "Kingfisher";
+                      const isMultiKnocking = isKingfisher && knockCount >= 2;
+
+                      return (
+                        <a
+                          key={plat.href}
+                          href={plat.href}
+                          target={isKingfisher ? undefined : "_blank"}
+                          rel={isKingfisher ? undefined : "noopener noreferrer"}
+                          onClick={
+                            isKingfisher
+                              ? (e) => handleKingfisherKnock(e, plat.href)
+                              : closeMenu
+                          }
+                          className={`flex items-center justify-between px-3 py-2 rounded border text-xs transition-all select-none ${
+                            isMultiKnocking
+                              ? "border-amber-400/80 bg-amber-400/10 text-amber-300 shadow-[0_0_14px_rgba(251,191,36,0.25)]"
+                              : "border-gray-800/90 hover:border-cyber-cyan/60 text-gray-300 hover:text-cyber-cyan"
+                          }`}
+                        >
+                          <span className="tracking-wider">{plat.label}</span>
+                          <span className="flex items-center gap-2">
+                            <span className="text-[10px] text-cyber-cyan/80 border border-cyber-cyan/40 px-1.5 py-0.5 rounded uppercase">
+                              {plat.status}
+                            </span>
+                            <span>↗</span>
                           </span>
-                          <span>↗</span>
-                        </span>
-                      </a>
-                    ))}
+                        </a>
+                      );
+                    })}
                   </div>
                 </div>
               </div>
