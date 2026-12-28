@@ -3,11 +3,11 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "HOA-hub.cloud — Calm HOA Governance & WUCIOA Compliance | Ibis Labs",
+  title: "Heron HOA — Calm HOA Governance & WUCIOA Compliance | Ibis Labs",
   description:
-    "Calm, transparent association governance built for self-managed HOAs and Washington WUCIOA (RCW 64.90). Governing documents, time-boxed Realtor/Escrow resale portals, private unit dossiers, and SHA-256 e-signatures.",
+    "Calm, transparent association governance built for self-managed HOAs and Washington WUCIOA (RCW 64.90). Governing documents, time-boxed Realtor/Escrow resale portals, private unit dossiers, and SHA-256 e-signatures at www.heronhoa.cloud.",
   alternates: {
-    canonical: "https://ibislabs.cloud/hoa-hub",
+    canonical: "https://ibislabs.cloud/heron-hoa",
   },
 };
 
@@ -35,7 +35,7 @@ const CORE_CAPABILITIES = [
   {
     tag: "Operations Suite",
     title: "1-Click Kingfisher Financial Publishing",
-    body: "Authorize your treasurer, bookkeeper, or CPA to publish signed Month-End Financial Packets and Proposed Annual Budgets directly from Kingfisher into HOA-hub's member financial dashboard.",
+    body: "Authorize your treasurer, bookkeeper, or CPA to publish signed Month-End Financial Packets and Proposed Annual Budgets directly from Kingfisher into Heron HOA's member financial dashboard.",
   },
   {
     tag: "Fiduciary Security",
@@ -67,7 +67,7 @@ const ROLE_TIERS = [
   },
 ];
 
-export default function HoaHubProductPage() {
+export default function HeronHoaProductPage() {
   return (
     <main className="min-h-screen flex flex-col items-center p-6 md:p-16 lg:p-24 relative selection:bg-cyber-cyan selection:text-black">
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#111_1px,transparent_1px),linear-gradient(to_bottom,#111_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] -z-10" />
@@ -81,32 +81,32 @@ export default function HoaHubProductPage() {
           ← Ibis Labs Lineup
         </Link>
         <span className="text-gray-500 uppercase tracking-widest hidden sm:inline">
-          Ibis Labs Operations Suite · Governance
+          Ibis Labs Operations Suite · Heron HOA
         </span>
       </div>
 
       {/* Hero */}
       <header className="w-full max-w-4xl text-center flex flex-col items-center mb-20">
-        <div className="flex items-center gap-4 mb-6">
+        <div className="flex items-center gap-5 mb-6">
           <Image
-            src="/HOA-hub-icon-512x512.png"
-            alt="HOA-hub Great Blue Heron emblem"
-            width={68}
-            height={68}
-            className="rounded-xl border border-cyber-cyan/50 shadow-[0_0_28px_rgba(31,170,254,0.28)]"
+            src="/heron-hoa-sentinel.png"
+            alt="Heron HOA Great Blue Heron sentinel"
+            width={84}
+            height={112}
+            className="drop-shadow-[0_0_24px_rgba(31,170,254,0.32)] object-contain"
           />
           <div className="text-left">
             <span className="font-display text-[10px] uppercase tracking-[0.22em] text-cyber-cyan border border-cyber-cyan/50 bg-cyber-cyan/10 px-2.5 py-1 rounded inline-block mb-1.5">
               Live in Beta · WA State Founding Cohort
             </span>
             <p className="text-xs text-gray-400">
-              Great Blue Heron Sentinel · www.hoa-hub.cloud
+              Heron HOA · www.heronhoa.cloud
             </p>
           </div>
         </div>
 
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-[0.12em] uppercase text-white mb-5 leading-tight">
-          Calm HOA Governance &amp; Transparency
+          Heron HOA — Calm Governance &amp; Transparency
         </h1>
 
         <p className="text-gray-300 text-base md:text-lg max-w-3xl leading-relaxed mb-8">
@@ -115,15 +115,15 @@ export default function HoaHubProductPage() {
 
         <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-display">
           <a
-            href="https://www.hoa-hub.cloud/"
+            href="https://www.heronhoa.cloud/"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-cyber-cyan bg-cyber-cyan text-black hover:bg-cyber-cyan/90 px-6 py-3 rounded uppercase tracking-widest font-bold transition-all shadow-[0_0_24px_rgba(31,170,254,0.4)]"
           >
-            Launch HOA-hub.cloud ↗
+            Launch Heron HOA ↗
           </a>
           <a
-            href="mailto:pete@ibislabs.cloud?subject=HOA-hub.cloud%20Founding%20Cohort%20%2F%20Walkthrough&body=Hi%20Pete%2C%0A%0AWe%27d%20like%20to%20learn%20more%20about%20HOA-hub.cloud%20for%20our%20association.%0A%0AAssociation%20Name%3A%20%0ACity%20%2F%20State%3A%20%0ANumber%20of%20Units%3A%20%0AYour%20Board%20Role%3A%20%0APreferred%20Time%20for%20a%2015-Min%20Walkthrough%3A%20%0A"
+            href="mailto:pete@ibislabs.cloud?subject=Heron%20HOA%20Founding%20Cohort%20%2F%20Walkthrough&body=Hi%20Pete%2C%0A%0AWe%27d%20like%20to%20learn%20more%20about%20Heron%20HOA%20(www.heronhoa.cloud)%20for%20our%20association.%0A%0AAssociation%20Name%3A%20%0ACity%20%2F%20State%3A%20%0ANumber%20of%20Units%3A%20%0AYour%20Board%20Role%3A%20%0APreferred%20Time%20for%20a%2015-Min%20Walkthrough%3A%20%0A"
             className="border border-cyber-cyan/70 bg-cyber-cyan/10 hover:bg-cyber-cyan/20 text-cyber-cyan px-6 py-3 rounded uppercase tracking-widest font-bold transition-all"
           >
             Apply for Free WA Beta / Demo
@@ -230,7 +230,7 @@ export default function HoaHubProductPage() {
                 $0 <span className="text-sm font-normal text-gray-400">/ Beta Period</span>
               </div>
               <p className="text-gray-300 text-sm leading-relaxed mb-6">
-                For 5 small-to-medium Washington State HOAs or condo associations looking to modernize governance and help shape our commercial 1.0 roadmap.
+                For 5 small-to-medium Washington State HOAs or condo associations looking to modernize governance on Heron HOA and help shape our commercial 1.0 roadmap.
               </p>
               <ul className="space-y-2.5 text-sm text-gray-200 mb-8">
                 <li className="flex gap-2.5">
@@ -248,7 +248,7 @@ export default function HoaHubProductPage() {
               </ul>
             </div>
             <a
-              href="mailto:pete@ibislabs.cloud?subject=WA%20Founding%20HOA%20Beta%20Application&body=Hi%20Pete%2C%0A%0AOur%20Washington%20association%20is%20interested%20in%20joining%20the%20HOA-hub.cloud%20Founding%20Cohort.%0A%0AAssociation%20Name%3A%20%0ACity%3A%20%0AUnit%20Count%3A%20%0AContact%20Name%20%26%20Phone%3A%20%0A"
+              href="mailto:pete@ibislabs.cloud?subject=WA%20Founding%20Heron%20HOA%20Beta%20Application&body=Hi%20Pete%2C%0A%0AOur%20Washington%20association%20is%20interested%20in%20joining%20the%20Heron%20HOA%20Founding%20Cohort.%0A%0AAssociation%20Name%3A%20%0ACity%3A%20%0AUnit%20Count%3A%20%0AContact%20Name%20%26%20Phone%3A%20%0A"
               className="w-full text-center font-display text-xs border border-cyber-cyan bg-cyber-cyan text-black hover:bg-cyber-cyan/90 py-3 rounded uppercase tracking-widest font-bold transition-all"
             >
               Claim a Founding WA Beta Spot
@@ -288,7 +288,7 @@ export default function HoaHubProductPage() {
               </ul>
             </div>
             <a
-              href="mailto:pete@ibislabs.cloud?subject=HOA-hub.cloud%20Commercial%20Pricing%20%26%20Demo&body=Hi%20Pete%2C%0A%0AWe%27d%20like%20commercial%20pricing%20details%20and%20a%20demo%20of%20HOA-hub.cloud%20(and%2For%20the%20Kingfisher%20bundle).%0A%0AAssociation%20Name%3A%20%0AState%3A%20%0AUnit%20Count%3A%20%0A"
+              href="mailto:pete@ibislabs.cloud?subject=Heron%20HOA%20Commercial%20Pricing%20%26%20Demo&body=Hi%20Pete%2C%0A%0AWe%27d%20like%20commercial%20pricing%20details%20and%20a%20demo%20of%20Heron%20HOA%20(and%2For%20the%20Kingfisher%20bundle).%0A%0AAssociation%20Name%3A%20%0AState%3A%20%0AUnit%20Count%3A%20%0A"
               className="w-full text-center font-display text-xs border border-cyber-cyan/70 hover:border-cyber-cyan text-cyber-cyan hover:bg-cyber-cyan/10 py-3 rounded uppercase tracking-widest font-bold transition-all"
             >
               Request Quote &amp; Live Walkthrough
@@ -312,7 +312,7 @@ export default function HoaHubProductPage() {
               Better Together · Ibis Labs Operations Suite
             </p>
             <p className="text-sm text-gray-200 leading-relaxed">
-              Need clean HOA books, bank reconciliation, and annual budgets without QuickBooks bloat? Pair HOA-hub.cloud with <strong>Kingfisher</strong>.
+              Need clean HOA books, bank reconciliation, and annual budgets without QuickBooks bloat? Pair Heron HOA with <strong>Kingfisher</strong>.
             </p>
           </div>
         </div>

@@ -20,7 +20,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Ibis Labs LLC | HOA Governance, Lean Accounting & Zero-Knowledge Software",
   description:
-    "Purpose-built governance, accounting, and zero-knowledge cloud platforms by Ibis Labs LLC — creators of HOA-hub.cloud, Kingfisher, Thoth's Notebook, and Trainer Notebook Pro.",
+    "Purpose-built governance, accounting, and zero-knowledge cloud platforms by Ibis Labs LLC — creators of Heron HOA, Kingfisher, Thoth's Notebook, and Trainer Notebook Pro.",
   metadataBase: new URL("https://ibislabs.cloud"),
   icons: {
     icon: [
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
     apple: "/thoth-icon-192x192.png",
   },
   openGraph: {
-    title: "Ibis Labs LLC | HOA-hub.cloud & Kingfisher Cloud Platforms",
+    title: "Ibis Labs LLC | Heron HOA & Kingfisher Cloud Platforms",
     description:
-      "Calm HOA governance (HOA-hub.cloud), lean double-entry accounting (Kingfisher), and zero-knowledge productivity platforms engineered on Google Cloud.",
+      "Calm HOA governance (Heron HOA), lean double-entry accounting (Kingfisher), and zero-knowledge productivity platforms engineered on Google Cloud.",
     url: "https://ibislabs.cloud",
     siteName: "Ibis Labs LLC",
     locale: "en_US",
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ibis Labs LLC | HOA-hub.cloud & Kingfisher Cloud Platforms",
+    title: "Ibis Labs LLC | Heron HOA & Kingfisher Cloud Platforms",
     description:
-      "Calm HOA governance (HOA-hub.cloud), lean double-entry accounting (Kingfisher), and zero-knowledge productivity platforms engineered on Google Cloud.",
+      "Calm HOA governance (Heron HOA), lean double-entry accounting (Kingfisher), and zero-knowledge productivity platforms engineered on Google Cloud.",
   },
   manifest: "/manifest.webmanifest",
 };

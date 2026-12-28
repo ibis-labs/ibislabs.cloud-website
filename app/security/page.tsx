@@ -58,13 +58,13 @@ export default function SecurityStance() {
 
           <div className="mt-6 border border-gray-800 bg-black/60 rounded p-5">
             <h3 className="text-white font-semibold text-xs uppercase tracking-widest mb-3">
-              Note on HOA-hub.cloud &amp; Kingfisher (Entity-Owned Governance &amp; Financial Records):
+              Note on Heron HOA &amp; Kingfisher (Entity-Owned Governance &amp; Financial Records):
             </h3>
             <p className="text-gray-300 text-sm leading-relaxed mb-4">
-              Because communications, governance records, and financial ledgers on HOA-hub.cloud and Kingfisher belong to a continuing association or organization&mdash;and because HOA records and communications are potentially legally discoverable and must remain accessible to succeeding Boards, treasurers, and statutory owner inspections&mdash;they do not use client-side zero-knowledge encryption (while remaining fully encrypted in transit via TLS/HTTPS and encrypted at rest via Google Cloud AES-256 encryption). Users should be aware that community messages on HOA-hub are not private personal notes: everything written in an association&apos;s shared workspace is data owned by that association and could be subject to legal discovery and/or association review. The messaging platform on HOA-hub includes a warning to this effect.
+              Because communications, governance records, and financial ledgers on Heron HOA (heronhoa.cloud) and Kingfisher belong to a continuing association or organization&mdash;and because HOA records and communications are potentially legally discoverable and must remain accessible to succeeding Boards, treasurers, and statutory owner inspections&mdash;they do not use client-side zero-knowledge encryption (while remaining fully encrypted in transit via TLS/HTTPS and encrypted at rest via Google Cloud AES-256 encryption). Users should be aware that community messages on Heron HOA are not private personal notes: everything written in an association&apos;s shared workspace is data owned by that association and could be subject to legal discovery and/or association review. The messaging platform on Heron HOA includes a warning to this effect.
             </p>
             <p className="text-gray-300 text-sm leading-relaxed mb-4">
-              Within HOA-hub.cloud and Kingfisher, we enforce strict multi-layered tenant and role segregation at the Google Cloud database and storage rule layer:
+              Within Heron HOA and Kingfisher, we enforce strict multi-layered tenant and role segregation at the Google Cloud database and storage rule layer:
             </p>
             <ul className="flex flex-col gap-3 text-sm text-gray-300">
               <li className="flex gap-3">
@@ -103,7 +103,7 @@ export default function SecurityStance() {
             Authentication &amp; Session Safeguards
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            We use Firebase Authentication to handle logins. Your password is never stored on any Ibis Labs LLC equipment. Firebase uses industry-standard hashing algorithms to keep your password safe. We encourage all users to implement strong, unique passwords. Ibis Labs LLC does not have access to your password, nor would we want it. For organizational platforms such as HOA-hub, we additionally enforce automatic idle and maximum-session-age timeouts to protect accounts on unattended or shared computers.
+            We use Firebase Authentication to handle logins. Your password is never stored on any Ibis Labs LLC equipment. Firebase uses industry-standard hashing algorithms to keep your password safe. We encourage all users to implement strong, unique passwords. Ibis Labs LLC does not have access to your password, nor would we want it. For organizational platforms such as Heron HOA, we additionally enforce automatic idle and maximum-session-age timeouts to protect accounts on unattended or shared computers.
           </p>
         </section>
 
@@ -112,7 +112,7 @@ export default function SecurityStance() {
             Access Controls
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            We operate under a strict least-privilege access model. There is no large team of contractors or third parties with access to your data. While we may retain assistance as needed to improve operational efficiency or security, at no time will any individual or third party be granted direct access to user data without thorough vetting and signed, legally binding privacy agreements. Our own access to the production environment is utilized only when necessary to perform essential maintenance or improvements. In this case we will limit our access to the minimum amount of production data required to perform such maintenance. We may also access data to assist with a support request initiated by a user (and in HOA-hub, workspace technical-support access is gated by an explicit authorization toggle controlled by the HOA Admin).
+            We operate under a strict least-privilege access model. There is no large team of contractors or third parties with access to your data. While we may retain assistance as needed to improve operational efficiency or security, at no time will any individual or third party be granted direct access to user data without thorough vetting and signed, legally binding privacy agreements. Our own access to the production environment is utilized only when necessary to perform essential maintenance or improvements. In this case we will limit our access to the minimum amount of production data required to perform such maintenance. We may also access data to assist with a support request initiated by a user (and in Heron HOA, workspace technical-support access is gated by an explicit authorization toggle controlled by the HOA Admin).
           </p>
         </section>
 

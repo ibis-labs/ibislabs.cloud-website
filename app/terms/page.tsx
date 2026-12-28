@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Terms of Service | Ibis Labs LLC",
   description:
-    "Terms of Service for Ibis Labs LLC products including HOA-hub.cloud, Kingfisher, Trainer Notebook Pro, and Thoth's Notebook.",
+    "Terms of Service for Ibis Labs LLC products including Heron HOA, Kingfisher, Trainer Notebook Pro, and Thoth's Notebook.",
   alternates: {
     canonical: "https://www.ibislabs.cloud/terms",
   },
@@ -57,7 +57,7 @@ export default function TermsOfService() {
             Description of Services
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            Ibis Labs LLC offers four distinct platforms: HOA-hub.cloud, a governance, compliance, and management tool for community associations; Kingfisher, a lean accounting, reconciliation, and budget-publishing platform for associations and small organizations; Trainer Notebook Pro, a fitness and progress tracking platform; and Thoth&apos;s Notebook, a unique open-source productivity suite. Services are provided on an &ldquo;as-is&rdquo; basis, and Ibis Labs reserves the right to modify or discontinue features as the products evolve. As an exceptionally nimble, user-focused development firm, if there are features that would be useful to you please let us know! We will do our best to accommodate your unique requests.
+            Ibis Labs LLC offers four distinct platforms: Heron HOA (heronhoa.cloud), a governance, compliance, and management tool for community associations; Kingfisher, a lean accounting, reconciliation, and budget-publishing platform for associations and small organizations; Trainer Notebook Pro, a fitness and progress tracking platform; and Thoth&apos;s Notebook, a unique open-source productivity suite. Services are provided on an &ldquo;as-is&rdquo; basis, and Ibis Labs reserves the right to modify or discontinue features as the products evolve. As an exceptionally nimble, user-focused development firm, if there are features that would be useful to you please let us know! We will do our best to accommodate your unique requests.
           </p>
         </section>
 
@@ -82,7 +82,7 @@ export default function TermsOfService() {
             You agree not to use Ibis Labs services for illegal activities, harassment, impersonation, unauthorized solicitation, or to upload malware. Any attempt to reverse-engineer, exploit, scrape data, or circumvent security measures is strictly prohibited. We reserve the right to suspend or terminate accounts that violate these standards of conduct.
           </p>
           <p className="text-gray-300 text-sm leading-relaxed mb-4">
-            If you access HOA-hub.cloud or Kingfisher under a Temporary Professional or Prospective Buyer account (including as a real estate agent, broker, prospective buyer, escrow/title officer, lender, CPA, bookkeeper, attorney, or reserve analyst), you further agree that:
+            If you access Heron HOA or Kingfisher under a Temporary Professional or Prospective Buyer account (including as a real estate agent, broker, prospective buyer, escrow/title officer, lender, CPA, bookkeeper, attorney, or reserve analyst), you further agree that:
           </p>
           <ol className="flex flex-col gap-3 text-sm text-gray-300 pl-1">
             <li className="flex gap-3">
@@ -111,7 +111,7 @@ export default function TermsOfService() {
             Electronic Signatures &amp; Electronic Notice Consents
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            When you execute an electronic signature, Power of Attorney acknowledgment, or affirmative Electronic Notification Consent within HOA-hub.cloud or Kingfisher, you agree under the U.S. ESIGN Act (15 U.S.C. § 7001 et seq.), the Uniform Electronic Transactions Act (UETA), and applicable state statutes that your electronic signature carries the same legal validity and enforceability as a handwritten ink signature.
+            When you execute an electronic signature, Power of Attorney acknowledgment, or affirmative Electronic Notification Consent within Heron HOA or Kingfisher, you agree under the U.S. ESIGN Act (15 U.S.C. § 7001 et seq.), the Uniform Electronic Transactions Act (UETA), and applicable state statutes that your electronic signature carries the same legal validity and enforceability as a handwritten ink signature.
           </p>
         </section>
 
@@ -120,7 +120,7 @@ export default function TermsOfService() {
             Intellectual Property and Data Sovereignty
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            The software, design, branding, and code provided by Ibis Labs are the exclusive property of Ibis Labs LLC. Your data, however, belongs entirely to you (or, for HOA-hub.cloud and Kingfisher workspaces, to your respective community association or organization). Ibis Labs LLC does not possess or mine your application data; this information is managed and stored within the Google Cloud environment and Firebase databases, paired with stateless web and edge delivery via Vercel that stores zero persistent user files on Ibis Labs equipment. By using our services, you grant Ibis Labs a limited license to facilitate the storage, transmission, and processing of this data solely to provide the service. Because our products store data directly within Google/Firebase infrastructure&mdash;without persistent Ibis Labs servers or devices&mdash;your data remains under your exclusive control.
+            The software, design, branding, and code provided by Ibis Labs are the exclusive property of Ibis Labs LLC. Your data, however, belongs entirely to you (or, for Heron HOA and Kingfisher workspaces, to your respective community association or organization). Ibis Labs LLC does not possess or mine your application data; this information is managed and stored within the Google Cloud environment and Firebase databases, paired with stateless web and edge delivery via Vercel that stores zero persistent user files on Ibis Labs equipment. By using our services, you grant Ibis Labs a limited license to facilitate the storage, transmission, and processing of this data solely to provide the service. Because our products store data directly within Google/Firebase infrastructure&mdash;without persistent Ibis Labs servers or devices&mdash;your data remains under your exclusive control.
           </p>
         </section>
 
@@ -129,7 +129,7 @@ export default function TermsOfService() {
             Regulatory Compliance Disclaimer
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            HOA-hub.cloud and Kingfisher are designed to assist HOA boards, treasurers, and community leaders in managing their operations, financial records, and facilitating transparency. However, Ibis Labs is not a law firm or CPA firm and makes no guarantees that our products alone will ensure your compliance with complex Washington State HOA regulations (such as WUCIOA / RCW 64.90) or any other applicable state, federal, or local common-interest community, tax, or accounting regulations. It is the sole responsibility of the HOA board to ensure their actions, deadlines, notices, ballots, budgets, and records align with applicable law. As with any legal or accounting matter, community associations should consult their own qualified legal counsel and accounting professionals to ensure their management practices conform to the legal framework regulating community associations.
+            Heron HOA and Kingfisher are designed to assist HOA boards, treasurers, and community leaders in managing their operations, financial records, and facilitating transparency. However, Ibis Labs is not a law firm or CPA firm and makes no guarantees that our products alone will ensure your compliance with complex Washington State HOA regulations (such as WUCIOA / RCW 64.90) or any other applicable state, federal, or local common-interest community, tax, or accounting regulations. It is the sole responsibility of the HOA board to ensure their actions, deadlines, notices, ballots, budgets, and records align with applicable law. As with any legal or accounting matter, community associations should consult their own qualified legal counsel and accounting professionals to ensure their management practices conform to the legal framework regulating community associations.
           </p>
         </section>
 
@@ -138,7 +138,7 @@ export default function TermsOfService() {
             Disclaimers
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            Services are provided &ldquo;as-is&rdquo; without warranties of any kind. HOA-hub.cloud and Kingfisher include actively evolving features (including beta capabilities); while we strive to create a predictable, dependable user experience, features, look, and layout may change. We make no guarantees regarding uninterrupted uptime or data preservation beyond commercially reasonable efforts. Refunds are handled on a case-by-case basis at the sole discretion of Ibis Labs LLC.
+            Services are provided &ldquo;as-is&rdquo; without warranties of any kind. Heron HOA and Kingfisher include actively evolving features (including beta capabilities); while we strive to create a predictable, dependable user experience, features, look, and layout may change. We make no guarantees regarding uninterrupted uptime or data preservation beyond commercially reasonable efforts. Refunds are handled on a case-by-case basis at the sole discretion of Ibis Labs LLC.
           </p>
         </section>
 
