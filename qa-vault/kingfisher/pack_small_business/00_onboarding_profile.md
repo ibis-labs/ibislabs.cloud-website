@@ -1,0 +1,11 @@
+# Onboarding Profile — Cedar & Pine Design Studio LLC
+- **Entity Type:** `small_business`
+- **EIN:** `91-0001234`
+- **Address:** 412 SW 152nd St, Suite 2B, Burien, WA 98166
+- **Phone / Email:** (206) 555-0142 | hello@cedarpinedesign.example
+- **Primary User:** Maya Lin (Owner & Principal Designer) — maya@cedarpinedesign.example
+- **Bank Accounts:**
+  - Business Operating Checking (`••••4812`) — Opening `2023-01-01`: `$18,500.00`
+  - Quarterly Tax Savings (`••••4819`) — Opening `2023-01-01`: `$6,000.00`
+  - Business Credit Card (`••••9021`) — Opening `2023-01-01`: `$500.00` liability
+- **Fiscal Year Start:** January

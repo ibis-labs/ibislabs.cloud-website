@@ -1,0 +1,19 @@
+AccountNumber,AccountName,Type,TotalDebit,TotalCredit,EndingBalance
+1000,Gringotts Operating Checking,Asset,125625.00,85170.00,40455.00
+1050,Gringotts Capital Reserve Savings,Asset,65319.95,0.00,65319.95
+1200,Accounts Receivable (Member Dues),Asset,101500.00,101125.00,375.00
+2050,Accounts Payable,Liability,0.00,825.00,825.00
+3000,Opening Balance Equity,Equity,0.00,62500.00,62500.00
+3100,Retained Earnings,Equity,0.00,0.00,0.00
+4000,Monthly HOA Assessments,Income,0.00,101500.00,101500.00
+4100,Reserve Interest Income,Income,0.00,6319.95,6319.95
+5010,Utilities,Expense,0.00,0.00,0.00
+5011,Water & Sewer,Expense,11390.00,0.00,11390.00
+5012,Electricity & Torchlight,Expense,8795.00,0.00,8795.00
+5013,Trash & Owlery Waste,Expense,6475.00,0.00,6475.00
+5020,Grounds & Courtyard Maintenance,Expense,14700.00,0.00,14700.00
+5030,Tower Repairs & Chimney Sweeping,Expense,4770.00,0.00,4770.00
+5040,Master Property Insurance,Expense,13650.00,0.00,13650.00
+5050,Accounting & Software Fees,Expense,5215.00,0.00,5215.00
+5060,Bank & Vault Service Charges,Expense,0.00,0.00,0.00
+5090,Unused Old Wizarding Tax Account,Expense,0.00,0.00,0.00

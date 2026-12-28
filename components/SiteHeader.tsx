@@ -412,7 +412,7 @@ export default function SiteHeader() {
                 </div>
               </div>
 
-              {/* Footer / Governance */}
+              {/* Footer / Governance & Subtle QA Entry */}
               <div className="pt-4 border-t border-gray-800 space-y-3">
                 <div className="flex flex-wrap gap-2">
                   {LEGAL_LINKS.map((leg) => (
@@ -425,6 +425,13 @@ export default function SiteHeader() {
                       {leg.label}
                     </Link>
                   ))}
+                  <Link
+                    href="/qa"
+                    onClick={closeMenu}
+                    className="text-[10px] text-gray-500 hover:text-cyber-cyan border border-gray-800/70 hover:border-cyber-cyan/50 px-2.5 py-1 rounded uppercase tracking-widest transition-colors"
+                  >
+                    Product Testing
+                  </Link>
                 </div>
                 <p className="text-[10px] font-mono text-gray-500 uppercase tracking-widest">
                   &copy; {new Date().getFullYear()} Ibis Labs LLC · Digital Service by Ka

@@ -1,0 +1,19 @@
+AccountNumber,AccountName,Type,TotalDebit,TotalCredit,EndingBalance
+1000,Gringotts Operating Checking,Asset,154605.00,106118.50,48486.50
+1050,Gringotts Capital Reserve Savings,Asset,81497.32,0.00,81497.32
+1200,Accounts Receivable (Member Dues),Asset,123900.00,123605.00,295.00
+2050,Accounts Payable,Liability,0.00,640.00,640.00
+3000,Retained Association Surplus,Equity,0.00,79000.00,79000.00
+3900,Opening Balance Equity,Equity,0.00,0.00,0.00
+4000,Monthly HOA Assessments,Income,0.00,123900.00,123900.00
+4100,Reserve Interest Income,Income,0.00,7247.32,7247.32
+5010,Utilities,Expense,0.00,0.00,0.00
+5011,Water & Sewer,Expense,17085.00,0.00,17085.00
+5012,Electricity & Common Lighting,Expense,12930.00,0.00,12930.00
+5013,Trash & Recycling,Expense,9450.00,0.00,9450.00
+5020,Grounds & Courtyard Maintenance,Expense,21000.00,0.00,21000.00
+5030,Building Repairs & Maintenance,Expense,1143.50,0.00,1143.50
+5040,Master Property Insurance,Expense,18900.00,0.00,18900.00
+5050,Accounting & Management Fees,Expense,0.00,0.00,0.00
+5060,Bank Service Charges,Expense,0.00,0.00,0.00
+5090,Legacy Unused Fee Category,Expense,0.00,0.00,0.00

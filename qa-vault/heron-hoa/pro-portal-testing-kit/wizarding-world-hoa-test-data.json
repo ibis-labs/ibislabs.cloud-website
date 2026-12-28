@@ -1,0 +1,234 @@
+{
+  "kitName": "HOA-hub Wizarding World QA Testing Expansion",
+  "updatedAt": "2026-12-25",
+  "passwords": {
+    "hoaMembersAndOfficers": "Expelliarmus!2026",
+    "proAndBuyerPortal": "TestPro!2026"
+  },
+  "associations": [
+    {
+      "hoaName": "Gryffindor Bunks HOA",
+      "streetAddress": "742 Godric's Hollow Way",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98101",
+      "totalUnits": 12,
+      "kingfisherBankAccounts": [
+        { "name": "Gringotts Operating Checking", "last4": "7130", "balance": 40497.50 },
+        { "name": "Gringotts Reserve Vault Savings", "last4": "7139", "balance": 65319.95 }
+      ],
+      "sharedMailboxes": [
+        "board.gryffindorbunks@mail.hoa-hub.cloud",
+        "notices.gryffindorbunks@mail.hoa-hub.cloud",
+        "arc.gryffindorbunks@mail.hoa-hub.cloud"
+      ]
+    },
+    {
+      "hoaName": "Hogsmeade Cottages Association",
+      "streetAddress": "318 High Street",
+      "city": "Bellevue",
+      "state": "WA",
+      "zip": "98004",
+      "totalUnits": 16,
+      "sharedMailboxes": [
+        "board.hogsmeadecottages@mail.hoa-hub.cloud",
+        "notices.hogsmeadecottages@mail.hoa-hub.cloud",
+        "arc.hogsmeadecottages@mail.hoa-hub.cloud"
+      ]
+    }
+  ],
+  "hoaMemberAndOfficerAccounts": [
+    {
+      "id": "hoa-minerva-mcgonagall",
+      "firstName": "Minerva",
+      "lastName": "McGonagall",
+      "email": "minerva.mcgonagall@example.com",
+      "password": "Expelliarmus!2026",
+      "phone": "(206) 555-0901",
+      "unit": "701",
+      "hoaRole": "Board President & HOA Admin",
+      "permissions": ["hoaAdmin", "boardMember", "records_write", "financial_read"],
+      "notes": "Presides over Virtual Boardroom meetings and grants Temporary Pro & Buyer Resale access."
+    },
+    {
+      "id": "hoa-percy-weasley",
+      "firstName": "Percy",
+      "lastName": "Weasley",
+      "email": "percy.weasley@example.com",
+      "existingLiveTestEmail": "percy.w@hogwarts.edu",
+      "password": "Expelliarmus!2026",
+      "phone": "(206) 555-0902",
+      "unit": "304",
+      "hoaRole": "HOA Treasurer & Kingfisher Direct-Publish Officer",
+      "permissions": ["boardMember", "financial_write", "financial_read", "records_write"],
+      "notes": "Publishes sealed Month-End packets from Kingfisher and signs Ratified Annual Budgets (HH-SIG)."
+    },
+    {
+      "id": "hoa-hermione-granger",
+      "firstName": "Hermione",
+      "lastName": "Granger",
+      "email": "hermione.granger@example.com",
+      "password": "Expelliarmus!2026",
+      "phone": "(206) 555-0903",
+      "unit": "402",
+      "hoaRole": "Board Secretary & Elections Supervisor Liaison",
+      "permissions": ["boardMember", "records_write", "records_read"],
+      "notes": "Maintains CC&Rs, Bylaws, Exhibit A Official Meeting Notice Logs, and sealed Minutes."
+    },
+    {
+      "id": "hoa-neville-longbottom",
+      "firstName": "Neville",
+      "lastName": "Longbottom",
+      "email": "neville.longbottom@example.com",
+      "password": "Expelliarmus!2026",
+      "phone": "(206) 555-0904",
+      "unit": "105",
+      "hoaRole": "Grounds, Greenhouse & ARC Committee Chair",
+      "permissions": ["boardMember", "records_write"],
+      "notes": "Manages Work Hall seasonal maintenance tasks and monitors arc.gryffindorbunks@mail.hoa-hub.cloud."
+    },
+    {
+      "id": "hoa-harry-potter",
+      "firstName": "Harry",
+      "lastName": "Potter",
+      "email": "harry.potter@example.com",
+      "password": "Expelliarmus!2026",
+      "phone": "(206) 555-0907",
+      "unit": "707",
+      "hoaRole": "Unit Owner & Unit 707 Voting Representative (Selling Unit 707)",
+      "permissions": ["member"],
+      "notes": "Standard unit owner account — great for verifying non-board member permissions, Vote Here secret ballots, and the Homeowner Official Mailbox Directory."
+    },
+    {
+      "id": "hoa-luna-lovegood",
+      "firstName": "Luna",
+      "lastName": "Lovegood",
+      "email": "luna.lovegood@example.com",
+      "password": "Expelliarmus!2026",
+      "phone": "(206) 555-0908",
+      "unit": "508",
+      "hoaRole": "Unit Owner & Community Newsletter Editor (The Tower Quibbler)",
+      "permissions": ["member", "records_write"],
+      "notes": "Publishes the monthly Community Newsletter Gazette and printable PDF edition."
+    }
+  ],
+  "proAndBuyerPortalAccounts": [
+    {
+      "id": "pro-arthur-weasley",
+      "firstName": "Arthur",
+      "lastName": "Weasley",
+      "email": "arthur.weasley.realtor@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0971",
+      "category": "real_estate_agent",
+      "categoryLabel": "Real Estate Agent / Broker",
+      "practiceName": "Diagon Alley Magical Properties LLC",
+      "licenseOrCredential": "WA Managing Broker #39407",
+      "statesServed": "Washington (Godric's Hollow, King & Snohomish Counties)",
+      "targetUnit": "707",
+      "recommendedTestDurationDays": 30,
+      "parkingStorageNote": "Broomstick Rack #7B, Owlery Perch #14, Potion Cellar Locker #707-A",
+      "unitResaleNote": "Top-floor corner turret (1 owl, cat, or toad permitted per House Rule 3); Floo chimney swept & certified Nov 2026.",
+      "testFlow": "Direct 30-day Email Grant by Minerva/Percy -> Arthur signs up on /pro-signup -> Clicks Quick Downloads for Governing Docs, Financials & Unit 707 Resale Certificate"
+    },
+    {
+      "id": "pro-cho-chang",
+      "firstName": "Cho",
+      "lastName": "Chang",
+      "email": "cho.chang.buyer@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0972",
+      "category": "prospective_buyer",
+      "categoryLabel": "Prospective Buyer / Home Shopper",
+      "practiceName": "Represented by Arthur Weasley (Diagon Alley Magical Properties)",
+      "licenseOrCredential": "Under Contract — Unit 707",
+      "targetUnit": "707",
+      "recommendedTestDurationDays": 7,
+      "requestNote": "Prospective buyer under contract on Unit 707 — reviewing CC&Rs, 2027 Budget, Reserve Study, and Owlery rules.",
+      "testFlow": "Signs up first on /pro-signup -> Dynamically searches 'Gryffindor' -> Requests 7-day access to Unit 707 -> Admin approves"
+    },
+    {
+      "id": "pro-griphook-escrow",
+      "firstName": "Griphook",
+      "lastName": "Vaultkeeper",
+      "email": "griphook.escrow@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0973",
+      "category": "escrow_title",
+      "categoryLabel": "Escrow / Title / Lending Officer",
+      "practiceName": "Gringotts Wizarding Title & Escrow",
+      "licenseOrCredential": "WA LPO #71300",
+      "targetUnit": "707",
+      "recommendedTestDurationDays": 7,
+      "requestNote": "Closing Gringotts Escrow #GV-71307 for Unit 707 — verifying Master Dragon-Fire Insurance & monthly assessment instructions.",
+      "testFlow": "7-day closing window -> Admin clicks Revoke after closing -> Association stays on Griphook's Pro Dashboard with Request Access Again"
+    },
+    {
+      "id": "pro-bill-weasley-cpa",
+      "firstName": "Bill",
+      "lastName": "Weasley",
+      "email": "bill.weasley.cpa@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0974",
+      "category": "bookkeeper_cpa",
+      "categoryLabel": "Bookkeeper / CPA (Accounting Professional)",
+      "practiceName": "Gringotts & Weasley Forensic Accounting PLLC",
+      "licenseOrCredential": "WA CPA #71309",
+      "statesServed": "Washington, Oregon & Idaho",
+      "recommendedTestDurationDays": 60,
+      "requestNote": "Annual year-end financial review — inspecting Kingfisher KF-SIG reconciliations and Year-End Balance Sheet.",
+      "testFlow": "60-day CPA Read-Only financial & minutes audit access"
+    },
+    {
+      "id": "pro-pomona-sprout-rs",
+      "firstName": "Pomona",
+      "lastName": "Sprout",
+      "email": "pomona.sprout.analyst@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0975",
+      "category": "reserve_analyst",
+      "categoryLabel": "Reserve Study Analyst / Engineer",
+      "practiceName": "Herbology & Stonework Reserve Advisors",
+      "licenseOrCredential": "CAI Reserve Specialist #1890",
+      "recommendedTestDurationDays": 14,
+      "requestNote": "30-year castle masonry, greenhouse glass & parapet reserve study update.",
+      "testFlow": "Custom 14-day duration input test"
+    }
+  ],
+  "sampleFeatureContent": {
+    "pinnedAnnouncement": {
+      "title": "Floo Network Chimney Sweep & Damper Inspection — Friday 9 AM to 2 PM",
+      "body": "Floo-Pow Chimney Services will inspect all common flues and turret dampers this Friday between 9:00 AM and 2:00 PM. Please extinguish hearth fires by 8:30 AM and secure kneading cats or owls away from the fireplace."
+    },
+    "sampleInboundEmailsForSharedMailboxes": [
+      {
+        "to": "notices.gryffindorbunks@mail.hoa-hub.cloud",
+        "from": "Gringotts Mutual Underwriters <renewals@gringotts-mutual.example>",
+        "subject": "2027 HOA Master Property & Dragon-Fire Policy Renewal Binder",
+        "body": "Dear Gryffindor Bunks Board,\n\nAttached is your 2027 Master Condominium Property, General Liability, and Dragon-Fire Endorsement renewal binder ($14,800 annual premium, $10,000 deductible). Please keep this permanently archived in your official notices mailbox."
+      },
+      {
+        "to": "arc.gryffindorbunks@mail.hoa-hub.cloud",
+        "from": "Luna Lovegood <luna.lovegood@example.com>",
+        "subject": "Unit 508 ARC Request — Balcony Dirigible Plum Planter Box",
+        "body": "Hello ARC Committee,\n\nI would like permission to install a cedar planter box (36\" x 12\", matte slate finish matching the turret trim) on Unit 508's south balcony with drip-tray waterproofing. Sketch PDF attached!"
+      }
+    ],
+    "verifiedVendors": [
+      {
+        "companyName": "Floo-Pow Certified Chimney & Masonry LLC",
+        "category": "Chimney, Masonry & Roofing",
+        "phone": "(206) 555-0811",
+        "email": "dispatch@floopow-chimney.example",
+        "endorsementNote": "Swept and camera-inspected all 12 unit flues in a single day for 30% less than our prior vendor. Spotless cleanup!"
+      },
+      {
+        "companyName": "Madam Pomfrey's 24/7 Boiler & Pipe Restoration",
+        "category": "Plumbing & Hydronic Heating",
+        "phone": "(206) 555-0822",
+        "email": "service@pomfrey-plumbing.example",
+        "endorsementNote": "Repaired a burst copper riser in zero-degree weather within 90 minutes without emergency surcharge gouging."
+      }
+    ]
+  }
+}

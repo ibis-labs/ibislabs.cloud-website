@@ -1,0 +1,102 @@
+{
+  "testingKit": "HOA-hub Temporary Pro & Prospective Buyer Access Portal",
+  "branch": "feat/pro-temporary-access",
+  "localDevUrls": {
+    "landing": "http://localhost:3000/",
+    "proSignUp": "http://localhost:3000/pro-signup",
+    "proPortfolio": "http://localhost:3000/pro-portal",
+    "adminManageMembers": "http://localhost:3000/members",
+    "adminNewUsersAndRequests": "http://localhost:3000/members/new"
+  },
+  "sharedTestPassword": "TestPro!2026",
+  "sampleSaleUnit": {
+    "unit": "202",
+    "assignedParkingStalls": "Covered Stall #14, Storage Locker #202-B",
+    "resaleNotes": "Upper-floor unit (30 lb pet limit per House Rule 1); balcony inspected Oct 2026."
+  },
+  "personas": [
+    {
+      "id": "realtor-sarah-chen",
+      "firstName": "Sarah",
+      "lastName": "Chen",
+      "email": "sarah.chen.realtor@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0142",
+      "category": "real_estate_agent",
+      "categoryLabel": "Real Estate Agent / Broker",
+      "accessProfile": "real_estate_pro",
+      "practiceName": "Soundview Realty Group",
+      "licenseOrCredential": "WA Managing Broker #24018",
+      "statesServed": "Washington (King & Pierce Counties)",
+      "recommendedTestDurationDays": 30,
+      "targetUnit": "202",
+      "testFlow": "Direct Email Grant by HOA Admin first -> Pro signs up and clicks 'Accept & Open'"
+    },
+    {
+      "id": "buyer-alex-mercer",
+      "firstName": "Alex",
+      "lastName": "Mercer",
+      "email": "alex.mercer.buyer@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0189",
+      "category": "prospective_buyer",
+      "categoryLabel": "Prospective Buyer / Home Shopper",
+      "accessProfile": "real_estate_pro",
+      "practiceName": "Represented by Sarah Chen (Soundview Realty)",
+      "licenseOrCredential": "Under Contract — Unit 202",
+      "recommendedTestDurationDays": 7,
+      "targetUnit": "202",
+      "requestNote": "Prospective buyer under contract on Unit 202 — reviewing CC&Rs, Reserve Study & financials.",
+      "testFlow": "Buyer signs up first -> Searches HOA on Pro Dashboard -> Submits Pending Request -> Admin approves"
+    },
+    {
+      "id": "escrow-marcus-vance",
+      "firstName": "Marcus",
+      "lastName": "Vance",
+      "email": "marcus.vance.escrow@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0164",
+      "category": "escrow_title",
+      "categoryLabel": "Escrow / Title / Lending Officer",
+      "accessProfile": "real_estate_pro",
+      "practiceName": "Cascadia Title & Escrow",
+      "licenseOrCredential": "WA LPO #90412",
+      "recommendedTestDurationDays": 7,
+      "targetUnit": "202",
+      "requestNote": "Closing Escrow #CT-88412 for Unit 202 — verifying master insurance & dues instructions.",
+      "testFlow": "Short 7-day closing window -> Admin revokes early -> Pro sees ended card & clicks 'Request Access Again'"
+    },
+    {
+      "id": "cpa-elena-rostova",
+      "firstName": "Elena",
+      "lastName": "Rostova",
+      "email": "elena.rostova.cpa@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0193",
+      "category": "bookkeeper_cpa",
+      "categoryLabel": "Bookkeeper / CPA (Accounting Professional)",
+      "accessProfile": "auditor_readonly",
+      "practiceName": "Evergreen HOA Accounting & Tax PLLC",
+      "licenseOrCredential": "WA CPA #38412",
+      "statesServed": "Washington, Oregon & Idaho",
+      "recommendedTestDurationDays": 60,
+      "testFlow": "60-day CPA Read-Only financial & minutes audit access"
+    },
+    {
+      "id": "analyst-david-kim",
+      "firstName": "David",
+      "lastName": "Kim",
+      "email": "david.kim.analyst@example.com",
+      "password": "TestPro!2026",
+      "phone": "(206) 555-0177",
+      "category": "reserve_analyst",
+      "categoryLabel": "Reserve Study Analyst / Engineer",
+      "accessProfile": "auditor_readonly",
+      "practiceName": "Northwest Reserve Advisors",
+      "licenseOrCredential": "CAI Reserve Specialist #4410",
+      "recommendedTestDurationDays": 14,
+      "requestNote": "Annual reserve study update — reviewing capital schedule & reserve balances.",
+      "testFlow": "Custom 14-day duration input test"
+    }
+  ]
+}

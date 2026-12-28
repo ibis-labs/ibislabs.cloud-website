@@ -1,0 +1,274 @@
+[
+  {
+    "slug": "salish-heron-cove",
+    "name": "Salish Heron Cove Condominiums",
+    "jurisdictionBadge": "Washington WUCIOA (RCW 64.90) • 8-Unit Waterfront Condo",
+    "bannerRgb": [
+      0.11,
+      0.25,
+      0.34
+    ],
+    "address": {
+      "street": "4820 Salish Shore Ave SW",
+      "unit": "101",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98166"
+    },
+    "admin": {
+      "fullName": "Eleanor Vance",
+      "firstName": "Eleanor",
+      "lastName": "Vance",
+      "email": "eleanor.vance@salishheron.test",
+      "password": "HeronTest!2027",
+      "phone": "206-555-0141",
+      "position": "Board President",
+      "unit": "101"
+    },
+    "organicClaimer": {
+      "fullName": "Sofia Martinez",
+      "email": "sofia.personal@salishheron.test",
+      "password": "HeronTest!2027",
+      "unit": "Unit 201",
+      "note": "Tests organic search sign-up WITHOUT invite link -> claims pre-created slot Unit 201 on Admin approval!"
+    },
+    "rosterFileName": "Salish_Heron_Cove_QuickBooks_Customers.csv",
+    "rosterFormat": "QuickBooks Online Customer Export (.csv)",
+    "rosterContent": "Customer,Main Email,Main Phone,Bill to 1\r\n\"101 - Eleanor Vance\",eleanor.vance@salishheron.test,206-555-0141,\"4820 Salish Shore Ave SW Unit 101\"\r\n\"102 - Chen, Marcus\",marcus.chen@salishheron.test,206-555-0142,\"4820 Salish Shore Ave SW Unit 102\"\r\n\"103 - Priya Patel\",priya.patel@salishheron.test,206-555-0143,\"4820 Salish Shore Ave SW Unit 103\"\r\n\"104 - Thomas O'Malley\",thomas.omalley@salishheron.test,206-555-0144,\"4820 Salish Shore Ave SW Unit 104\"\r\n\"201 - Sofia Martinez\",sofia.martinez@salishheron.test,206-555-0145,\"4820 Salish Shore Ave SW Unit 201\"\r\n\"202 - Kim, David\",david.kim@salishheron.test,206-555-0146,\"4820 Salish Shore Ave SW Unit 202\"\r\n\"203 - Hannah Brooks\",hannah.brooks@salishheron.test,206-555-0147,\"4820 Salish Shore Ave SW Unit 203\"\r\n\"Unit 204: Arthur Pendelton\",arthur.pendelton@salishheron.test,206-555-0148,\"4820 Salish Shore Ave SW Unit 204\"",
+    "duesSummary": "$425.00 / month per unit (Due 1st of month; $310 Operating + $115 Reserve)",
+    "financialMonth1": {
+      "period": "January 2027",
+      "checkingBalance": "38420.00",
+      "reserveBalance": "114850.00",
+      "note": "All 8 waterfront units paid Q1 assessments on time; seawall inspection completed under budget."
+    },
+    "calendarTaskSample": {
+      "calendarItem": "Annual Seawall, Deck Pilings & Downspout Inspection (April)",
+      "workHallTask": "Collect 2 bids for cedar breezeway staining before May Board Meeting"
+    },
+    "newsletter": {
+      "publicationName": "The Heron Cove Chronicle",
+      "tagline": "Waterfront Updates, Board Notes & Puget Sound Neighbor News",
+      "editionLabel": "January 2027 • Charter Launch Issue",
+      "welcomeNote": "Welcome to our new digital home on Heron HOA — zero lost emails from here on out!",
+      "stories": [
+        {
+          "kicker": "Board Action",
+          "title": "Welcome to Heron HOA & Our New Shared Community Archive",
+          "byline": "By Eleanor Vance, Board President — Unit 101",
+          "body": "Our Board has launched Salish Heron Cove on Heron HOA! Governing CC&Rs, Bylaws, our 2027 Reserve Study, and monthly financial statements now live in one calm, permanent archive that survives board turnover."
+        },
+        {
+          "kicker": "Maintenance Update",
+          "title": "Winter Storm Seawall Walk & South Gutter Flush Complete",
+          "byline": "By Marcus Chen, Treasurer — Unit 102",
+          "body": "Puget Sound Marine & Exterior completed our post-solstice seawall and scupper check on Tuesday with zero water intrusion noted. Spring cedar railing sealing is scheduled on our Maintenance Calendar for May."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cedar-ridge-townhomes",
+    "name": "Cedar Ridge Townhome Owners Association",
+    "jurisdictionBadge": "Washington WUCIOA (RCW 64.90) • 10-Unit Townhome Community (With Co-Owners)",
+    "bannerRgb": [
+      0.16,
+      0.32,
+      0.24
+    ],
+    "address": {
+      "street": "14200 NE Cedar Ridge Ln",
+      "unit": "TH-1",
+      "city": "Bellevue",
+      "state": "WA",
+      "zip": "98007"
+    },
+    "admin": {
+      "fullName": "Marcus Thorne",
+      "firstName": "Marcus",
+      "lastName": "Thorne",
+      "email": "marcus.thorne@cedarridgehoa.test",
+      "password": "HeronTest!2027",
+      "phone": "425-555-0188",
+      "position": "Treasurer & HOA Admin",
+      "unit": "TH-1"
+    },
+    "organicClaimer": {
+      "fullName": "Jordan Alvarez",
+      "email": "jordan.alvarez@cedarridgehoa.test",
+      "password": "HeronTest!2027",
+      "unit": "TH-6",
+      "note": "Tests organic search sign-up WITHOUT invite link -> claims pre-created Townhome slot TH-6!"
+    },
+    "rosterFileName": "Cedar_Ridge_10_Unit_Roster.csv",
+    "rosterFormat": "Standard Homeowner CSV (.csv — includes Co-Owners on TH-4)",
+    "rosterContent": "Unit,First Name,Last Name,Email,Phone,Role\r\nTH-1,Marcus,Thorne,marcus.thorne@cedarridgehoa.test,425-555-0188,Owner\r\nTH-2,Elena,Rostova,elena.rostova@cedarridgehoa.test,425-555-0189,Owner\r\nTH-3,Devon,Brooks,devon.brooks@cedarridgehoa.test,425-555-0190,Owner\r\nTH-4,Liam,O'Connor,liam.oconnor@cedarridgehoa.test,425-555-0191,Owner\r\nTH-4,Maya,O'Connor,maya.oconnor@cedarridgehoa.test,425-555-0192,Owner\r\nTH-5,Grace,Nakamura,grace.nakamura@cedarridgehoa.test,425-555-0193,Owner\r\nTH-6,Jordan,Alvarez,jordan.alvarez@cedarridgehoa.test,425-555-0194,Owner\r\nTH-7,Caleb,Wright,caleb.wright@cedarridgehoa.test,425-555-0195,Tenant\r\nTH-8,Nora,Lindqvist,nora.lindqvist@cedarridgehoa.test,425-555-0196,Owner\r\nTH-9,Samuel,Okafor,samuel.okafor@cedarridgehoa.test,425-555-0197,Owner\r\nTH-10,Tessa,Holloway,tessa.holloway@cedarridgehoa.test,425-555-0198,Owner",
+    "duesSummary": "$360.00 / month per townhome ($245 Operating + $115 Roof & Siding Reserve)",
+    "financialMonth1": {
+      "period": "January 2027",
+      "checkingBalance": "52190.00",
+      "reserveBalance": "189400.00",
+      "note": "Strong 84% funded Reserve balance ahead of 2028 perimeter fence stain project."
+    },
+    "calendarTaskSample": {
+      "calendarItem": "Semi-Annual Moss Treatment & Townhome Gutter Cleaning (May & Nov)",
+      "workHallTask": "Verify backflow assembly certificates for Buildings A & B"
+    },
+    "newsletter": {
+      "publicationName": "The Cedar Ridge Dispatch",
+      "tagline": "Eastside Townhome Governance, Grounds & Neighbor Spotlight",
+      "editionLabel": "January 2027 • Winter Edition",
+      "welcomeNote": "Happy New Year, Cedar Ridge neighbors! Check out our new Shared Mailboxes & Calendar.",
+      "stories": [
+        {
+          "kicker": "Board Action",
+          "title": "2027 Operating & Roof Reserve Budget Ratified With Zero Dues Increase",
+          "byline": "By Marcus Thorne, Treasurer — Unit TH-1",
+          "body": "Thanks to competitive landscaping bids and switching our bookkeeping to Kingfisher Lean Accounting, monthly dues remain steady at $360/month for 2027 while fully funding our Roof & Siding Reserve contribution."
+        },
+        {
+          "kicker": "Building & Recycling",
+          "title": "Shared Drive-Aisle Snow Shoveling & Green Bin Reminders",
+          "byline": "By Elena Rostova, Grounds Lead — Unit TH-2",
+          "body": "Ice-melt buckets have been restocked at both mail kiosks. Please keep guest vehicles inside garage aprons during overnight frost alerts so plows can clear the central fire lane."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sunnyside-meadow-hoa",
+    "name": "Sunnyside Meadow Lane HOA",
+    "jurisdictionBadge": "Oregon Planned Community (ORS 94) • 12-Lot Single-Family HOA (Non-WA Test)",
+    "bannerRgb": [
+      0.35,
+      0.27,
+      0.12
+    ],
+    "address": {
+      "street": "745 SW Meadowlark Bend",
+      "unit": "Lot 1",
+      "city": "Bend",
+      "state": "OR",
+      "zip": "97702"
+    },
+    "admin": {
+      "fullName": "Claire Bennett",
+      "firstName": "Claire",
+      "lastName": "Bennett",
+      "email": "claire.bennett@sunnysidemeadow.test",
+      "password": "HeronTest!2027",
+      "phone": "541-555-0192",
+      "position": "Board Secretary & Admin",
+      "unit": "1"
+    },
+    "organicClaimer": {
+      "fullName": "Owen Gallagher",
+      "email": "owen.gallagher@sunnysidemeadow.test",
+      "password": "HeronTest!2027",
+      "unit": "Lot 8",
+      "note": "Tests normalized \"Lot 8\" === \"8\" organic slot claiming for single-family lot communities!"
+    },
+    "rosterFileName": "Sunnyside_Meadow_12_Lots_Spreadsheet.tsv",
+    "rosterFormat": "Google Sheets / Excel Tab-Separated Export (.tsv)",
+    "rosterContent": "Lot #\tHomeowner\tEmail\tPhone\tType\r\n1\tClaire Bennett\tclaire.bennett@sunnysidemeadow.test\t541-555-0192\tOwner\r\n2\t Wyatt Morales\twyatt.morales@sunnysidemeadow.test\t541-555-0193\tOwner\r\n3\tAmina Hassan\tamina.hassan@sunnysidemeadow.test\t541-555-0194\tOwner\r\n4\tTrevor McAllister\ttrevor.mcallister@sunnysidemeadow.test\t541-555-0195\tOwner\r\n5\tMei-Ling Zhou\tmeiling.zhou@sunnysidemeadow.test\t541-555-0196\tOwner\r\n6\tGarrett Snyder\tgarrett.snyder@sunnysidemeadow.test\t541-555-0197\tOwner\r\n7\tValerie Cruz\tvalerie.cruz@sunnysidemeadow.test\t541-555-0198\tOwner\r\n8\tOwen Gallagher\towen.gallagher@sunnysidemeadow.test\t541-555-0199\tOwner\r\n9\tKeiko Takahashi\tkeiko.takahashi@sunnysidemeadow.test\t541-555-0200\tOwner\r\n10\tBenjamin Carter\tbenjamin.carter@sunnysidemeadow.test\t541-555-0201\tOwner\r\n11\tRuby Fletcher\truby.fletcher@sunnysidemeadow.test\t541-555-0202\tOwner\r\n12\tDaniel Kowalski\tdaniel.kowalski@sunnysidemeadow.test\t541-555-0203\tOwner",
+    "duesSummary": "$145.00 / month per lot (Common Trailhead, Bioswale & Private Lane Reserve)",
+    "financialMonth1": {
+      "period": "January 2027",
+      "checkingBalance": "24610.00",
+      "reserveBalance": "76300.00",
+      "note": "Private lane crack-sealing reserve funded ahead of June Deschutes Paving visit."
+    },
+    "calendarTaskSample": {
+      "calendarItem": "Annual Ponderosa Pine Firewise Defensible-Space Brush Clearing (May)",
+      "workHallTask": "Inspect irrigation head timers along Meadowlark trailhead common tract"
+    },
+    "newsletter": {
+      "publicationName": "The Meadowlark Monthly",
+      "tagline": "High-Desert Trail Notes, ARC Guidelines & Sunnyside Neighbor News",
+      "editionLabel": "January 2027 • Issue #1",
+      "welcomeNote": "Crisp bluebird skies over the Cascades — welcome to Sunnyside Meadow on Heron HOA!",
+      "stories": [
+        {
+          "kicker": "Community Event",
+          "title": "Spring Firewise Pine-Needle Cleanup & Trailhead Coffee Social Set",
+          "byline": "By Claire Bennett, Secretary — Lot 1",
+          "body": "Deschutes Firewise Forestry confirmed our neighborhood chipper grant! Join fellow Lot 1–12 homeowners at the west cul-de-sac kiosk on May 8 at 8:30 AM for coffee, cinnamon rolls, and common-belt brush clearing."
+        },
+        {
+          "kicker": "Board Action",
+          "title": "Solar Roof Panel & Cedar Pergola Fast-Track ARC Guidelines Adopted",
+          "byline": "By Wyatt Morales, ARC Chair — Lot 2",
+          "body": "Homeowners submitting flush-mounted rooftop solar or backyard cedar pergola requests can now email plans directly to arc.sunnysidemeadow@mail.hoa-hub.cloud for 5-day turnaround."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hufflepuff-hearthstone-lofts",
+    "name": "Hufflepuff Hearthstone Lofts HOA",
+    "jurisdictionBadge": "Wizarding World WA Sandbox • 8-Unit Cozy Stone Basement Lofts",
+    "bannerRgb": [
+      0.38,
+      0.28,
+      0.05
+    ],
+    "address": {
+      "street": "100 Kitchen Corridor Way",
+      "unit": "B-101",
+      "city": "Hogwarts Village",
+      "state": "WA",
+      "zip": "98101"
+    },
+    "admin": {
+      "fullName": "Cedric Diggory",
+      "firstName": "Cedric",
+      "lastName": "Diggory",
+      "email": "cedric.diggory@hearthstonelofts.test",
+      "password": "HeronTest!2027",
+      "phone": "206-555-0177",
+      "position": "Board President & Head Steward",
+      "unit": "B-101"
+    },
+    "organicClaimer": {
+      "fullName": "Susan Bones",
+      "email": "susan.bones.personal@hearthstonelofts.test",
+      "password": "HeronTest!2027",
+      "unit": "Unit B-107",
+      "note": "Tests Wizarding organic sign-up WITHOUT personal link -> claims pre-created slot B-107!"
+    },
+    "rosterFileName": "Hufflepuff_Hearthstone_QuickBooks_Export.csv",
+    "rosterFormat": "QuickBooks Customer Export (.csv)",
+    "rosterContent": "Customer,Main Email,Main Phone,Bill to 1\r\n\"B-101 - Cedric Diggory\",cedric.diggory@hearthstonelofts.test,206-555-0177,\"100 Kitchen Corridor Way Unit B-101\"\r\n\"B-102 - Sprout, Pomona\",pomona.sprout@hearthstonelofts.test,206-555-0178,\"100 Kitchen Corridor Way Unit B-102\"\r\n\"B-103 - Nymphadora Tonks\",n.tonks@hearthstonelofts.test,206-555-0179,\"100 Kitchen Corridor Way Unit B-103\"\r\n\"B-104 - Hannah Abbott\",hannah.abbott@hearthstonelofts.test,206-555-0180,\"100 Kitchen Corridor Way Unit B-104\"\r\n\"B-105 - Ernie Macmillan\",ernie.macmillan@hearthstonelofts.test,206-555-0181,\"100 Kitchen Corridor Way Unit B-105\"\r\n\"B-106 - Justin Finch-Fletchley\",justin.ff@hearthstonelofts.test,206-555-0182,\"100 Kitchen Corridor Way Unit B-106\"\r\n\"B-107 - Susan Bones\",susan.bones@hearthstonelofts.test,206-555-0183,\"100 Kitchen Corridor Way Unit B-107\"\r\n\"Newt Scamander (Unit B-108)\",newt.scamander@hearthstonelofts.test,206-555-0184,\"100 Kitchen Corridor Way Unit B-108\"",
+    "duesSummary": "$265.00 / month per loft (Copper Barrel Door Maintenance, Greenhouse Atrium & Reserve)",
+    "financialMonth1": {
+      "period": "January 2027",
+      "checkingBalance": "31775.00",
+      "reserveBalance": "94120.00",
+      "note": "Zero delinquencies across all 8 lofts — Hufflepuff fairness and punctuality shining bright!"
+    },
+    "calendarTaskSample": {
+      "calendarItem": "Quarterly Copper Barrel Entrance Rhythm-Tap Lock Calibration",
+      "workHallTask": "Re-pot hanging ferns & polish brass skylight frames in Common Rotunda"
+    },
+    "newsletter": {
+      "publicationName": "The Badger's Burrow Bulletin",
+      "tagline": "Loyalty, Fair Play, Warm Pastries & Timely Loft Maintenance",
+      "editionLabel": "January 2027 • Charter Issue #1",
+      "welcomeNote": "Tap the barrel lid in the rhythm of Helga Hufflepuff — welcome to Heron HOA!",
+      "stories": [
+        {
+          "kicker": "Board Action",
+          "title": "Rhythm-Tap Barrel Entrance Tuned & Vinegar Repellent Seal Inspected",
+          "byline": "By Cedric Diggory, Board President — Unit B-101",
+          "body": "Master cooper Barnaby Stave calibrated the lower second-from-bottom barrel lock on Monday morning so no spurious vinegar dousings occur when residents carry grocery baskets."
+        },
+        {
+          "kicker": "Neighbor Spotlight",
+          "title": "Professor Sprout Donates Sun-Kissed Flutterby Bushes to Atrium Skylight",
+          "byline": "By Hannah Abbott, Secretary — Unit B-104",
+          "body": "Thank you to Pomona Sprout (Unit B-102) and Newt Scamander (Unit B-108) for transforming the round copper window alcoves into a year-round botanical sanctuary!"
+        }
+      ]
+    }
+  }
+]

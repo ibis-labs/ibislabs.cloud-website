@@ -1,0 +1,11 @@
+VendorName,DefaultCategory,Address,Email
+Hogsmeade Water & Sewer District,Water & Sewer,"14 High Street, Hogsmeade, WA 98146",billing@hogsmeadewater.example
+Diagon Power & Lighting Co.,Electricity & Common Lighting,"93 Diagon Alley, Seattle, WA 98101",ar@diagonpower.example
+Filch Waste & Recycling LLC,Trash & Recycling,"100 Castle Grounds Rd, Burien, WA 98146",service@filchwaste.example
+Sprout Greenhouse & Grounds LLC,Grounds & Courtyard Maintenance,"3 Greenhouse Way, Burien, WA 98146",invoices@sproutgrounds.example
+Hagrid Stone & Roof Works,Building Repairs & Maintenance,"1 Forbidden Forest Edge, Burien, WA 98146",hagrid@stoneroof.example
+Ministry Mutual Insurance Group,Master Property Insurance,"500 Whitehall Ave, Seattle, WA 98104",policies@ministrymutual.example
+Cascadia Seismic Underwriters,Master Property Insurance,"800 Fifth Ave, Seattle, WA 98104",underwriting@cascadiaseismic.example
+Honeydukes Courtyard Supply,Grounds & Courtyard Maintenance,"18 High Street, Hogsmeade, WA 98146",orders@honeydukes.example
+Borgin & Burkes Plumbing,Building Repairs & Maintenance,"44 Knockturn Way, Seattle, WA 98101",dispatch@borginplumbing.example
+Ollivanders Skylight & Glass,Building Repairs & Maintenance,"77 Diagon Alley, Seattle, WA 98101",service@ollivandersglass.example

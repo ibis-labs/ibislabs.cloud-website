@@ -1,0 +1,20 @@
+AccountNumber,AccountName,AccountType,ParentAccountName,AccountLast4,OpeningBalance2023
+1000,Operating Checking,Asset,,6104,14200.00
+1050,Reserve Fund Savings,Asset,,6104,31500.00
+1100,Undeposited Funds,Asset,,,0.00
+1200,Member Assessments Receivable,Asset,,,0.00
+1300,Prepaid Insurance,Asset,,,0.00
+2050,Accounts Payable,Liability,,,0.00
+3000,Operating Fund Balance,Equity,,,14200.00
+3100,Capital Reserve Fund Balance,Equity,,,31500.00
+4000,Monthly HOA Member Dues,Income,,,0.00
+4090,Reserve Interest Income,Income,,,0.00
+5010,Water & Sewer,Expense,,,0.00
+5020,Trash Collection,Expense,,,0.00
+5030,Common Area Electric,Expense,,,0.00
+5040,Insurance Expense,Expense,,,0.00
+5050,Landscaping & Maintenance,Expense,,,0.00
+5060,Management Fee Discounts,Expense,,,0.00
+5070,Office Supplies & Reimbursements,Expense,,,0.00
+5090,Bank & Payment Fees,Expense,,,0.00
+5195,Transfers to Reserves,Expense,,,0.00

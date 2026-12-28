@@ -21,6 +21,7 @@
 - [x] Add **Kingfisher** to product lineup and global navigation drawer with official Belted Kingfisher emblem.
 - [x] Upgrade **Privacy Policy**, **Terms of Service**, and **Security Stance** (and `.txt` mirrors) to Version `2026.12`.
 - [x] Hidden knock-gated internal operations countdown tracker (`/ops/iris-countdown`, triple-knock on Kingfisher menu item).
+- [x] Unlisted PIN-protected Remote QA & Test Asset Vault (`/qa`) with server-side `HttpOnly` cookie gate, embedded `index.html` tester guides, and 1-click `.zip` / file downloads across all 4 app workspaces.
 
 ### P0 — Commercialization & Conversion Readiness (Heron HOA & Kingfisher Launch)
 - [x] **Official Rebrand to Heron HOA (`www.heronhoa.cloud`):** Migrated product branding, Great Blue Heron icons, `/heron-hoa` landing page (with 308 redirect from `/hoa-hub`), navigation, and legal/security policies across the entire site.

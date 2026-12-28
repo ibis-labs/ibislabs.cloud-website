@@ -1,0 +1,12 @@
+Unit,First Name,Last Name,Email,Phone,Role
+TH-1,Marcus,Thorne,marcus.thorne@cedarridgehoa.test,425-555-0188,Owner
+TH-2,Elena,Rostova,elena.rostova@cedarridgehoa.test,425-555-0189,Owner
+TH-3,Devon,Brooks,devon.brooks@cedarridgehoa.test,425-555-0190,Owner
+TH-4,Liam,O'Connor,liam.oconnor@cedarridgehoa.test,425-555-0191,Owner
+TH-4,Maya,O'Connor,maya.oconnor@cedarridgehoa.test,425-555-0192,Owner
+TH-5,Grace,Nakamura,grace.nakamura@cedarridgehoa.test,425-555-0193,Owner
+TH-6,Jordan,Alvarez,jordan.alvarez@cedarridgehoa.test,425-555-0194,Owner
+TH-7,Caleb,Wright,caleb.wright@cedarridgehoa.test,425-555-0195,Tenant
+TH-8,Nora,Lindqvist,nora.lindqvist@cedarridgehoa.test,425-555-0196,Owner
+TH-9,Samuel,Okafor,samuel.okafor@cedarridgehoa.test,425-555-0197,Owner
+TH-10,Tessa,Holloway,tessa.holloway@cedarridgehoa.test,425-555-0198,Owner

@@ -1,0 +1,19 @@
+AccountName,AccountType,Debit,Credit,EndingBalance
+General Operating Checking,Asset,143200.00,95295.00,47905.00
+Restricted Scholarship Savings,Asset,24536.70,0.00,24536.70
+Undeposited Funds,Asset,103400.00,103400.00,0.00
+Grants Receivable,Asset,0.00,0.00,0.00
+Prepaid Insurance,Asset,5400.00,5250.00,150.00
+Accounts Payable,Liability,0.00,620.00,620.00
+Unrestricted Net Assets,Equity,0.00,9800.00,9800.00
+Restricted Scholarship Net Assets,Equity,0.00,12500.00,12500.00
+Individual Donations,Income,0.00,103400.00,103400.00
+Foundation Grants,Income,0.00,30000.00,30000.00
+Savings Interest Income,Income,0.00,286.70,286.70
+Instructor Stipends (1099),Expense,30550.00,0.00,30550.00
+Rehearsal Hall Rent,Expense,39950.00,0.00,39950.00
+Instrument Maintenance,Expense,620.00,0.00,620.00
+Insurance Expense,Expense,5250.00,0.00,5250.00
+Rehearsal Utilities,Expense,7520.00,0.00,7520.00
+Sheet Music & Reimbursements,Expense,125.00,0.00,125.00
+Bank & Payment Fees,Expense,0.00,0.00,0.00

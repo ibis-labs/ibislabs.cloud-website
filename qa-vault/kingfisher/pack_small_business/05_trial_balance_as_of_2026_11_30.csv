@@ -1,0 +1,21 @@
+AccountName,AccountType,Debit,Credit,EndingBalance
+Business Operating Checking,Asset,221600.00,73998.90,147601.10
+Quarterly Tax Savings,Asset,34399.75,0.00,34399.75
+Undeposited Funds,Asset,203100.00,203100.00,0.00
+Accounts Receivable,Asset,203550.00,202100.00,1450.00
+Prepaid Insurance,Asset,7200.00,7000.00,200.00
+Accounts Payable,Liability,0.00,875.00,875.00
+Business Credit Card,Liability,9165.00,9665.00,500.00
+Owner's Equity,Equity,0.00,24000.00,24000.00
+Owner Draws,Equity,0.00,0.00,0.00
+Design Retainer Income,Income,0.00,117500.00,117500.00
+Project Design Income,Income,0.00,87050.00,87050.00
+Interest Income,Income,0.00,199.75,199.75
+Contractor Labor (1099),Expense,18875.00,0.00,18875.00
+Software & Cloud Hosting,Expense,9165.00,0.00,9165.00
+Insurance Expense,Expense,7000.00,0.00,7000.00
+Studio Utilities,Expense,11280.00,0.00,11280.00
+Marketing & Ads,Expense,0.00,0.00,0.00
+Office Supplies & Reimbursements,Expense,153.90,0.00,153.90
+Accounting & Legal,Expense,0.00,0.00,0.00
+Bank & Payment Fees,Expense,0.00,0.00,0.00

@@ -1,0 +1,19 @@
+AccountNumber,AccountName,Type,ParentAccount,Last4
+1000,Gringotts Operating Checking,Asset,,7240
+1050,Gringotts Capital Reserve Savings,Asset,,7249
+1200,Accounts Receivable (Member Dues),Asset,,
+2050,Accounts Payable,Liability,,
+3000,Retained Association Surplus,Equity,,
+3900,Opening Balance Equity,Equity,,
+4000,Monthly HOA Assessments,Income,,
+4100,Reserve Interest Income,Income,,
+5010,Utilities,Expense,,
+5011,Water & Sewer,Expense,Utilities,
+5012,Electricity & Common Lighting,Expense,Utilities,
+5013,Trash & Recycling,Expense,Utilities,
+5020,Grounds & Courtyard Maintenance,Expense,,
+5030,Building Repairs & Maintenance,Expense,,
+5040,Master Property Insurance,Expense,,
+5050,Accounting & Management Fees,Expense,,
+5060,Bank Service Charges,Expense,,
+5090,Legacy Unused Fee Category,Expense,,
