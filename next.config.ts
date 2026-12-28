@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  outputFileTracingIncludes: {
+    '/qa': ['./qa-vault/**/*'],
+    '/api/qa/catalog': ['./qa-vault/**/*'],
+    '/api/qa/files/[...slug]': ['./qa-vault/**/*'],
+  },
   async redirects() {
     return [
       {

@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kingfisher QA Workbench — Synthetic Onboarding & Test Packs</title>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <style>
+    :root {
+      --navy: #1E2D3D;
+      --slate: #3B5A73;
+      --rust: #C65D2E;
+      --moss: #466428;
+      --ivory: #FBFBF8;
+      --card: #FFFFFF;
+      --border: #D9E2EC;
+      --muted: #566778;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--ivory);
+      color: var(--navy);
+    }
+    header {
+      background: var(--navy);
+      color: #FFFDF9;
+      padding: 16px 28px;
+      border-bottom: 3px solid var(--rust);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    header h1 { margin: 0; font-size: 20px; letter-spacing: -0.02em; }
+    header p { margin: 2px 0 0; font-size: 12px; color: #C7D6E4; }
+    .hdr-links { display: flex; gap: 10px; align-items: center; }
+    .hdr-btn {
+      background: rgba(255,255,255,0.12);
+      color: #FFFDF9;
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .hdr-btn:hover { background: rgba(255,255,255,0.2); }
+    main { max-width: 1120px; margin: 22px auto 48px; padding: 0 20px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .tab-btn {
+      flex: 1;
+      min-width: 220px;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover { border-color: var(--slate); }
+    .tab-btn.active { border-color: var(--slate); background: #F0F5FA; box-shadow: 0 2px 8px rgba(30,45,61,0.08); }
+    .tab-tag { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rust); }
+    .tab-title { font-size: 15px; font-weight: 700; margin-top: 3px; color: var(--navy); }
+    .tab-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.04);
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--slate);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .copy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .copy-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border: 1px solid #E5ECF3;
+      background: #FAFBFD;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 12px;
+    }
+    .copy-row.full { grid-column: span 2; }
+    .copy-lbl { font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--muted); display: block; }
+    .copy-val { font-weight: 600; color: var(--navy); word-break: break-word; }
+    .copy-btn {
+      border: 1px solid var(--border);
+      background: #FFF;
+      color: var(--slate);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .copy-btn:hover { background: #EBF2F7; border-color: var(--slate); }
+    .copy-btn.copied { background: #E9F3E1; color: var(--moss); border-color: var(--moss); }
+    .file-list { display: flex; flex-direction: column; gap: 7px; }
+    .file-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid #E2E9F0;
+      background: #FAFBFD;
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: all 0.12s;
+    }
+    .file-link:hover { border-color: var(--slate); background: #EFF5FA; }
+    .file-pill {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .pill-pdf { background: #FCECE6; color: var(--rust); }
+    .pill-csv { background: #E6F1F8; color: var(--slate); }
+    .pill-md { background: #E9F3E1; color: var(--moss); }
+    .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .kpi {
+      border: 1px solid #E2E9F0;
+      border-radius: 9px;
+      padding: 9px 11px;
+      background: #FAFBFD;
+    }
+    .kpi-lbl { font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .kpi-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 15px; font-weight: 800; color: var(--navy); margin-top: 2px; }
+    .kpi-note { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 7px 0;
+      border-bottom: 1px solid #EEF2F6;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .check-item:last-child { border-bottom: none; }
+    .check-item input { margin-top: 2px; accent-color: var(--moss); width: 15px; height: 15px; cursor: pointer; }
+    .done-text { text-decoration: line-through; color: var(--muted); }
+    .folder-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #F0F5FA;
+      border: 1px dashed var(--slate);
+      border-radius: 9px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      color: var(--navy);
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-field { display: flex; flex-direction: column; gap: 4px; }
+    .form-field.full { grid-column: span 2; }
+    .form-field label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--slate); }
+    .form-field input, .form-field select {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 13px;
+      color: var(--navy);
+      background: #FFF;
+    }
+    .primary-btn {
+      background: var(--navy);
+      color: #FFFDF9;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .primary-btn:hover { background: var(--slate); }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .preset-chip {
+      border: 1px solid var(--border);
+      background: #FAFBFD;
+      color: var(--navy);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .preset-chip:hover { border-color: var(--rust); color: var(--rust); background: #FDF6F2; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Kingfisher QA Workbench</h1>
+      <p>3–4 Year Synthetic Onboarding &amp; Reconciliation Test Packs (Jan 2023 – Nov 2026) · Realistic Bank Statements &amp; 1-Click Copy</p>
+    </div>
+    <div class="hdr-links">
+      <a class="hdr-btn" href="packs/00_All_7_Kingfisher_Org_Folders.zip?download=1" download>📦 Download All 7 Org Folders (.zip)</a>
+      <a class="hdr-btn" href="https://kingfisher.ibislabs.cloud" target="_blank" rel="noopener">Open Kingfisher ↗</a>
+      <a class="hdr-btn" href="https://www.heronhoa.cloud" target="_blank" rel="noopener">Open Heron HOA ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="tabs" id="org-tabs"></div>
+    <div id="org-content"></div>
+  </main>
+
+  <script>
+    const PACKS = [
+      {
+        id: 'hoa',
+        tag: 'Community Association / HOA',
+        name: 'Harbor Mist Condominium HOA',
+        sub: '12 Units · Bank of America Combined Statement (••••6104)',
+        folderPath: 'C:\\dev\\Kingfisher_QA\\pack_hoa',
+        profile: [
+          { label: 'First Name', val: 'David' },
+          { label: 'Last Name', val: 'Morales' },
+          { label: 'Position', val: 'HOA Treasurer' },
+          { label: 'User Email', val: 'treasurer@harbormistcondo.example' },
+          { label: 'Organization Name', val: 'Harbor Mist Condominium HOA', full: true },
+          { label: 'Street Address', val: '1840 Harbor Mist Way' },
+          { label: 'Unit / Apt', val: 'Unit 101' },
+          { label: 'City / State / ZIP', val: 'Burien, WA 98146' },
+          { label: 'Phone', val: '(206) 555-0188' },
+          { label: 'Org Email', val: 'board@harbormistcondo.example' },
+          { label: 'EIN', val: '91-0005678' },
+          { label: 'Bank 1 (Checking)', val: 'Bank of America Operating Checking (••••6104)', full: true },
+          { label: 'Bank 2 (Reserve)', val: 'Bank of America Reserve Savings (••••6104)', full: true },
+        ],
+        kpis: [
+          { label: 'Checking Statement End (11/30)', val: '$85,988.30', note: 'Includes unentered $1.95 fee (+ Add & Match)' },
+          { label: 'Reserve Savings End (11/30)', val: '$46,469.50', note: 'Matches to the penny' },
+          { label: 'Checking Book Balance', val: '$85,954.75', note: '$35.50 stale check #2109 uncleared' },
+          { label: 'Total Assets (11/30/26)', val: '$134,394.25', note: 'AR $770 (Unit 302) · AP $1,280' },
+        ],
+        statements: [
+          { label: 'Bank of America Combined Statement (Checking + Savings ••••6104)', href: 'pack_hoa/07_bank_statements_2026_11/combined_checking_savings_6104_2026_11.pdf', pill: 'PDF' },
+        ],
+        invoices: [
+          { label: 'ClearFlow Gutter (Unpaid Nov 28 Bill — $1,280.00)', href: 'pack_hoa/06_sample_vendor_invoices/01_clearflow_gutter_unpaid_2026_11_28.pdf', pill: 'PDF' },
+          { label: 'Harbor Water & Sewer (Nov 2026 Invoice)', href: 'pack_hoa/06_sample_vendor_invoices/02_harbor_water_sewer_2026_11.pdf', pill: 'PDF' },
+          { label: 'Reimbursement Receipt 1 — LED Bulbs', href: 'pack_hoa/06_sample_vendor_invoices/03_reimbursement_receipt_1_bulbs.pdf', pill: 'PDF' },
+          { label: 'Reimbursement Receipt 2 — Postage', href: 'pack_hoa/06_sample_vendor_invoices/04_reimbursement_receipt_2_postage.pdf', pill: 'PDF' },
+        ],
+        dataFiles: [
+          { label: '01_chart_of_accounts.csv', href: 'pack_hoa/01_chart_of_accounts.csv', pill: 'CSV' },
+          { label: '02_customers_members_or_donors.csv (12 Units)', href: 'pack_hoa/02_customers_members_or_donors.csv', pill: 'CSV' },
+          { label: '03_vendors.csv', href: 'pack_hoa/03_vendors.csv', pill: 'CSV' },
+          { label: '04_plain_journal_2023_to_2026.csv (3.9 yrs)', href: 'pack_hoa/04_plain_journal_2023_to_2026.csv', pill: 'CSV' },
+          { label: '05_trial_balance_as_of_2026_11_30.csv', href: 'pack_hoa/05_trial_balance_as_of_2026_11_30.csv', pill: 'CSV' },
+          { label: '08_prior_year_budget_2026.csv', href: 'pack_hoa/08_prior_year_budget_2026.csv', pill: 'CSV' },
+        ],
+      },
+      {
+        id: 'gryffindor_hoa',
+        tag: 'HOA · Heron HOA Bridge Pack',
+        name: 'Gryffindor Bunks HOA',
+        sub: '8 Bunks · Gringotts Checking (••••7130) + Reserve (••••7139) · 3 Yrs',
+        folderPath: 'C:\\dev\\Kingfisher_QA\\pack_gryffindor_hoa',
+        profile: [
+          { label: 'First Name', val: 'Percy' },
+          { label: 'Last Name', val: 'Weasley' },
+          { label: 'Position', val: 'HOA Treasurer & Admin' },
+          { label: 'User Email', val: 'percy.w@hogwarts.edu' },
+          { label: 'Organization Name', val: 'Gryffindor Bunks HOA', full: true },
+          { label: 'Street Address', val: '700 Gryffindor Tower Lane' },
+          { label: 'City / State / ZIP', val: 'Burien, WA 98146' },
+          { label: 'Phone', val: '(206) 555-0713' },
+          { label: 'Org Email', val: 'board@gryffindorbunks.example' },
+          { label: 'EIN', val: '91-0007130' },
+          { label: 'Bank 1 (Checking)', val: 'Gringotts Operating Checking (••••7130)', full: true },
+          { label: 'Bank 2 (Reserve)', val: 'Gringotts Capital Reserve Savings (••••7139)', full: true },
+        ],
+        kpis: [
+          { label: 'Checking Statement End (11/30)', val: '$40,497.50', note: 'Includes unentered $2.50 Vault Fee (+ Add & Match)' },
+          { label: 'Reserve Savings End (11/30)', val: '$65,319.95', note: 'Matches to the penny' },
+          { label: 'Checking Book Balance', val: '$40,455.00', note: '$45.00 stale check #1402 (Zonko\'s) uncleared' },
+          { label: 'AR / AP (11/30/26)', val: 'AR $375 · AP $825', note: 'Bunk 204 unpaid · Hagrid Stone $825 open bill' },
+        ],
+        statements: [
+          { label: 'Gringotts Operating Checking Statement (••••7130)', href: 'pack_gryffindor_hoa/07_bank_statements_2026_11/gringotts_checking_7130_2026_11.pdf', pill: 'PDF' },
+          { label: 'Gringotts Capital Reserve Savings Statement (••••7139)', href: 'pack_gryffindor_hoa/07_bank_statements_2026_11/gringotts_reserve_7139_2026_11.pdf', pill: 'PDF' },
+        ],
+        invoices: [
+          { label: 'Hagrid Stone & Chimney (Unpaid Nov 28 Bill — $825.00)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/01_hagrid_stone_chimney_unpaid_2026_11_28.pdf', pill: 'PDF' },
+          { label: 'Hogsmeade Water & Sewer (Nov 2026 Invoice — $340.00)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/02_hogsmeade_water_sewer_2026_11.pdf', pill: 'PDF' },
+          { label: 'Ministry of Magic Accounting Software (Final $149/mo Bill!)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/03_mom_software_final_exorbitant_bill_2026_11.pdf', pill: 'PDF' },
+          { label: 'Diagon Power & Torchlight Co. (Nov 2026 — $265.00)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/04_diagon_power_torchlight_2026_11.pdf', pill: 'PDF' },
+          { label: 'Filch Waste & Owlery Disposal (Nov 2026 — $185.00)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/05_filch_waste_owlery_2026_11.pdf', pill: 'PDF' },
+          { label: 'Sprout Greenhouse & Grounds LLC (Nov 2026 — $420.00)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/06_sprout_greenhouse_grounds_2026_11.pdf', pill: 'PDF' },
+          { label: 'Ministry Mutual Property Insurance (Nov 2026 — $390.00)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/07_ministry_mutual_insurance_2026_11.pdf', pill: 'PDF' },
+          { label: '2027 Master Property Insurance — Annual ($14,400.00 · Billed 12/25/26)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/08_ministry_mutual_2027_master_property_insurance_2026_12_25.pdf', pill: 'PDF' },
+          { label: '2027 Earthquake Insurance — Annual ($8,750.00 · Billed 12/25/26)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/09_cascadia_seismic_2027_earthquake_insurance_2026_12_25.pdf', pill: 'PDF' },
+          { label: '2027 Directors & Officers (D&O) — Annual ($2,185.00 · Billed 12/25/26)', href: 'pack_gryffindor_hoa/06_sample_vendor_invoices/10_ministry_mutual_2027_directors_officers_insurance_2026_12_25.pdf', pill: 'PDF' },
+        ],
+        dataFiles: [
+          { label: '01_chart_of_accounts.csv (includes 1 unused account)', href: 'pack_gryffindor_hoa/01_chart_of_accounts.csv', pill: 'CSV' },
+          { label: '02_customers_members_or_donors.csv (8 Bunks)', href: 'pack_gryffindor_hoa/02_customers_members_or_donors.csv', pill: 'CSV' },
+          { label: '03_vendors.csv', href: 'pack_gryffindor_hoa/03_vendors.csv', pill: 'CSV' },
+          { label: '04_plain_journal_2024_to_2026.csv (3 Full Years)', href: 'pack_gryffindor_hoa/04_plain_journal_2024_to_2026.csv', pill: 'CSV' },
+          { label: '05_trial_balance_as_of_2026_11_30.csv', href: 'pack_gryffindor_hoa/05_trial_balance_as_of_2026_11_30.csv', pill: 'CSV' },
+          { label: '08_prior_year_budget_2026.csv', href: 'pack_gryffindor_hoa/08_prior_year_budget_2026.csv', pill: 'CSV' },
+        ],
+      },
+      {
+        id: 'hufflepuff_hoa',
+        tag: 'HOA · No Reserve Equity + 2 Stale Checks',
+        name: 'Hufflepuff Gardens HOA',
+        sub: '12 Units (Uniform $295) · Gringotts Checking (••••7240) + Reserve (••••7249)',
+        folderPath: 'C:\\dev\\Kingfisher_QA\\pack_hufflepuff_hoa',
+        profile: [
+          { label: 'First Name', val: 'Hannah' },
+          { label: 'Last Name', val: 'Abbott' },
+          { label: 'Position', val: 'HOA Treasurer' },
+          { label: 'User Email', val: 'hannah.a@hogwarts.edu' },
+          { label: 'Organization Name', val: 'Hufflepuff Gardens HOA', full: true },
+          { label: 'Street Address', val: '42 Badger Den Courtyard' },
+          { label: 'City / State / ZIP', val: 'Burien, WA 98146' },
+          { label: 'Phone', val: '(206) 555-0724' },
+          { label: 'Org Email', val: 'board@hufflepuffgardens.example' },
+          { label: 'EIN', val: '91-0007240' },
+          { label: 'Bank 1 (Checking)', val: 'Gringotts Operating Checking (••••7240)', full: true },
+          { label: 'Bank 2 (Reserve)', val: 'Gringotts Capital Reserve Savings (••••7249)', full: true },
+        ],
+        kpis: [
+          { label: 'Checking Statement End (11/30)', val: '$48,975.00', note: 'Includes unentered $15.00 Wire/Paper Fee (+ Add & Match)' },
+          { label: 'Reserve Savings End (11/30)', val: '$81,497.32', note: 'Reserve Equity = $0.00 (Rule 1 — No Reserve Equity Account!)' },
+          { label: 'Checking Book Balance', val: '$48,486.50', note: '2 stale checks uncleared: #1042 ($415.00) & #1055 ($88.50)' },
+          { label: 'AR / AP (11/30/26)', val: 'AR $295 · AP $640', note: 'Unit 206 unpaid · Sprout Grounds $640 open bill' },
+        ],
+        statements: [
+          { label: 'Gringotts Operating Checking Statement (••••7240)', href: 'pack_hufflepuff_hoa/07_bank_statements_2026_11/gringotts_checking_7240_2026_11.pdf', pill: 'PDF' },
+          { label: 'Gringotts Capital Reserve Savings Statement (••••7249)', href: 'pack_hufflepuff_hoa/07_bank_statements_2026_11/gringotts_reserve_7249_2026_11.pdf', pill: 'PDF' },
+        ],
+        invoices: [
+          { label: 'Sprout Greenhouse & Grounds (Unpaid Nov 28 Bill — $640.00)', href: 'pack_hufflepuff_hoa/06_sample_vendor_invoices/01_unpaid_nov_2026_repair_bill.pdf', pill: 'PDF' },
+          { label: 'Hogsmeade Water & Sewer (Nov 2026 Invoice)', href: 'pack_hufflepuff_hoa/06_sample_vendor_invoices/02_hogsmeade_water_sewer_2026_11.pdf', pill: 'PDF' },
+          { label: '2027 Master Property Insurance — Annual ($7,200.00 · Billed 12/25/26)', href: 'pack_hufflepuff_hoa/06_sample_vendor_invoices/03_ministry_mutual_2027_master_property_insurance_2026_12_25.pdf', pill: 'PDF' },
+        ],
+        dataFiles: [
+          { label: '00_onboarding_profile.md (Scenario Cheat Sheet)', href: 'pack_hufflepuff_hoa/00_onboarding_profile.md', pill: 'MD' },
+          { label: '01_chart_of_accounts.csv (No Reserve Equity line!)', href: 'pack_hufflepuff_hoa/01_chart_of_accounts.csv', pill: 'CSV' },
+          { label: '02_customers_members_or_donors.csv (12 Units · $295)', href: 'pack_hufflepuff_hoa/02_customers_members_or_donors.csv', pill: 'CSV' },
+          { label: '03_vendors.csv', href: 'pack_hufflepuff_hoa/03_vendors.csv', pill: 'CSV' },
+          { label: '04_plain_journal_2024_to_2026.csv (3 Full Years)', href: 'pack_hufflepuff_hoa/04_plain_journal_2024_to_2026.csv', pill: 'CSV' },
+          { label: '05_trial_balance_as_of_2026_11_30.csv', href: 'pack_hufflepuff_hoa/05_trial_balance_as_of_2026_11_30.csv', pill: 'CSV' },
+          { label: '08_prior_year_budget_2026.csv', href: 'pack_hufflepuff_hoa/08_prior_year_budget_2026.csv', pill: 'CSV' },
+        ],
+      },
+      {
+        id: 'slytherin_hoa',
+        tag: 'HOA · Stopped Mirroring in July + Custom Dues',
+        name: 'Slytherin Towers Condominium Association',
+        sub: '6 Units ($425–$680 Custom) · Gringotts Checking (••••7350) + Reserve (••••7359)',
+        folderPath: 'C:\\dev\\Kingfisher_QA\\pack_slytherin_hoa',
+        profile: [
+          { label: 'First Name', val: 'Draco' },
+          { label: 'Last Name', val: 'Malfoy' },
+          { label: 'Position', val: 'HOA Treasurer' },
+          { label: 'User Email', val: 'draco.m@hogwarts.edu' },
+          { label: 'Organization Name', val: 'Slytherin Towers Condominium Association', full: true },
+          { label: 'Street Address', val: '100 Dungeon Waterfront Way' },
+          { label: 'City / State / ZIP', val: 'Burien, WA 98146' },
+          { label: 'Phone', val: '(206) 555-0735' },
+          { label: 'Org Email', val: 'board@slytherintowers.example' },
+          { label: 'EIN', val: '91-0007350' },
+          { label: 'Bank 1 (Checking)', val: 'Gringotts Operating Checking (••••7350)', full: true },
+          { label: 'Bank 2 (Reserve)', val: 'Gringotts Capital Reserve Savings (••••7359)', full: true },
+        ],
+        kpis: [
+          { label: 'Checking Statement End (11/30)', val: '$67,313.50', note: 'Includes unentered $4.00 Paper Statement Fee (+ Add & Match)' },
+          { label: 'Reserve Savings End (11/30)', val: '$96,558.29', note: 'Reserve Equity = $90,278.36 ($6,279.93 Jul–Nov variance!)' },
+          { label: 'Checking Book Balance', val: '$67,107.50', note: '$210.00 stale check #3019 (Borgin & Burkes) uncleared' },
+          { label: 'AR / AP (11/30/26)', val: 'AR $425 · AP $950', note: 'Suite 202 unpaid · Borgin & Burkes $950 open bill' },
+        ],
+        statements: [
+          { label: 'Gringotts Operating Checking Statement (••••7350)', href: 'pack_slytherin_hoa/07_bank_statements_2026_11/gringotts_checking_7350_2026_11.pdf', pill: 'PDF' },
+          { label: 'Gringotts Capital Reserve Savings Statement (••••7359)', href: 'pack_slytherin_hoa/07_bank_statements_2026_11/gringotts_reserve_7359_2026_11.pdf', pill: 'PDF' },
+        ],
+        invoices: [
+          { label: 'Borgin & Burkes Plumbing (Unpaid Nov 28 Bill — $950.00)', href: 'pack_slytherin_hoa/06_sample_vendor_invoices/01_unpaid_nov_2026_repair_bill.pdf', pill: 'PDF' },
+          { label: 'Hogsmeade Water & Sewer (Nov 2026 Invoice)', href: 'pack_slytherin_hoa/06_sample_vendor_invoices/02_hogsmeade_water_sewer_2026_11.pdf', pill: 'PDF' },
+          { label: '2027 Directors & Officers (D&O) — Annual ($2,400.00 · Billed 12/25/26)', href: 'pack_slytherin_hoa/06_sample_vendor_invoices/03_ministry_mutual_2027_directors_officers_insurance_2026_12_25.pdf', pill: 'PDF' },
+          { label: '2027 Earthquake Insurance — Annual ($9,600.00 · Billed 12/25/26)', href: 'pack_slytherin_hoa/06_sample_vendor_invoices/04_cascadia_seismic_2027_earthquake_insurance_2026_12_25.pdf', pill: 'PDF' },
+        ],
+        dataFiles: [
+          { label: '00_onboarding_profile.md (Scenario Cheat Sheet)', href: 'pack_slytherin_hoa/00_onboarding_profile.md', pill: 'MD' },
+          { label: '01_chart_of_accounts.csv', href: 'pack_slytherin_hoa/01_chart_of_accounts.csv', pill: 'CSV' },
+          { label: '02_customers_members_or_donors.csv (6 Units · Custom Dues)', href: 'pack_slytherin_hoa/02_customers_members_or_donors.csv', pill: 'CSV' },
+          { label: '03_vendors.csv', href: 'pack_slytherin_hoa/03_vendors.csv', pill: 'CSV' },
+          { label: '04_plain_journal_2024_to_2026.csv (3 Full Years)', href: 'pack_slytherin_hoa/04_plain_journal_2024_to_2026.csv', pill: 'CSV' },
+          { label: '05_trial_balance_as_of_2026_11_30.csv', href: 'pack_slytherin_hoa/05_trial_balance_as_of_2026_11_30.csv', pill: 'CSV' },
+          { label: '08_prior_year_budget_2026.csv', href: 'pack_slytherin_hoa/08_prior_year_budget_2026.csv', pill: 'CSV' },
+        ],
+      },
+      {
+        id: 'ravenclaw_hoa',
+        tag: 'HOA · Interest Never Swept + Leftover OBE',
+        name: 'Ravenclaw Observatory Townhomes HOA',
+        sub: '10 Units (2-Tier $320/$410) · Gringotts Checking (••••7460) + Reserve (••••7469)',
+        folderPath: 'C:\\dev\\Kingfisher_QA\\pack_ravenclaw_hoa',
+        profile: [
+          { label: 'First Name', val: 'Padma' },
+          { label: 'Last Name', val: 'Patil' },
+          { label: 'Position', val: 'HOA Treasurer' },
+          { label: 'User Email', val: 'padma.p@hogwarts.edu' },
+          { label: 'Organization Name', val: 'Ravenclaw Observatory Townhomes HOA', full: true },
+          { label: 'Street Address', val: '88 Eagle Spire Terrace' },
+          { label: 'City / State / ZIP', val: 'Burien, WA 98146' },
+          { label: 'Phone', val: '(206) 555-0746' },
+          { label: 'Org Email', val: 'board@ravenclawobservatory.example' },
+          { label: 'EIN', val: '91-0007460' },
+          { label: 'Bank 1 (Checking)', val: 'Gringotts Operating Checking (••••7460)', full: true },
+          { label: 'Bank 2 (Reserve)', val: 'Gringotts Capital Reserve Savings (••••7469)', full: true },
+        ],
+        kpis: [
+          { label: 'Checking Statement End (11/30)', val: '$59,190.50', note: 'Includes unentered $12.00 Lockbox Fee (+ Add & Match)' },
+          { label: 'Reserve Savings End (11/30)', val: '$77,519.73', note: 'Reserve Equity = $70,000.00 ($7,519.73 = exact unswept interest!)' },
+          { label: 'Checking Book Balance', val: '$58,927.50', note: '$275.00 stale check #2088 · Leftover $1,450 Opening Balance Equity!' },
+          { label: 'AR / AP (11/30/26)', val: 'AR $410 · AP $1,180', note: 'Spire 2B unpaid · Ollivanders Glass $1,180 open bill' },
+        ],
+        statements: [
+          { label: 'Gringotts Operating Checking Statement (••••7460)', href: 'pack_ravenclaw_hoa/07_bank_statements_2026_11/gringotts_checking_7460_2026_11.pdf', pill: 'PDF' },
+          { label: 'Gringotts Capital Reserve Savings Statement (••••7469)', href: 'pack_ravenclaw_hoa/07_bank_statements_2026_11/gringotts_reserve_7469_2026_11.pdf', pill: 'PDF' },
+        ],
+        invoices: [
+          { label: 'Ollivanders Skylight & Glass (Unpaid Nov 28 Bill — $1,180.00)', href: 'pack_ravenclaw_hoa/06_sample_vendor_invoices/01_unpaid_nov_2026_repair_bill.pdf', pill: 'PDF' },
+          { label: 'Hogsmeade Water & Sewer (Nov 2026 Invoice)', href: 'pack_ravenclaw_hoa/06_sample_vendor_invoices/02_hogsmeade_water_sewer_2026_11.pdf', pill: 'PDF' },
+          { label: '2027 Master Property Insurance — Annual ($6,600.00 · Billed 12/25/26)', href: 'pack_ravenclaw_hoa/06_sample_vendor_invoices/03_ministry_mutual_2027_master_property_insurance_2026_12_25.pdf', pill: 'PDF' },
+        ],
+        dataFiles: [
+          { label: '00_onboarding_profile.md (Scenario Cheat Sheet)', href: 'pack_ravenclaw_hoa/00_onboarding_profile.md', pill: 'MD' },
+          { label: '01_chart_of_accounts.csv (includes Opening Balance Equity!)', href: 'pack_ravenclaw_hoa/01_chart_of_accounts.csv', pill: 'CSV' },
+          { label: '02_customers_members_or_donors.csv (10 Units · 2-Tier Dues)', href: 'pack_ravenclaw_hoa/02_customers_members_or_donors.csv', pill: 'CSV' },
+          { label: '03_vendors.csv', href: 'pack_ravenclaw_hoa/03_vendors.csv', pill: 'CSV' },
+          { label: '04_plain_journal_2024_to_2026.csv (3 Full Years)', href: 'pack_ravenclaw_hoa/04_plain_journal_2024_to_2026.csv', pill: 'CSV' },
+          { label: '05_trial_balance_as_of_2026_11_30.csv', href: 'pack_ravenclaw_hoa/05_trial_balance_as_of_2026_11_30.csv', pill: 'CSV' },
+          { label: '08_prior_year_budget_2026.csv', href: 'pack_ravenclaw_hoa/08_prior_year_budget_2026.csv', pill: 'CSV' },
+        ],
+      },
+      {
+        id: 'small_business',
+        tag: 'Very Small Business / LLC',
+        name: 'Cedar & Pine Design Studio LLC',
+        sub: 'Chase Checking (••••4812) + Tax Savings (••••4819) + Card (••••9021)',
+        folderPath: 'C:\\dev\\Kingfisher_QA\\pack_small_business',
+        profile: [
+          { label: 'First Name', val: 'Maya' },
+          { label: 'Last Name', val: 'Lin' },
+          { label: 'Position', val: 'Owner & Principal Designer' },
+          { label: 'User Email', val: 'maya@cedarpinedesign.example' },
+          { label: 'Organization Name', val: 'Cedar & Pine Design Studio LLC', full: true },
+          { label: 'Street Address', val: '412 SW 152nd St' },
+          { label: 'Suite / Unit', val: 'Suite 2B' },
+          { label: 'City / State / ZIP', val: 'Burien, WA 98166' },
+          { label: 'Phone', val: '(206) 555-0142' },
+          { label: 'Org Email', val: 'info@cedarpinedesign.example' },
+          { label: 'EIN', val: '91-0001234' },
+          { label: 'Bank 1 (Checking)', val: 'Chase Operating Checking (••••4812)', full: true },
+          { label: 'Bank 2 (Tax Savings)', val: 'Chase Quarterly Tax Savings (••••4819)', full: true },
+        ],
+        kpis: [
+          { label: 'Checking Statement End (11/30)', val: '$147,624.60', note: 'Includes unentered $12.00 fee (+ Add & Match)' },
+          { label: 'Tax Savings End (11/30)', val: '$34,399.75', note: 'Matches to the penny' },
+          { label: 'Checking Book Balance', val: '$147,601.10', note: '$35.50 stale check #1042 uncleared' },
+          { label: 'Total Assets (11/30/26)', val: '$183,650.85', note: 'AR $1,450 · AP $875 (Apex Copywriting)' },
+        ],
+        statements: [
+          { label: 'Chase Business Checking Statement (••••4812)', href: 'pack_small_business/07_bank_statements_2026_11/checking_4812_2026_11.pdf', pill: 'PDF' },
+          { label: 'Chase Quarterly Tax Savings Statement (••••4819)', href: 'pack_small_business/07_bank_statements_2026_11/savings_4819_2026_11.pdf', pill: 'PDF' },
+        ],
+        invoices: [
+          { label: 'Apex Copywriting (Unpaid Nov 28 Bill — $875.00)', href: 'pack_small_business/06_sample_vendor_invoices/01_apex_copywriting_unpaid_2026_11_28.pdf', pill: 'PDF' },
+          { label: 'Cascadia Utility Co (Nov 2026 Invoice)', href: 'pack_small_business/06_sample_vendor_invoices/02_cascadia_utility_2026_11.pdf', pill: 'PDF' },
+          { label: 'Reimbursement Receipt 1 — Paper Stock', href: 'pack_small_business/06_sample_vendor_invoices/03_reimbursement_receipt_1_paper.pdf', pill: 'PDF' },
+          { label: 'Reimbursement Receipt 2 — Courier', href: 'pack_small_business/06_sample_vendor_invoices/04_reimbursement_receipt_2_courier.pdf', pill: 'PDF' },
+        ],
+        dataFiles: [
+          { label: '01_chart_of_accounts.csv', href: 'pack_small_business/01_chart_of_accounts.csv', pill: 'CSV' },
+          { label: '02_customers_members_or_donors.csv (Clients)', href: 'pack_small_business/02_customers_members_or_donors.csv', pill: 'CSV' },
+          { label: '03_vendors.csv', href: 'pack_small_business/03_vendors.csv', pill: 'CSV' },
+          { label: '04_plain_journal_2023_to_2026.csv (3.9 yrs)', href: 'pack_small_business/04_plain_journal_2023_to_2026.csv', pill: 'CSV' },
+          { label: '05_trial_balance_as_of_2026_11_30.csv', href: 'pack_small_business/05_trial_balance_as_of_2026_11_30.csv', pill: 'CSV' },
+          { label: '08_prior_year_budget_2026.csv', href: 'pack_small_business/08_prior_year_budget_2026.csv', pill: 'CSV' },
+        ],
+      },
+      {
+        id: 'nonprofit',
+        tag: '501(c)(3) Nonprofit',
+        name: 'Puget Sound Youth Music Collective',
+        sub: 'BECU Operating Checking (••••3310) + Restricted Scholarship Savings (••••3388)',
+        folderPath: 'C:\\dev\\Kingfisher_QA\\pack_nonprofit',
+        profile: [
+          { label: 'First Name', val: 'Samira' },
+          { label: 'Last Name', val: 'Patel' },
+          { label: 'Position', val: 'Volunteer Treasurer' },
+          { label: 'User Email', val: 'treasurer@psymc.example' },
+          { label: 'Organization Name', val: 'Puget Sound Youth Music Collective', full: true },
+          { label: 'Street Address', val: '910 SW 151st St' },
+          { label: 'Unit / Suite', val: '' },
+          { label: 'City / State / ZIP', val: 'Burien, WA 98166' },
+          { label: 'Phone', val: '(206) 555-0199' },
+          { label: 'Org Email', val: 'info@psymc.example' },
+          { label: 'EIN', val: '91-0009012' },
+          { label: 'Bank 1 (Checking)', val: 'BECU Operating Checking (••••3310)', full: true },
+          { label: 'Bank 2 (Scholarship)', val: 'BECU Restricted Scholarship Savings (••••3388)', full: true },
+        ],
+        kpis: [
+          { label: 'Checking Statement End (11/30)', val: '$47,928.50', note: 'Includes unentered $12.00 fee (+ Add & Match)' },
+          { label: 'Scholarship Savings End (11/30)', val: '$24,536.70', note: 'Matches to the penny' },
+          { label: 'Checking Book Balance', val: '$47,905.00', note: '$35.50 stale check #3018 uncleared' },
+          { label: 'Total Assets (11/30/26)', val: '$72,591.70', note: 'AP $620 (Olympic Piano)' },
+        ],
+        statements: [
+          { label: 'BECU Organizational Checking Statement (••••3310)', href: 'pack_nonprofit/07_bank_statements_2026_11/checking_3310_2026_11.pdf', pill: 'PDF' },
+          { label: 'BECU Restricted Scholarship Savings Statement (••••3388)', href: 'pack_nonprofit/07_bank_statements_2026_11/savings_3388_2026_11.pdf', pill: 'PDF' },
+        ],
+        invoices: [
+          { label: 'Olympic Piano Service (Unpaid Nov 28 Bill — $620.00)', href: 'pack_nonprofit/06_sample_vendor_invoices/01_olympic_piano_unpaid_2026_11_28.pdf', pill: 'PDF' },
+          { label: 'Burien Community Hall (Nov 2026 Rent Invoice)', href: 'pack_nonprofit/06_sample_vendor_invoices/02_burien_community_hall_2026_11.pdf', pill: 'PDF' },
+          { label: 'Reimbursement Receipt 1 — Concert Programs', href: 'pack_nonprofit/06_sample_vendor_invoices/03_reimbursement_receipt_1_programs.pdf', pill: 'PDF' },
+          { label: 'Reimbursement Receipt 2 — Sheet Music', href: 'pack_nonprofit/06_sample_vendor_invoices/04_reimbursement_receipt_2_music.pdf', pill: 'PDF' },
+        ],
+        dataFiles: [
+          { label: '01_chart_of_accounts.csv', href: 'pack_nonprofit/01_chart_of_accounts.csv', pill: 'CSV' },
+          { label: '02_customers_members_or_donors.csv (Donors)', href: 'pack_nonprofit/02_customers_members_or_donors.csv', pill: 'CSV' },
+          { label: '03_vendors.csv', href: 'pack_nonprofit/03_vendors.csv', pill: 'CSV' },
+          { label: '04_plain_journal_2023_to_2026.csv (3.9 yrs)', href: 'pack_nonprofit/04_plain_journal_2023_to_2026.csv', pill: 'CSV' },
+          { label: '05_trial_balance_as_of_2026_11_30.csv', href: 'pack_nonprofit/05_trial_balance_as_of_2026_11_30.csv', pill: 'CSV' },
+          { label: '08_prior_year_budget_2026.csv', href: 'pack_nonprofit/08_prior_year_budget_2026.csv', pill: 'CSV' },
+        ],
+      },
+    ];
+
+    const QA_STEPS = [
+      '1. Create Account with First Name, Last Name, Position & Password eye toggle',
+      '2. Onboarding Step 1: Select Entity Type (confirm collapse banner) & Starting Source',
+      '3. Onboarding Step 2: Drop the realistic Bank Statement PDF to auto-fill Org, Address, Unit & Step 3 Banks',
+      '4. Onboarding Step 3: Verify masked Last-4 digits & complete workspace creation',
+      '5. Import 2023–2026 plain CSV data & verify 2026-11-30 Trial Balance matches to $0.00',
+      '6. Enter unpaid Nov 28 Vendor Invoice PDF (verify PDF auto-fill + automatic attachment)',
+      '7. Reconcile Nov 2026 Bank Statement PDF(s), use + Add & Match for bank fee, verify stale check stays uncleared',
+      '8. Complete Month-End Close Wizard, sign statements (KF-SIG), attach 2 receipts to reimbursement & seal to Audit Vault',
+      '9. Build 2027 Annual Budget from 2026 actuals / budget CSV and export official PDF',
+    ];
+
+    let activeId = 'hoa';
+
+    const STUDIO_PRESETS = {
+      boa_hoa_combined: {
+        bankName: 'Bank of America',
+        brandColor: '#012169',
+        accentColor: '#E31837',
+        mode: 'combined_same_last4',
+        orgName: 'Soundview Terrace Condominium HOA',
+        street: '2450 Marine View Dr SW',
+        unit: 'Unit 402',
+        city: 'Des Moines',
+        state: 'WA',
+        zip: '98198',
+        acctFormat: 'spaced',
+        last4Primary: '7742',
+        last4Secondary: '7742',
+        last4Card: '9910',
+        checkingEnd: '38420.55',
+        savingsEnd: '91250.00',
+        cardEnd: '1284.40',
+        allCaps: true,
+        twoColumnHeader: true,
+      },
+      chase_biz_single: {
+        bankName: 'JPMorgan Chase Bank, N.A.',
+        brandColor: '#114B91',
+        accentColor: '#2589D4',
+        mode: 'single_checking',
+        orgName: 'Rainier Craft Woodworks LLC',
+        street: '815 Industrial Way',
+        unit: 'Suite 104',
+        city: 'Tacoma',
+        state: 'WA',
+        zip: '98421',
+        acctFormat: 'number_label',
+        last4Primary: '5519',
+        last4Secondary: '5520',
+        last4Card: '8104',
+        checkingEnd: '64120.00',
+        savingsEnd: '15000.00',
+        cardEnd: '2410.15',
+        allCaps: true,
+        twoColumnHeader: true,
+      },
+      becu_np_savings: {
+        bankName: 'BECU',
+        brandColor: '#A41E35',
+        accentColor: '#334155',
+        mode: 'single_savings',
+        orgName: 'Olympic Peninsula Trail Alliance',
+        street: 'P.O. Box 1408',
+        unit: '',
+        city: 'Port Townsend',
+        state: 'WA',
+        zip: '98368',
+        acctFormat: 'masked',
+        last4Primary: '2190',
+        last4Secondary: '2198',
+        last4Card: '6012',
+        checkingEnd: '19200.00',
+        savingsEnd: '54810.25',
+        cardEnd: '412.00',
+        allCaps: false,
+        twoColumnHeader: false,
+      },
+      wells_triple_combined: {
+        bankName: 'Wells Fargo',
+        brandColor: '#B31B1B',
+        accentColor: '#D4A017',
+        mode: 'combined_triple',
+        orgName: 'Cascadia Community Food Pantry',
+        street: '310 E Pine St',
+        unit: 'Bldg B',
+        city: 'Seattle',
+        state: 'WA',
+        zip: '98122',
+        acctFormat: 'spaced',
+        last4Primary: '3041',
+        last4Secondary: '3099',
+        last4Card: '4488',
+        checkingEnd: '27950.40',
+        savingsEnd: '62300.00',
+        cardEnd: '985.20',
+        allCaps: true,
+        twoColumnHeader: true,
+      },
+      amex_credit_card: {
+        bankName: 'Capital One',
+        brandColor: '#004977',
+        accentColor: '#D03027',
+        mode: 'single_card',
+        orgName: 'Northwind Consulting Group LLC',
+        street: '1200 Westlake Ave N',
+        unit: 'Suite 810',
+        city: 'Seattle',
+        state: 'WA',
+        zip: '98109',
+        acctFormat: 'masked',
+        last4Primary: '9102',
+        last4Secondary: '9103',
+        last4Card: '6631',
+        checkingEnd: '42000.00',
+        savingsEnd: '12000.00',
+        cardEnd: '3189.75',
+        allCaps: true,
+        twoColumnHeader: true,
+      },
+    };
+
+    let studio = { ...STUDIO_PRESETS.boa_hoa_combined };
+
+    function hexToRgb(hex) {
+      const clean = hex.replace('#', '');
+      return [
+        parseInt(clean.slice(0, 2), 16) || 30,
+        parseInt(clean.slice(2, 4), 16) || 45,
+        parseInt(clean.slice(4, 6), 16) || 61,
+      ];
+    }
+
+    function fmtAcctNum(last4, style) {
+      const clean4 = (last4 || '1234').replace(/\D/g, '').slice(-4).padStart(4, '0');
+      if (style === 'spaced') return 'Account # 0000 6017 ' + clean4;
+      if (style === 'masked') return 'Account ending ••••' + clean4;
+      return 'Account Number: 000000' + clean4;
+    }
+
+    function generateStudioPdf() {
+      if (!window.jspdf || !window.jspdf.jsPDF) {
+        alert('jsPDF is still loading — make sure you have internet access or run rebuild_realistic_statements.mjs locally.');
+        return;
+      }
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF({ orientation: 'portrait', unit: 'pt', format: 'letter' });
+      const PAGE_W = 612, PAGE_H = 792, LEFT = 46, RIGHT = PAGE_W - 46, WIDTH = RIGHT - LEFT;
+      const primaryRgb = hexToRgb(studio.brandColor);
+      const accentRgb = hexToRgb(studio.accentColor);
+
+      const sections = [];
+      if (studio.mode === 'single_checking' || studio.mode.startsWith('combined')) {
+        const end = parseFloat(studio.checkingEnd) || 25000;
+        sections.push({
+          heading: 'Your checking account',
+          subtitle: studio.bankName + ' Operating Checking',
+          acctLine: fmtAcctNum(studio.last4Primary, studio.acctFormat),
+          beg: end - 1425.5,
+          dep: 3250.0,
+          wd: -1824.5,
+          end,
+          txs: [
+            ['11/12/26', 'Deposit — Customer / Member Payments', 'DEP-1112', 3250.0],
+            ['11/18/26', 'City Utility Services — Monthly Autopay', 'AUTO-1118', -1120.0],
+            ['11/24/26', 'Northwest Maintenance LLC — Check #1084', 'CHK-1084', -692.5],
+            ['11/30/26', 'Monthly Account Maintenance Fee', 'BANK-FEE', -12.0],
+          ],
+        });
+      }
+      if (studio.mode === 'single_savings' || studio.mode.startsWith('combined')) {
+        const end = parseFloat(studio.savingsEnd) || 40000;
+        const l4 = studio.mode === 'combined_same_last4' ? studio.last4Primary : studio.last4Secondary;
+        sections.push({
+          heading: 'Your savings account',
+          subtitle: studio.bankName + ' Reserve / Money Market Savings',
+          acctLine: fmtAcctNum(l4, studio.acctFormat),
+          beg: end - 514.25,
+          dep: 514.25,
+          wd: 0,
+          end,
+          txs: [
+            ['11/25/26', 'Transfer from Operating Checking', 'TXF-1125', 500.0],
+            ['11/30/26', 'Monthly Savings Interest Earned', 'INT-1130', 14.25],
+          ],
+        });
+      }
+      if (studio.mode === 'single_card' || studio.mode === 'combined_triple') {
+        const end = parseFloat(studio.cardEnd) || 1250;
+        sections.push({
+          heading: 'Business Credit Card Account',
+          subtitle: studio.bankName + ' Visa Business Cardmember Statement',
+          acctLine: fmtAcctNum(studio.last4Card, studio.acctFormat),
+          beg: end - 310.4,
+          dep: -450.0,
+          wd: 760.4,
+          end,
+          txs: [
+            ['11/10/26', 'Payment Thank You — ACH Autopay', 'PAY-1110', -450.0],
+            ['11/14/26', 'Home Depot — Maintenance Supplies', 'POS-1114', 418.9],
+            ['11/21/26', 'Adobe & Cloud Software Subscriptions', 'POS-1121', 341.5],
+          ],
+        });
+      }
+
+      const fmt$ = (n) => (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const maybeCaps = (s) => (studio.allCaps ? s.toUpperCase() : s);
+      const streetLine = studio.unit.trim() ? `${studio.street.trim()} ${studio.unit.trim()}` : studio.street.trim();
+      const cszLine = `${studio.city.trim()}, ${studio.state.trim().toUpperCase()} ${studio.zip.trim()}`;
+
+      sections.forEach((sec, idx) => {
+        if (idx > 0) doc.addPage();
+        doc.setFillColor(...primaryRgb); doc.rect(0, 0, PAGE_W, 12, 'F');
+        doc.setFillColor(...accentRgb); doc.rect(0, 12, PAGE_W, 3, 'F');
+        doc.setFont('helvetica', 'bold'); doc.setFontSize(18); doc.setTextColor(...primaryRgb);
+        doc.text(studio.bankName, LEFT, 44);
+        doc.setFont('helvetica', 'normal'); doc.setFontSize(8); doc.setTextColor(95, 108, 122);
+        doc.text('P.O. Box 15284, Wilmington, DE 19850  •  Page ' + (idx + 1) + ' of ' + sections.length, LEFT, 57);
+
+        let y = 92;
+        if (idx === 0) {
+          doc.setFont('helvetica', 'bold'); doc.setFontSize(9.5); doc.setTextColor(22, 32, 44);
+          doc.text(maybeCaps(studio.orgName), LEFT, y);
+          doc.setFont('helvetica', 'normal'); doc.setFontSize(9);
+          doc.text(maybeCaps(streetLine), LEFT, y + 13);
+          doc.text(maybeCaps(cszLine), LEFT, y + 26);
+
+          if (studio.twoColumnHeader) {
+            doc.setFont('helvetica', 'bold'); doc.setFontSize(8.5); doc.setTextColor(...primaryRgb);
+            doc.text('STATEMENT PERIOD', RIGHT, y, { align: 'right' });
+            doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor(22, 32, 44);
+            doc.text('November 1, 2026 to November 30, 2026', RIGHT, y + 13, { align: 'right' });
+            doc.setFontSize(8); doc.setTextColor(100, 112, 125);
+            doc.text(sections.length > 1 ? 'Combined Business Statement' : sec.subtitle, RIGHT, y + 26, { align: 'right' });
+          } else {
+            doc.setFontSize(8.5); doc.setTextColor(90, 102, 115);
+            doc.text('Statement Period: November 1, 2026 to November 30, 2026', LEFT, y + 44);
+          }
+          y = 156;
+        }
+
+        doc.setDrawColor(...primaryRgb); doc.setLineWidth(1.3); doc.line(LEFT, y, RIGHT, y);
+        y += 18;
+        doc.setFont('helvetica', 'bold'); doc.setFontSize(13.5); doc.setTextColor(...primaryRgb);
+        doc.text(sec.heading, LEFT, y);
+        doc.setFont('courier', 'bold'); doc.setFontSize(9.5); doc.setTextColor(22, 32, 44);
+        doc.text(sec.acctLine, RIGHT, y, { align: 'right' });
+        doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5); doc.setTextColor(80, 92, 106);
+        doc.text('for November 1, 2026 to November 30, 2026', LEFT, y + 14);
+        y += 30;
+
+        doc.setFillColor(248, 250, 252); doc.setDrawColor(203, 213, 225); doc.setLineWidth(0.7);
+        doc.roundedRect(LEFT, y, WIDTH, 98, 4, 4, 'FD');
+        const rows = [
+          ['Beginning balance on November 1, 2026', fmt$(sec.beg), false],
+          ['Deposits and other credits', fmt$(sec.dep), false],
+          ['Withdrawals and other debits', fmt$(sec.wd), false],
+          ['Ending balance on November 30, 2026', fmt$(sec.end), true],
+        ];
+        let sy = y + 24;
+        rows.forEach(([lbl, val, bold]) => {
+          doc.setFont('helvetica', bold ? 'bold' : 'normal'); doc.setFontSize(bold ? 9.5 : 9); doc.setTextColor(22, 32, 44);
+          doc.text(lbl, LEFT + 12, sy);
+          doc.setFont('courier', bold ? 'bold' : 'normal');
+          doc.text(val, RIGHT - 12, sy, { align: 'right' });
+          sy += 20;
+        });
+        y += 120;
+
+        doc.setFont('helvetica', 'bold'); doc.setFontSize(10); doc.setTextColor(...primaryRgb);
+        doc.text('Account Activity', LEFT, y);
+        y += 16;
+        sec.txs.forEach(([dt, desc, ref, amt]) => {
+          doc.setFont('courier', 'normal'); doc.setFontSize(8.5); doc.setTextColor(30, 41, 59);
+          doc.text(dt, LEFT + 6, y);
+          doc.setFont('helvetica', 'normal'); doc.text(desc, LEFT + 74, y);
+          doc.setFont('courier', 'normal'); doc.setTextColor(100, 116, 139); doc.text(ref, RIGHT - 140, y);
+          doc.setFont('courier', 'bold'); doc.setTextColor(22, 32, 44); doc.text(fmt$(amt), RIGHT - 6, y, { align: 'right' });
+          y += 20;
+        });
+
+        doc.setFont('helvetica', 'italic'); doc.setFontSize(7.5); doc.setTextColor(125, 135, 148);
+        doc.text('SYNTHETIC TEST STATEMENT GENERATED IN KINGFISHER QA STUDIO — NOT A REAL BANK DOCUMENT', LEFT, PAGE_H - 30);
+      });
+
+      const slug = studio.orgName.toLowerCase().replace(/[^a-z0-9]+/g, '_').slice(0, 32);
+      doc.save(`${slug}_${studio.mode}_2026_11.pdf`);
+    }
+
+    function applyStudioPreset(key) {
+      studio = { ...STUDIO_PRESETS[key] };
+      render();
+    }
+
+    function loadChecks(orgId) {
+      try {
+        return JSON.parse(localStorage.getItem('kf_qa_checks_' + orgId) || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function saveCheck(orgId, idx, checked) {
+      const state = loadChecks(orgId);
+      state[idx] = checked;
+      localStorage.setItem('kf_qa_checks_' + orgId, JSON.stringify(state));
+      render();
+    }
+
+    function copyText(btn, text) {
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied ✓';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.classList.remove('copied');
+        }, 1200);
+      });
+    }
+
+    const BOOKKEEPER_PROFILES = [
+      {
+        id: 'bk_jordan_rivera',
+        tag: 'Bookkeeper · HOA Specialist',
+        name: 'Jordan Rivera — Soundview HOA Bookkeeping LLC',
+        roleBadge: 'Test Role: Bookkeeper (Full Access)',
+        accepting: 'Yes — Accepting New Clients',
+        specialties: 'HOAs & Condos, Non-Profits & Booster Clubs',
+        fields: [
+          { label: 'First Name', val: 'Jordan' },
+          { label: 'Last Name', val: 'Rivera' },
+          { label: 'Practice / Firm Name', val: 'Soundview HOA Bookkeeping LLC', full: true },
+          { label: 'CPA License / Certification', val: 'NACPB Certified Public Bookkeeper #88412', full: true },
+          { label: 'States / Regions Served', val: 'Washington (Puget Sound & Remote Nationwide)', full: true },
+          { label: 'Business Phone', val: '(206) 555-0147' },
+          { label: 'Years of Experience', val: '9 years' },
+          { label: 'Typical Pricing / Rate Note', val: 'From $150/mo per small HOA (under 40 units)', full: true },
+          { label: 'Suggested Email', val: 'jordan@soundviewhoabooks.example', full: true },
+          { label: 'Short Bio', val: 'Dedicated bookkeeper for self-managed condominiums and neighborhood HOAs in Washington. Clean monthly bank reconciliations, reserve fund tracking, and board-ready PDF packets.', full: true },
+        ],
+      },
+      {
+        id: 'cpa_patricia_chen',
+        tag: 'Licensed CPA · Full-Service & Tax',
+        name: 'Patricia Chen, CPA — Cascadia Community CPA Group PLLC',
+        roleBadge: 'Test Role: Bookkeeper or Auditor',
+        accepting: 'Yes — Accepting New Clients',
+        specialties: 'HOAs & Condos, Small Businesses, Non-Profits & Booster Clubs',
+        fields: [
+          { label: 'First Name', val: 'Patricia' },
+          { label: 'Last Name', val: 'Chen' },
+          { label: 'Practice / Firm Name', val: 'Cascadia Community CPA Group PLLC', full: true },
+          { label: 'CPA License / Certification', val: 'WA CPA #38412 (Active)', full: true },
+          { label: 'States / Regions Served', val: 'Washington, Oregon, Idaho', full: true },
+          { label: 'Business Phone', val: '(425) 555-0193' },
+          { label: 'Years of Experience', val: '14 years' },
+          { label: 'Typical Pricing / Rate Note', val: 'From $250/mo full-service; $650 annual HOA review & Form 1120-H', full: true },
+          { label: 'Suggested Email', val: 'pchen@cascadiacommunitycpa.example', full: true },
+          { label: 'Short Bio', val: 'Licensed Washington CPA specializing in small HOA tax filings (Form 1120-H), annual reserve reconciliations, and audit-ready financial statements for community boards and small LLCs.', full: true },
+        ],
+      },
+      {
+        id: 'bk_marcus_vance',
+        tag: 'Bookkeeper · Small Biz & Boosters',
+        name: 'Marcus Vance — Evergreen Small Biz & Booster Books',
+        roleBadge: 'Test Role: Bookkeeper (Multi-Entity)',
+        accepting: 'Yes — Accepting New Clients',
+        specialties: 'Small Businesses, Non-Profits & Booster Clubs',
+        fields: [
+          { label: 'First Name', val: 'Marcus' },
+          { label: 'Last Name', val: 'Vance' },
+          { label: 'Practice / Firm Name', val: 'Evergreen Small Biz & Booster Books', full: true },
+          { label: 'CPA License / Certification', val: 'Certified Bookkeeper (AIPB #60291)', full: true },
+          { label: 'States / Regions Served', val: 'Washington & Oregon (Remote)', full: true },
+          { label: 'Business Phone', val: '(360) 555-0164' },
+          { label: 'Years of Experience', val: '6 years' },
+          { label: 'Typical Pricing / Rate Note', val: '$125/mo flat for booster clubs & solo LLCs', full: true },
+          { label: 'Suggested Email', val: 'marcus@evergreenboosterbooks.example', full: true },
+          { label: 'Short Bio', val: 'Helping solo design studios, tradespeople, and school booster clubs ditch QuickBooks bloat for clean monthly books, vendor 1099 tracking, and stress-free tax prep.', full: true },
+        ],
+      },
+      {
+        id: 'cpa_elena_kowalski',
+        tag: 'CPA / Auditor · Read-Only Tester',
+        name: 'Elena Kowalski, CPA — PNW Reserve & Audit Advisory',
+        roleBadge: 'Test Role: CPA / Auditor (Read-Only)',
+        accepting: 'No — Directory Opt-Out Test',
+        specialties: 'HOAs & Condos, Non-Profits & Booster Clubs',
+        fields: [
+          { label: 'First Name', val: 'Elena' },
+          { label: 'Last Name', val: 'Kowalski' },
+          { label: 'Practice / Firm Name', val: 'PNW Reserve & Audit Advisory', full: true },
+          { label: 'CPA License / Certification', val: 'WA CPA #51904 • CFE', full: true },
+          { label: 'States / Regions Served', val: 'Washington State', full: true },
+          { label: 'Business Phone', val: '(253) 555-0128' },
+          { label: 'Years of Experience', val: '19 years' },
+          { label: 'Typical Pricing / Rate Note', val: '$900 flat annual statutory HOA audit (under 50 units)', full: true },
+          { label: 'Suggested Email', val: 'elena@pnwreserveaudit.example', full: true },
+          { label: 'Short Bio', val: 'Independent CPA & Certified Fraud Examiner performing annual statutory reviews and read-only ledger audits for Washington condominium and homeowner associations.', full: true },
+        ],
+      },
+    ];
+
+    function render() {
+      const tabsEl = document.getElementById('org-tabs');
+      tabsEl.innerHTML = PACKS.map((p) => `
+        <button class="tab-btn ${p.id === activeId ? 'active' : ''}" onclick="activeId='${p.id}';render();">
+          <div class="tab-tag">${p.tag}</div>
+          <div class="tab-title">${p.name}</div>
+          <div class="tab-sub">${p.sub}</div>
+        </button>
+      `).join('') + `
+        <button class="tab-btn ${activeId === 'bookkeepers' ? 'active' : ''}" onclick="activeId='bookkeepers';render();">
+          <div class="tab-tag">Practice &amp; Team QA</div>
+          <div class="tab-title">Bookkeeper &amp; CPA Profiles</div>
+          <div class="tab-sub">4 ready-to-copy Bookkeeper, CPA &amp; Auditor personas</div>
+        </button>
+        <button class="tab-btn ${activeId === 'studio' ? 'active' : ''}" onclick="activeId='studio';render();">
+          <div class="tab-tag">Custom PDF Generator</div>
+          <div class="tab-title">Bank Statement Studio</div>
+          <div class="tab-sub">Generate any bank, single/combined, unit/PO box, or card PDF</div>
+        </button>
+      `;
+
+      if (activeId === 'bookkeepers') {
+        const BK_QA_STEPS = [
+          'Sign up a new account (e.g. Jordan Rivera) with Position "Bookkeeper" or "CPA" — verify Bookkeeper signup lane autofills First Name, Last Name, Email & Phone',
+          'Complete Bookkeeper / CPA Practice Profile & click Save — verify you land directly in /organizations with 0 dummy companies',
+          'In your HOA account, open /organizations → Team & Bookkeeper Access → invite the bookkeeper email as "Bookkeeper"',
+          'Switch to the Bookkeeper browser session → click "Accept Invitation" on the pending invite banner/card',
+          'Open the HOA books from the Bookkeeper Practice Portfolio → verify "Bookkeeper" badge in top bar & full operational editing',
+          'Repeat with Elena Kowalski as "CPA / Auditor (Read-Only)" → verify Read-Only banner & Firestore blocks edits',
+        ];
+        const bkChecks = loadChecks('bookkeepers');
+        const bkDone = BK_QA_STEPS.filter((_, i) => bkChecks[i]).length;
+
+        document.getElementById('org-content').innerHTML = `
+          <div class="card">
+            <h2>
+              <span>Bookkeeper &amp; CPA Test Personas (1-Click Copy)</span>
+              <span class="file-pill pill-csv">4 Personas Ready</span>
+            </h2>
+            <p style="margin:0 0 14px;font-size:12px;color:var(--muted);">
+              Use these profiles to test the <strong>Professional Bookkeeper / CPA Signup Lane</strong>, <strong>HOA → Invite Bookkeeper</strong>, and <strong>Read-Only CPA / Auditor</strong> flows. Tip: for live Firebase testing, use Gmail <code>+</code> aliases (e.g. <code>you+bk1@gmail.com</code>) so invites hit your real inbox.
+            </p>
+            <div class="grid">
+              ${BOOKKEEPER_PROFILES.map((bk) => `
+                <div class="card" style="margin-bottom:0;">
+                  <h2>
+                    <span>${bk.tag}</span>
+                    <span class="file-pill pill-csv">${bk.roleBadge}</span>
+                  </h2>
+                  <div style="font-size:14px;font-weight:700;margin-bottom:4px;">${bk.name}</div>
+                  <div style="font-size:11px;color:var(--muted);margin-bottom:10px;">
+                    Specialties: <strong>${bk.specialties}</strong> · Accepting Clients: <strong>${bk.accepting}</strong>
+                  </div>
+                  <div class="copy-grid">
+                    ${bk.fields.map((f) => `
+                      <div class="copy-row ${f.full ? 'full' : ''}">
+                        <div>
+                          <span class="copy-lbl">${f.label}</span>
+                          <span class="copy-val">${f.val}</span>
+                        </div>
+                        <button class="copy-btn" onclick="copyText(this, '${f.val.replace(/'/g, "\\'")}')">Copy</button>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Multi-Org Bookkeeper &amp; Auditor QA Checklist <span>${bkDone} / ${BK_QA_STEPS.length}</span></h2>
+            <div>
+              ${BK_QA_STEPS.map((step, i) => `
+                <label class="check-item">
+                  <input type="checkbox" ${bkChecks[i] ? 'checked' : ''} onchange="saveCheck('bookkeepers', ${i}, this.checked)" />
+                  <span class="${bkChecks[i] ? 'done-text' : ''}">${step}</span>
+                </label>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      if (activeId === 'studio') {
+        document.getElementById('org-content').innerHTML = `
+          <div class="card">
+            <h2>Custom Realistic Bank Statement PDF Studio</h2>
+            <div class="preset-row">
+              <button class="preset-chip" onclick="applyStudioPreset('boa_hoa_combined')">BoA Combined HOA (Same Last 4)</button>
+              <button class="preset-chip" onclick="applyStudioPreset('chase_biz_single')">Chase Small Biz Checking</button>
+              <button class="preset-chip" onclick="applyStudioPreset('becu_np_savings')">BECU Nonprofit Savings (P.O. Box)</button>
+              <button class="preset-chip" onclick="applyStudioPreset('wells_triple_combined')">Wells Fargo 3-Account Combined</button>
+              <button class="preset-chip" onclick="applyStudioPreset('amex_credit_card')">Capital One Business Credit Card</button>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label>Bank Name</label>
+                <input value="${studio.bankName}" oninput="studio.bankName=this.value" />
+              </div>
+              <div class="form-field">
+                <label>Statement Mode / Account Combination</label>
+                <select onchange="studio.mode=this.value;render();">
+                  <option value="single_checking" ${studio.mode==='single_checking'?'selected':''}>Single Checking Statement</option>
+                  <option value="single_savings" ${studio.mode==='single_savings'?'selected':''}>Single Savings / Reserve Statement</option>
+                  <option value="single_card" ${studio.mode==='single_card'?'selected':''}>Single Business Credit Card Statement</option>
+                  <option value="combined_same_last4" ${studio.mode==='combined_same_last4'?'selected':''}>Combined Checking + Savings (Same Last 4 — BoA Style)</option>
+                  <option value="combined_diff_last4" ${studio.mode==='combined_diff_last4'?'selected':''}>Combined Checking + Savings (Different Last 4s)</option>
+                  <option value="combined_triple" ${studio.mode==='combined_triple'?'selected':''}>Combined 3-Page (Checking + Savings + Credit Card)</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label>Organization / Association Name</label>
+                <input value="${studio.orgName}" oninput="studio.orgName=this.value" />
+              </div>
+              <div class="form-field">
+                <label>Street Address (or P.O. Box)</label>
+                <input value="${studio.street}" oninput="studio.street=this.value" />
+              </div>
+              <div class="form-field">
+                <label>Unit / Apt / Suite (Optional)</label>
+                <input value="${studio.unit}" oninput="studio.unit=this.value" />
+              </div>
+              <div class="form-field">
+                <label>City</label>
+                <input value="${studio.city}" oninput="studio.city=this.value" />
+              </div>
+              <div class="form-field">
+                <label>State / ZIP (e.g. WA / 98198)</label>
+                <div style="display:flex;gap:8px;">
+                  <input style="width:72px;" value="${studio.state}" oninput="studio.state=this.value" />
+                  <input style="flex:1;" value="${studio.zip}" oninput="studio.zip=this.value" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label>Account # Format Style</label>
+                <select onchange="studio.acctFormat=this.value">
+                  <option value="spaced" ${studio.acctFormat==='spaced'?'selected':''}>Spaced (Account # 0000 6017 XXXX)</option>
+                  <option value="masked" ${studio.acctFormat==='masked'?'selected':''}>Masked (Account ending ••••XXXX)</option>
+                  <option value="number_label" ${studio.acctFormat==='number_label'?'selected':''}>Numeric (Account Number: 000000XXXX)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Last 4 Digits (Checking / Savings / Card)</label>
+                <div style="display:flex;gap:8px;">
+                  <input style="width:80px;" placeholder="Chk" value="${studio.last4Primary}" oninput="studio.last4Primary=this.value" />
+                  <input style="width:80px;" placeholder="Sav" value="${studio.last4Secondary}" oninput="studio.last4Secondary=this.value" />
+                  <input style="width:80px;" placeholder="Card" value="${studio.last4Card}" oninput="studio.last4Card=this.value" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label>Ending Balances (Checking / Savings / Card)</label>
+                <div style="display:flex;gap:8px;">
+                  <input style="flex:1;" placeholder="Checking" value="${studio.checkingEnd}" oninput="studio.checkingEnd=this.value" />
+                  <input style="flex:1;" placeholder="Savings" value="${studio.savingsEnd}" oninput="studio.savingsEnd=this.value" />
+                  <input style="flex:1;" placeholder="Card" value="${studio.cardEnd}" oninput="studio.cardEnd=this.value" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label>Header Layout Stress-Test Options</label>
+                <div style="display:flex;gap:14px;padding-top:6px;font-size:12px;">
+                  <label style="display:flex;align-items:center;gap:5px;text-transform:none;font-weight:600;color:#1E2D3D;">
+                    <input type="checkbox" ${studio.allCaps?'checked':''} onchange="studio.allCaps=this.checked" /> ALL CAPS Address
+                  </label>
+                  <label style="display:flex;align-items:center;gap:5px;text-transform:none;font-weight:600;color:#1E2D3D;">
+                    <input type="checkbox" ${studio.twoColumnHeader?'checked':''} onchange="studio.twoColumnHeader=this.checked" /> 2-Column Header
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:16px;display:flex;justify-content:flex-end;">
+              <button class="primary-btn" onclick="generateStudioPdf()">Download Custom Realistic Bank Statement PDF</button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const pack = PACKS.find((p) => p.id === activeId);
+      const checks = loadChecks(pack.id);
+      const completedCount = QA_STEPS.filter((_, i) => checks[i]).length;
+
+      document.getElementById('org-content').innerHTML = `
+        <div class="grid">
+          <div>
+            <div class="card">
+              <h2>Onboarding Profile (1-Click Copy)</h2>
+              <div class="folder-bar">
+                <span>Local Folder Package: <strong>pack_${pack.id}/</strong> (all CSVs, invoices &amp; bank statements)</span>
+                <a class="copy-btn" style="text-decoration:none;" href="packs/pack_${pack.id}.zip?download=1" download>📦 Download Complete Folder (.zip)</a>
+              </div>
+              <div class="copy-grid">
+                ${pack.profile.filter(f => f.val).map((f) => `
+                  <div class="copy-row ${f.full ? 'full' : ''}">
+                    <div>
+                      <span class="copy-lbl">${f.label}</span>
+                      <span class="copy-val">${f.val}</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText(this, '${f.val.replace(/'/g, "\\'")}')">Copy</button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="card">
+              <h2>Realistic Bank Statements (Nov 2026)</h2>
+              <div class="file-list">
+                ${pack.statements.map((f) => `
+                  <a class="file-link" href="${f.href}?download=1" download>
+                    <span>${f.label}</span>
+                    <span class="file-pill pill-pdf">⬇ ${f.pill}</span>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="card">
+              <h2>Sample Vendor Invoices &amp; Receipts</h2>
+              <div class="file-list">
+                ${pack.invoices.map((f) => `
+                  <a class="file-link" href="${f.href}?download=1" download>
+                    <span>${f.label}</span>
+                    <span class="file-pill pill-pdf">⬇ ${f.pill}</span>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="card">
+              <h2>Expected 2026-11-30 Balances</h2>
+              <div class="kpi-grid">
+                ${pack.kpis.map((k) => `
+                  <div class="kpi">
+                    <div class="kpi-lbl">${k.label}</div>
+                    <div class="kpi-val">${k.val}</div>
+                    <div class="kpi-note">${k.note}</div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="card">
+              <h2>End-to-End QA Checklist <span>${completedCount} / ${QA_STEPS.length}</span></h2>
+              <div>
+                ${QA_STEPS.map((step, i) => `
+                  <label class="check-item">
+                    <input type="checkbox" ${checks[i] ? 'checked' : ''} onchange="saveCheck('${pack.id}', ${i}, this.checked)" />
+                    <span class="${checks[i] ? 'done-text' : ''}">${step}</span>
+                  </label>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="card">
+              <h2>CSV Data &amp; Trial Balance Files</h2>
+              <div class="file-list">
+                ${pack.dataFiles.map((f) => `
+                  <a class="file-link" href="${f.href}?download=1" download>
+                    <span>${f.label}</span>
+                    <span class="file-pill pill-csv">⬇ ${f.pill}</span>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heron HOA — 4 Complete Association Onboarding QA Packages</title>
+  <style>
+    :root {
+      --navy: #1B2633;
+      --teal: #1F6F6B;
+      --emerald: #059669;
+      --amber: #D68426;
+      --mist: #D1DCE5;
+      --bg: #F6F8FA;
+      --ivory: #FAF8F2;
+      --card: #FFFFFF;
+      --ink: #141A21;
+      --muted: #535E6B;
+      --danger: #991B1B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Plus Jakarta Sans", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .topbar {
+      background: linear-gradient(135deg, var(--navy) 0%, #163C40 100%);
+      color: var(--ivory);
+      padding: 1.25rem 1.75rem;
+      border-bottom: 4px solid #10B981;
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .topbar h1 { margin: 0; font-size: 1.38rem; }
+    .topbar-sub { margin: 0.25rem 0 0; font-size: 0.85rem; color: #C6F6D5; }
+    .container {
+      max-width: 1180px;
+      margin: 1.35rem auto 3rem;
+      padding: 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .reset-callout {
+      background: #FFFBEB;
+      border: 1.5px solid #F59E0B;
+      border-radius: 11px;
+      padding: 0.9rem 1.15rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      font-size: 0.85rem;
+    }
+    .panel {
+      background: var(--card);
+      border: 1.5px solid var(--mist);
+      border-radius: 12px;
+      padding: 1.2rem 1.35rem;
+      box-shadow: 0 2px 8px rgba(20, 26, 33, 0.04);
+    }
+    .hoa-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.1rem;
+    }
+    .hoa-tab {
+      padding: 0.5rem 0.95rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--mist);
+      background: #FFFFFF;
+      color: var(--navy);
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .hoa-tab.active {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #FFFFFF;
+    }
+    .hoa-pane { display: none; }
+    .hoa-pane.active { display: flex; flex-direction: column; gap: 1rem; }
+    .hoa-banner {
+      background: var(--ivory);
+      border: 1.5px solid rgba(16, 185, 129, 0.4);
+      border-radius: 11px;
+      padding: 0.95rem 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .hoa-banner h3 { margin: 0.3rem 0 0.15rem; font-size: 1.2rem; color: var(--navy); }
+    .banner-sub { margin: 0; font-size: 0.8rem; color: var(--muted); }
+    .badge-emerald {
+      display: inline-block;
+      padding: 0.18rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #047857;
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1rem;
+    }
+    .subcard {
+      border: 1.5px solid var(--mist);
+      border-radius: 10px;
+      padding: 0.95rem 1.05rem;
+      background: #FCFDFF;
+      display: flex;
+      flex-direction: column;
+      gap: 0.48rem;
+    }
+    .subcard h4 { margin: 0; font-size: 0.96rem; color: var(--navy); }
+    .subcard-desc { margin: 0 0 0.25rem; font-size: 0.79rem; color: var(--muted); }
+    .field-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      background: #FFFFFF;
+      border: 1px solid var(--mist);
+      border-radius: 7px;
+      padding: 0.32rem 0.55rem;
+    }
+    .field-meta { min-width: 0; flex: 1; }
+    .field-label {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .field-val {
+      display: block;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--ink);
+      word-break: break-word;
+    }
+    .file-list { display: flex; flex-direction: column; gap: 0.42rem; }
+    .file-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0.45rem 0.6rem;
+      border-radius: 8px;
+      background: var(--ivory);
+      border: 1px solid var(--mist);
+      font-size: 0.8rem;
+    }
+    .file-note { display: block; font-size: 0.72rem; color: var(--muted); }
+    .organic-box {
+      margin-top: 0.35rem;
+      padding: 0.65rem 0.75rem;
+      border-radius: 9px;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      background: rgba(16, 185, 129, 0.07);
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.4rem 0.8rem;
+      border-radius: 7px;
+      background: var(--teal);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid var(--teal);
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.32rem 0.65rem;
+      border-radius: 6px;
+      background: #FFFFFF;
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 0.74rem;
+      font-weight: 700;
+      border: 1px solid var(--mist);
+    }
+    .btn-sm { padding: 0.28rem 0.6rem; font-size: 0.73rem; }
+    .copy-btn {
+      padding: 0.24rem 0.55rem;
+      border-radius: 6px;
+      border: 1px solid var(--mist);
+      background: var(--bg);
+      color: var(--navy);
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .copy-btn.copied {
+      background: var(--emerald);
+      border-color: var(--emerald);
+      color: #FFFFFF;
+    }
+    code {
+      font-family: "Courier New", Courier, monospace;
+      background: #EBF0F5;
+      padding: 0.1rem 0.32rem;
+      border-radius: 4px;
+      font-size: 0.84em;
+    }
+    footer { text-align: center; font-size: 0.78rem; color: var(--muted); padding-bottom: 2rem; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>🪶 Heron HOA • 4 Complete Association Onboarding QA Packages</h1>
+        <p class="topbar-sub">End-to-End "Paved Path" Testing: Registration → Admin Claim → QuickBooks/CSV Slot Import → Governing PDFs → Calendar &amp; Work Hall → Financials &amp; Newsletter</p>
+      </div>
+      <a class="btn-outline" href="../pro-portal-testing-kit/index.html">← Main QA Personas Hub</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="reset-callout" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+      <div style="flex:1;min-width:260px;">
+        <strong>📦 Local Folder Simulation for Remote Testers:</strong>
+        Download all 4 HOA folders at once (or any individual HOA folder below) and unzip on your computer so you can pick files from a real local directory during upload testing!
+      </div>
+      <a class="btn" href="../packs/00_All_4_Heron_HOA_Folders.zip?download=1" download>⬇ Download All 4 HOA Folders (.zip)</a>
+    </div>
+    <div class="reset-callout">
+      <div>
+        <strong>🧪 Repeatable Local Dev Reset (Start Over Anytime With the Same Files!):</strong>
+        On <strong>Heron HOA</strong> (<code>www.heronhoa.cloud</code>), open either <strong>Manage Members</strong> (as the HOA Admin) or the <strong>Super Admin Console</strong> and click
+        <strong>🧪 Reset or Remove Association (Dev Only)</strong>. Choose <em>Option 1</em> to reset straight back to the prospective HOA Admin's initial login, or <em>Option 2</em> to wipe the association back to pre-registration!
+      </div>
+    </div>
+
+    <section class="panel">
+      <div class="hoa-tabs" role="tablist">
+        <button type="button" class="hoa-tab active" data-target="pane-salish-heron-cove">1. Salish Heron Cove Condominiums</button>
+        <button type="button" class="hoa-tab " data-target="pane-cedar-ridge-townhomes">2. Cedar Ridge Townhome Owners Association</button>
+        <button type="button" class="hoa-tab " data-target="pane-sunnyside-meadow-hoa">3. Sunnyside Meadow Lane HOA</button>
+        <button type="button" class="hoa-tab " data-target="pane-hufflepuff-hearthstone-lofts">4. Hufflepuff Hearthstone Lofts HOA</button>
+      </div>
+      
+      <div id="pane-salish-heron-cove" class="hoa-pane active">
+        <div class="hoa-banner">
+          <div>
+            <span class="badge-emerald">HOA #1 • Washington WUCIOA (RCW 64.90) • 8-Unit Waterfront Condo</span>
+            <h3>Salish Heron Cove Condominiums</h3>
+            <p class="banner-sub">Local Test Folder Package: <code>salish-heron-cove/</code> (16 ready-to-upload files inside <code>salish-heron-cove.zip</code>)</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="../packs/salish-heron-cove.zip?download=1" download>📦 Download Salish Heron Cove Condominiums Folder (.zip)</a>
+            <a class="btn" href="https://www.heronhoa.cloud/" target="_blank" rel="noopener">Open Heron HOA ↗</a>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP A: REGISTER & CLAIM HOA ADMIN -->
+          <div class="subcard">
+            <h4>Step A — Register Association &amp; Prospective HOA Admin Login</h4>
+            <p class="subcard-desc">Use these on <strong>+ Register New Association</strong>, approve in Super Admin Console, then sign up / log in as the prospective HOA Admin!</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Association Name</span>
+              <span class="field-val">Salish Heron Cove Condominiums</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Salish Heron Cove Condominiums">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Street Address</span>
+              <span class="field-val">4820 Salish Shore Ave SW</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="4820 Salish Shore Ave SW">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit / Lot</span>
+              <span class="field-val">101</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="101">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">City</span>
+              <span class="field-val">Seattle</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Seattle">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">State</span>
+              <span class="field-val">WA</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="WA">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">ZIP Code</span>
+              <span class="field-val">98166</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="98166">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Name</span>
+              <span class="field-val">Eleanor Vance</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Eleanor Vance">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Email</span>
+              <span class="field-val">eleanor.vance@salishheron.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="eleanor.vance@salishheron.test">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Password (All 4 QA HOAs)</span>
+              <span class="field-val">HeronTest!2027</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="HeronTest!2027">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Phone</span>
+              <span class="field-val">206-555-0141</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="206-555-0141">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Position / Title</span>
+              <span class="field-val">Board President</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Board President">Copy</button>
+          </div>
+          </div>
+
+          <!-- STEP B: FILES FOR PAVED PATH STEPS 1 & 2 -->
+          <div class="subcard">
+            <h4>Step B — Paved Path Step 1 (Governing Docs) &amp; Step 2 (Member Slots)</h4>
+            <p class="subcard-desc"><strong><a href="../packs/salish-heron-cove.zip?download=1" download style="color:#38bdf8;text-decoration:underline;">⬇ Download salish-heron-cove.zip (all 16 files in one folder)</a></strong> and unzip locally to upload, OR click <strong>Copy Full Roster Text</strong> to paste directly into Bulk Import!</p>
+
+            <div class="file-list">
+              <div class="file-row">
+                <div>
+                  <strong>📊 Salish_Heron_Cove_QuickBooks_Customers.csv</strong>
+                  <span class="file-note">QuickBooks Online Customer Export (.csv)</span>
+                </div>
+                <div class="btn-row">
+                  <a class="btn btn-sm" href="./salish-heron-cove/Salish_Heron_Cove_QuickBooks_Customers.csv" download>⬇ Roster</a>
+                  <button type="button" class="copy-btn" data-copy="Customer,Main Email,Main Phone,Bill to 1
+&quot;101 - Eleanor Vance&quot;,eleanor.vance@salishheron.test,206-555-0141,&quot;4820 Salish Shore Ave SW Unit 101&quot;
+&quot;102 - Chen, Marcus&quot;,marcus.chen@salishheron.test,206-555-0142,&quot;4820 Salish Shore Ave SW Unit 102&quot;
+&quot;103 - Priya Patel&quot;,priya.patel@salishheron.test,206-555-0143,&quot;4820 Salish Shore Ave SW Unit 103&quot;
+&quot;104 - Thomas O'Malley&quot;,thomas.omalley@salishheron.test,206-555-0144,&quot;4820 Salish Shore Ave SW Unit 104&quot;
+&quot;201 - Sofia Martinez&quot;,sofia.martinez@salishheron.test,206-555-0145,&quot;4820 Salish Shore Ave SW Unit 201&quot;
+&quot;202 - Kim, David&quot;,david.kim@salishheron.test,206-555-0146,&quot;4820 Salish Shore Ave SW Unit 202&quot;
+&quot;203 - Hannah Brooks&quot;,hannah.brooks@salishheron.test,206-555-0147,&quot;4820 Salish Shore Ave SW Unit 203&quot;
+&quot;Unit 204: Arthur Pendelton&quot;,arthur.pendelton@salishheron.test,206-555-0148,&quot;4820 Salish Shore Ave SW Unit 204&quot;">Copy Roster Text</button>
+                </div>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>📜 CC&amp;Rs (PDF)</strong>
+                  <span class="file-note">01_CCRs_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/01_CCRs_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>⚖️ Association Bylaws (PDF)</strong>
+                  <span class="file-note">02_Bylaws_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/02_Bylaws_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>💰 Adopted 2027 Budget (PDF)</strong>
+                  <span class="file-note">03_Adopted_2027_Budget_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/03_Adopted_2027_Budget_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>🏗️ 2027 Reserve Study (PDF)</strong>
+                  <span class="file-note">04_Reserve_Study_2027_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/04_Reserve_Study_2027_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📊 Prior Year Income Statement — P&L (PDF)</strong>
+                  <span class="file-note">07_Prior_Year_Income_Statement_2026_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/07_Prior_Year_Income_Statement_2026_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🏦 Year-End Balance Sheet 2026 (PDF)</strong>
+                  <span class="file-note">08_Year_End_Balance_Sheet_2026_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/08_Year_End_Balance_Sheet_2026_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🔍 2026 Financial Audit / Review Statement (PDF)</strong>
+                  <span class="file-note">09_Audit_Review_Statement_2026_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/09_Audit_Review_Statement_2026_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📋 2027 Monthly Dues by Unit — Budget Annex 1 (PDF)</strong>
+                  <span class="file-note">10_Monthly_Dues_By_Unit_Annex1_2027_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/10_Monthly_Dues_By_Unit_Annex1_2027_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📈 2027 Reserve Funding & Per-Unit Deficiency — Annex 2 (PDF)</strong>
+                  <span class="file-note">11_Reserve_Deficiency_Annex2_2027_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/11_Reserve_Deficiency_Annex2_2027_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🛡️ 2027 Master Insurance Summary (PDF)</strong>
+                  <span class="file-note">12_Insurance_Summary_2027_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/12_Insurance_Summary_2027_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📘 House Rules & ARC Guidelines — Other Docs (PDF)</strong>
+                  <span class="file-note">13_House_Rules_and_ARC_Guidelines_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/13_House_Rules_and_ARC_Guidelines_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Nov 2026 Board Meeting Minutes — Manual Upload #1 (PDF)</strong>
+                  <span class="file-note">14_Minutes_2026_11_Board_Meeting_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/14_Minutes_2026_11_Board_Meeting_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Dec 2026 Annual Owners Meeting Minutes — Manual Upload #2 (PDF)</strong>
+                  <span class="file-note">15_Minutes_2026_12_Annual_Owners_Meeting_salish-heron-cove.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./salish-heron-cove/15_Minutes_2026_12_Annual_Owners_Meeting_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+              </div>
+            </div>
+
+            <div class="organic-box">
+              <strong>🔗 Test Organic Non-Link Slot Claiming:</strong>
+              <p class="file-note">Tests organic search sign-up WITHOUT invite link -&gt; claims pre-created slot Unit 201 on Admin approval!</p>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Name</span>
+              <span class="field-val">Sofia Martinez</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Sofia Martinez">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Email</span>
+              <span class="field-val">sofia.personal@salishheron.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="sofia.personal@salishheron.test">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit to Enter on Join Form</span>
+              <span class="field-val">Unit 201</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Unit 201">Copy</button>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP C: CALENDAR, WORK HALL & FIRST MONTH FINANCIALS -->
+          <div class="subcard">
+            <h4>Step C — Calendar, Work Hall &amp; First Month's Financial Packet</h4>
+            <p class="subcard-desc">Use the 1-click Seasonal Starter on <code>/maintenance</code> + add these sample items and your first monthly financial snapshot on <code>/financials</code>:</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Annual Vendor / Calendar Item</span>
+              <span class="field-val">Annual Seawall, Deck Pilings &amp; Downspout Inspection (April)</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Annual Seawall, Deck Pilings &amp; Downspout Inspection (April)">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Work Hall Task</span>
+              <span class="field-val">Collect 2 bids for cedar breezeway staining before May Board Meeting</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Collect 2 bids for cedar breezeway staining before May Board Meeting">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Checking Ending Balance ($)</span>
+              <span class="field-val">38420.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="38420.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Reserve Ending Balance ($)</span>
+              <span class="field-val">114850.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="114850.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Budget vs. Actual Notes</span>
+              <span class="field-val">All 8 waterfront units paid Q1 assessments on time; seawall inspection completed under budget.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="All 8 waterfront units paid Q1 assessments on time; seawall inspection completed under budget.">Copy</button>
+          </div>
+            <div class="file-row">
+              <div>
+                <strong>📈 Month 1 Financial Statement (PDF)</strong>
+                <span class="file-note">05_First_Month_Financial_Packet_salish-heron-cove.pdf</span>
+              </div>
+              <a class="btn-outline btn-sm" href="./salish-heron-cove/05_First_Month_Financial_Packet_salish-heron-cove.pdf" target="_blank">View / Save PDF</a>
+            </div>
+          </div>
+
+          <!-- STEP D: FIRST COMMUNITY NEWSLETTER -->
+          <div class="subcard">
+            <h4>Step D — Issue #1 Community Newsletter (Import HTML or Gazette Copy)</h4>
+            <p class="subcard-desc">Drop <code>06_Issue_1_Newsletter_salish-heron-cove.html</code> into <strong>Import Word HTML ★</strong> on <code>/newsletter</code>, or paste into the Built-In Gazette Editor:</p>
+            <div class="file-row">
+              <div>
+                <strong>📰 Issue #1 Word HTML Edition</strong>
+                <span class="file-note">06_Issue_1_Newsletter_salish-heron-cove.html</span>
+              </div>
+              <a class="btn btn-sm" href="./salish-heron-cove/06_Issue_1_Newsletter_salish-heron-cove.html" download>⬇ Download .html</a>
+            </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Newsletter Name</span>
+              <span class="field-val">The Heron Cove Chronicle</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="The Heron Cove Chronicle">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Subtitle / Motto</span>
+              <span class="field-val">Waterfront Updates, Board Notes &amp; Puget Sound Neighbor News</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Waterfront Updates, Board Notes &amp; Puget Sound Neighbor News">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Edition / Month Label</span>
+              <span class="field-val">January 2027 • Charter Launch Issue</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="January 2027 • Charter Launch Issue">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Welcome Note</span>
+              <span class="field-val">Welcome to our new digital home on Heron HOA — zero lost emails from here on out!</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Welcome to our new digital home on Heron HOA — zero lost emails from here on out!">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Headline</span>
+              <span class="field-val">Welcome to Heron HOA &amp; Our New Shared Community Archive</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Welcome to Heron HOA &amp; Our New Shared Community Archive">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Byline</span>
+              <span class="field-val">By Eleanor Vance, Board President — Unit 101</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="By Eleanor Vance, Board President — Unit 101">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Body</span>
+              <span class="field-val">Our Board has launched Salish Heron Cove on Heron HOA! Governing CC&amp;Rs, Bylaws, our 2027 Reserve Study, and monthly financial statements now live in one calm, permanent archive that survives board turnover.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Our Board has launched Salish Heron Cove on Heron HOA! Governing CC&amp;Rs, Bylaws, our 2027 Reserve Study, and monthly financial statements now live in one calm, permanent archive that survives board turnover.">Copy</button>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="pane-cedar-ridge-townhomes" class="hoa-pane ">
+        <div class="hoa-banner">
+          <div>
+            <span class="badge-emerald">HOA #2 • Washington WUCIOA (RCW 64.90) • 10-Unit Townhome Community (With Co-Owners)</span>
+            <h3>Cedar Ridge Townhome Owners Association</h3>
+            <p class="banner-sub">Local Test Folder Package: <code>cedar-ridge-townhomes/</code> (16 ready-to-upload files inside <code>cedar-ridge-townhomes.zip</code>)</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="../packs/cedar-ridge-townhomes.zip?download=1" download>📦 Download Cedar Ridge Townhomes Folder (.zip)</a>
+            <a class="btn" href="https://www.heronhoa.cloud/" target="_blank" rel="noopener">Open Heron HOA ↗</a>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP A: REGISTER & CLAIM HOA ADMIN -->
+          <div class="subcard">
+            <h4>Step A — Register Association &amp; Prospective HOA Admin Login</h4>
+            <p class="subcard-desc">Use these on <strong>+ Register New Association</strong>, approve in Super Admin Console, then sign up / log in as the prospective HOA Admin!</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Association Name</span>
+              <span class="field-val">Cedar Ridge Townhome Owners Association</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Cedar Ridge Townhome Owners Association">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Street Address</span>
+              <span class="field-val">14200 NE Cedar Ridge Ln</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="14200 NE Cedar Ridge Ln">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit / Lot</span>
+              <span class="field-val">TH-1</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="TH-1">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">City</span>
+              <span class="field-val">Bellevue</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Bellevue">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">State</span>
+              <span class="field-val">WA</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="WA">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">ZIP Code</span>
+              <span class="field-val">98007</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="98007">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Name</span>
+              <span class="field-val">Marcus Thorne</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Marcus Thorne">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Email</span>
+              <span class="field-val">marcus.thorne@cedarridgehoa.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="marcus.thorne@cedarridgehoa.test">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Password (All 4 QA HOAs)</span>
+              <span class="field-val">HeronTest!2027</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="HeronTest!2027">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Phone</span>
+              <span class="field-val">425-555-0188</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="425-555-0188">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Position / Title</span>
+              <span class="field-val">Treasurer &amp; HOA Admin</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Treasurer &amp; HOA Admin">Copy</button>
+          </div>
+          </div>
+
+          <!-- STEP B: FILES FOR PAVED PATH STEPS 1 & 2 -->
+          <div class="subcard">
+            <h4>Step B — Paved Path Step 1 (Governing Docs) &amp; Step 2 (Member Slots)</h4>
+            <p class="subcard-desc"><strong><a href="../packs/cedar-ridge-townhomes.zip?download=1" download style="color:#38bdf8;text-decoration:underline;">⬇ Download cedar-ridge-townhomes.zip (all 16 files in one folder)</a></strong> and unzip locally to upload, OR click <strong>Copy Full Roster Text</strong> to paste directly into Bulk Import!</p>
+
+            <div class="file-list">
+              <div class="file-row">
+                <div>
+                  <strong>📊 Cedar_Ridge_10_Unit_Roster.csv</strong>
+                  <span class="file-note">Standard Homeowner CSV (.csv — includes Co-Owners on TH-4)</span>
+                </div>
+                <div class="btn-row">
+                  <a class="btn btn-sm" href="./cedar-ridge-townhomes/Cedar_Ridge_10_Unit_Roster.csv" download>⬇ Roster</a>
+                  <button type="button" class="copy-btn" data-copy="Unit,First Name,Last Name,Email,Phone,Role
+TH-1,Marcus,Thorne,marcus.thorne@cedarridgehoa.test,425-555-0188,Owner
+TH-2,Elena,Rostova,elena.rostova@cedarridgehoa.test,425-555-0189,Owner
+TH-3,Devon,Brooks,devon.brooks@cedarridgehoa.test,425-555-0190,Owner
+TH-4,Liam,O'Connor,liam.oconnor@cedarridgehoa.test,425-555-0191,Owner
+TH-4,Maya,O'Connor,maya.oconnor@cedarridgehoa.test,425-555-0192,Owner
+TH-5,Grace,Nakamura,grace.nakamura@cedarridgehoa.test,425-555-0193,Owner
+TH-6,Jordan,Alvarez,jordan.alvarez@cedarridgehoa.test,425-555-0194,Owner
+TH-7,Caleb,Wright,caleb.wright@cedarridgehoa.test,425-555-0195,Tenant
+TH-8,Nora,Lindqvist,nora.lindqvist@cedarridgehoa.test,425-555-0196,Owner
+TH-9,Samuel,Okafor,samuel.okafor@cedarridgehoa.test,425-555-0197,Owner
+TH-10,Tessa,Holloway,tessa.holloway@cedarridgehoa.test,425-555-0198,Owner">Copy Roster Text</button>
+                </div>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>📜 CC&amp;Rs (PDF)</strong>
+                  <span class="file-note">01_CCRs_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/01_CCRs_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>⚖️ Association Bylaws (PDF)</strong>
+                  <span class="file-note">02_Bylaws_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/02_Bylaws_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>💰 Adopted 2027 Budget (PDF)</strong>
+                  <span class="file-note">03_Adopted_2027_Budget_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/03_Adopted_2027_Budget_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>🏗️ 2027 Reserve Study (PDF)</strong>
+                  <span class="file-note">04_Reserve_Study_2027_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/04_Reserve_Study_2027_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📊 Prior Year Income Statement — P&L (PDF)</strong>
+                  <span class="file-note">07_Prior_Year_Income_Statement_2026_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/07_Prior_Year_Income_Statement_2026_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🏦 Year-End Balance Sheet 2026 (PDF)</strong>
+                  <span class="file-note">08_Year_End_Balance_Sheet_2026_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/08_Year_End_Balance_Sheet_2026_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🔍 2026 Financial Audit / Review Statement (PDF)</strong>
+                  <span class="file-note">09_Audit_Review_Statement_2026_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/09_Audit_Review_Statement_2026_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📋 2027 Monthly Dues by Unit — Budget Annex 1 (PDF)</strong>
+                  <span class="file-note">10_Monthly_Dues_By_Unit_Annex1_2027_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/10_Monthly_Dues_By_Unit_Annex1_2027_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📈 2027 Reserve Funding & Per-Unit Deficiency — Annex 2 (PDF)</strong>
+                  <span class="file-note">11_Reserve_Deficiency_Annex2_2027_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/11_Reserve_Deficiency_Annex2_2027_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🛡️ 2027 Master Insurance Summary (PDF)</strong>
+                  <span class="file-note">12_Insurance_Summary_2027_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/12_Insurance_Summary_2027_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📘 House Rules & ARC Guidelines — Other Docs (PDF)</strong>
+                  <span class="file-note">13_House_Rules_and_ARC_Guidelines_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/13_House_Rules_and_ARC_Guidelines_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Nov 2026 Board Meeting Minutes — Manual Upload #1 (PDF)</strong>
+                  <span class="file-note">14_Minutes_2026_11_Board_Meeting_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/14_Minutes_2026_11_Board_Meeting_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Dec 2026 Annual Owners Meeting Minutes — Manual Upload #2 (PDF)</strong>
+                  <span class="file-note">15_Minutes_2026_12_Annual_Owners_Meeting_cedar-ridge-townhomes.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/15_Minutes_2026_12_Annual_Owners_Meeting_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+              </div>
+            </div>
+
+            <div class="organic-box">
+              <strong>🔗 Test Organic Non-Link Slot Claiming:</strong>
+              <p class="file-note">Tests organic search sign-up WITHOUT invite link -&gt; claims pre-created Townhome slot TH-6!</p>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Name</span>
+              <span class="field-val">Jordan Alvarez</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Jordan Alvarez">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Email</span>
+              <span class="field-val">jordan.alvarez@cedarridgehoa.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="jordan.alvarez@cedarridgehoa.test">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit to Enter on Join Form</span>
+              <span class="field-val">TH-6</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="TH-6">Copy</button>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP C: CALENDAR, WORK HALL & FIRST MONTH FINANCIALS -->
+          <div class="subcard">
+            <h4>Step C — Calendar, Work Hall &amp; First Month's Financial Packet</h4>
+            <p class="subcard-desc">Use the 1-click Seasonal Starter on <code>/maintenance</code> + add these sample items and your first monthly financial snapshot on <code>/financials</code>:</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Annual Vendor / Calendar Item</span>
+              <span class="field-val">Semi-Annual Moss Treatment &amp; Townhome Gutter Cleaning (May &amp; Nov)</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Semi-Annual Moss Treatment &amp; Townhome Gutter Cleaning (May &amp; Nov)">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Work Hall Task</span>
+              <span class="field-val">Verify backflow assembly certificates for Buildings A &amp; B</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Verify backflow assembly certificates for Buildings A &amp; B">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Checking Ending Balance ($)</span>
+              <span class="field-val">52190.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="52190.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Reserve Ending Balance ($)</span>
+              <span class="field-val">189400.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="189400.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Budget vs. Actual Notes</span>
+              <span class="field-val">Strong 84% funded Reserve balance ahead of 2028 perimeter fence stain project.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Strong 84% funded Reserve balance ahead of 2028 perimeter fence stain project.">Copy</button>
+          </div>
+            <div class="file-row">
+              <div>
+                <strong>📈 Month 1 Financial Statement (PDF)</strong>
+                <span class="file-note">05_First_Month_Financial_Packet_cedar-ridge-townhomes.pdf</span>
+              </div>
+              <a class="btn-outline btn-sm" href="./cedar-ridge-townhomes/05_First_Month_Financial_Packet_cedar-ridge-townhomes.pdf" target="_blank">View / Save PDF</a>
+            </div>
+          </div>
+
+          <!-- STEP D: FIRST COMMUNITY NEWSLETTER -->
+          <div class="subcard">
+            <h4>Step D — Issue #1 Community Newsletter (Import HTML or Gazette Copy)</h4>
+            <p class="subcard-desc">Drop <code>06_Issue_1_Newsletter_cedar-ridge-townhomes.html</code> into <strong>Import Word HTML ★</strong> on <code>/newsletter</code>, or paste into the Built-In Gazette Editor:</p>
+            <div class="file-row">
+              <div>
+                <strong>📰 Issue #1 Word HTML Edition</strong>
+                <span class="file-note">06_Issue_1_Newsletter_cedar-ridge-townhomes.html</span>
+              </div>
+              <a class="btn btn-sm" href="./cedar-ridge-townhomes/06_Issue_1_Newsletter_cedar-ridge-townhomes.html" download>⬇ Download .html</a>
+            </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Newsletter Name</span>
+              <span class="field-val">The Cedar Ridge Dispatch</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="The Cedar Ridge Dispatch">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Subtitle / Motto</span>
+              <span class="field-val">Eastside Townhome Governance, Grounds &amp; Neighbor Spotlight</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Eastside Townhome Governance, Grounds &amp; Neighbor Spotlight">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Edition / Month Label</span>
+              <span class="field-val">January 2027 • Winter Edition</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="January 2027 • Winter Edition">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Welcome Note</span>
+              <span class="field-val">Happy New Year, Cedar Ridge neighbors! Check out our new Shared Mailboxes &amp; Calendar.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Happy New Year, Cedar Ridge neighbors! Check out our new Shared Mailboxes &amp; Calendar.">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Headline</span>
+              <span class="field-val">2027 Operating &amp; Roof Reserve Budget Ratified With Zero Dues Increase</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="2027 Operating &amp; Roof Reserve Budget Ratified With Zero Dues Increase">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Byline</span>
+              <span class="field-val">By Marcus Thorne, Treasurer — Unit TH-1</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="By Marcus Thorne, Treasurer — Unit TH-1">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Body</span>
+              <span class="field-val">Thanks to competitive landscaping bids and switching our bookkeeping to Kingfisher Lean Accounting, monthly dues remain steady at $360/month for 2027 while fully funding our Roof &amp; Siding Reserve contribution.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Thanks to competitive landscaping bids and switching our bookkeeping to Kingfisher Lean Accounting, monthly dues remain steady at $360/month for 2027 while fully funding our Roof &amp; Siding Reserve contribution.">Copy</button>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="pane-sunnyside-meadow-hoa" class="hoa-pane ">
+        <div class="hoa-banner">
+          <div>
+            <span class="badge-emerald">HOA #3 • Oregon Planned Community (ORS 94) • 12-Lot Single-Family HOA (Non-WA Test)</span>
+            <h3>Sunnyside Meadow Lane HOA</h3>
+            <p class="banner-sub">Local Test Folder Package: <code>sunnyside-meadow-hoa/</code> (16 ready-to-upload files inside <code>sunnyside-meadow-hoa.zip</code>)</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="../packs/sunnyside-meadow-hoa.zip?download=1" download>📦 Download Sunnyside Meadow Lane HOA Folder (.zip)</a>
+            <a class="btn" href="https://www.heronhoa.cloud/" target="_blank" rel="noopener">Open Heron HOA ↗</a>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP A: REGISTER & CLAIM HOA ADMIN -->
+          <div class="subcard">
+            <h4>Step A — Register Association &amp; Prospective HOA Admin Login</h4>
+            <p class="subcard-desc">Use these on <strong>+ Register New Association</strong>, approve in Super Admin Console, then sign up / log in as the prospective HOA Admin!</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Association Name</span>
+              <span class="field-val">Sunnyside Meadow Lane HOA</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Sunnyside Meadow Lane HOA">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Street Address</span>
+              <span class="field-val">745 SW Meadowlark Bend</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="745 SW Meadowlark Bend">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit / Lot</span>
+              <span class="field-val">Lot 1</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Lot 1">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">City</span>
+              <span class="field-val">Bend</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Bend">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">State</span>
+              <span class="field-val">OR</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="OR">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">ZIP Code</span>
+              <span class="field-val">97702</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="97702">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Name</span>
+              <span class="field-val">Claire Bennett</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Claire Bennett">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Email</span>
+              <span class="field-val">claire.bennett@sunnysidemeadow.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="claire.bennett@sunnysidemeadow.test">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Password (All 4 QA HOAs)</span>
+              <span class="field-val">HeronTest!2027</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="HeronTest!2027">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Phone</span>
+              <span class="field-val">541-555-0192</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="541-555-0192">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Position / Title</span>
+              <span class="field-val">Board Secretary &amp; Admin</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Board Secretary &amp; Admin">Copy</button>
+          </div>
+          </div>
+
+          <!-- STEP B: FILES FOR PAVED PATH STEPS 1 & 2 -->
+          <div class="subcard">
+            <h4>Step B — Paved Path Step 1 (Governing Docs) &amp; Step 2 (Member Slots)</h4>
+            <p class="subcard-desc"><strong><a href="../packs/sunnyside-meadow-hoa.zip?download=1" download style="color:#38bdf8;text-decoration:underline;">⬇ Download sunnyside-meadow-hoa.zip (all 16 files in one folder)</a></strong> and unzip locally to upload, OR click <strong>Copy Full Roster Text</strong> to paste directly into Bulk Import!</p>
+
+            <div class="file-list">
+              <div class="file-row">
+                <div>
+                  <strong>📊 Sunnyside_Meadow_12_Lots_Spreadsheet.tsv</strong>
+                  <span class="file-note">Google Sheets / Excel Tab-Separated Export (.tsv)</span>
+                </div>
+                <div class="btn-row">
+                  <a class="btn btn-sm" href="./sunnyside-meadow-hoa/Sunnyside_Meadow_12_Lots_Spreadsheet.tsv" download>⬇ Roster</a>
+                  <button type="button" class="copy-btn" data-copy="Lot #	Homeowner	Email	Phone	Type
+1	Claire Bennett	claire.bennett@sunnysidemeadow.test	541-555-0192	Owner
+2	 Wyatt Morales	wyatt.morales@sunnysidemeadow.test	541-555-0193	Owner
+3	Amina Hassan	amina.hassan@sunnysidemeadow.test	541-555-0194	Owner
+4	Trevor McAllister	trevor.mcallister@sunnysidemeadow.test	541-555-0195	Owner
+5	Mei-Ling Zhou	meiling.zhou@sunnysidemeadow.test	541-555-0196	Owner
+6	Garrett Snyder	garrett.snyder@sunnysidemeadow.test	541-555-0197	Owner
+7	Valerie Cruz	valerie.cruz@sunnysidemeadow.test	541-555-0198	Owner
+8	Owen Gallagher	owen.gallagher@sunnysidemeadow.test	541-555-0199	Owner
+9	Keiko Takahashi	keiko.takahashi@sunnysidemeadow.test	541-555-0200	Owner
+10	Benjamin Carter	benjamin.carter@sunnysidemeadow.test	541-555-0201	Owner
+11	Ruby Fletcher	ruby.fletcher@sunnysidemeadow.test	541-555-0202	Owner
+12	Daniel Kowalski	daniel.kowalski@sunnysidemeadow.test	541-555-0203	Owner">Copy Roster Text</button>
+                </div>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>📜 CC&amp;Rs (PDF)</strong>
+                  <span class="file-note">01_CCRs_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/01_CCRs_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>⚖️ Association Bylaws (PDF)</strong>
+                  <span class="file-note">02_Bylaws_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/02_Bylaws_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>💰 Adopted 2027 Budget (PDF)</strong>
+                  <span class="file-note">03_Adopted_2027_Budget_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/03_Adopted_2027_Budget_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>🏗️ 2027 Reserve Study (PDF)</strong>
+                  <span class="file-note">04_Reserve_Study_2027_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/04_Reserve_Study_2027_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📊 Prior Year Income Statement — P&L (PDF)</strong>
+                  <span class="file-note">07_Prior_Year_Income_Statement_2026_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/07_Prior_Year_Income_Statement_2026_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🏦 Year-End Balance Sheet 2026 (PDF)</strong>
+                  <span class="file-note">08_Year_End_Balance_Sheet_2026_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/08_Year_End_Balance_Sheet_2026_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🔍 2026 Financial Audit / Review Statement (PDF)</strong>
+                  <span class="file-note">09_Audit_Review_Statement_2026_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/09_Audit_Review_Statement_2026_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📋 2027 Monthly Dues by Unit — Budget Annex 1 (PDF)</strong>
+                  <span class="file-note">10_Monthly_Dues_By_Unit_Annex1_2027_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/10_Monthly_Dues_By_Unit_Annex1_2027_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📈 2027 Reserve Funding & Per-Unit Deficiency — Annex 2 (PDF)</strong>
+                  <span class="file-note">11_Reserve_Deficiency_Annex2_2027_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/11_Reserve_Deficiency_Annex2_2027_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🛡️ 2027 Master Insurance Summary (PDF)</strong>
+                  <span class="file-note">12_Insurance_Summary_2027_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/12_Insurance_Summary_2027_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📘 House Rules & ARC Guidelines — Other Docs (PDF)</strong>
+                  <span class="file-note">13_House_Rules_and_ARC_Guidelines_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/13_House_Rules_and_ARC_Guidelines_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Nov 2026 Board Meeting Minutes — Manual Upload #1 (PDF)</strong>
+                  <span class="file-note">14_Minutes_2026_11_Board_Meeting_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/14_Minutes_2026_11_Board_Meeting_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Dec 2026 Annual Owners Meeting Minutes — Manual Upload #2 (PDF)</strong>
+                  <span class="file-note">15_Minutes_2026_12_Annual_Owners_Meeting_sunnyside-meadow-hoa.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/15_Minutes_2026_12_Annual_Owners_Meeting_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+              </div>
+            </div>
+
+            <div class="organic-box">
+              <strong>🔗 Test Organic Non-Link Slot Claiming:</strong>
+              <p class="file-note">Tests normalized &quot;Lot 8&quot; === &quot;8&quot; organic slot claiming for single-family lot communities!</p>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Name</span>
+              <span class="field-val">Owen Gallagher</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Owen Gallagher">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Email</span>
+              <span class="field-val">owen.gallagher@sunnysidemeadow.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="owen.gallagher@sunnysidemeadow.test">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit to Enter on Join Form</span>
+              <span class="field-val">Lot 8</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Lot 8">Copy</button>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP C: CALENDAR, WORK HALL & FIRST MONTH FINANCIALS -->
+          <div class="subcard">
+            <h4>Step C — Calendar, Work Hall &amp; First Month's Financial Packet</h4>
+            <p class="subcard-desc">Use the 1-click Seasonal Starter on <code>/maintenance</code> + add these sample items and your first monthly financial snapshot on <code>/financials</code>:</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Annual Vendor / Calendar Item</span>
+              <span class="field-val">Annual Ponderosa Pine Firewise Defensible-Space Brush Clearing (May)</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Annual Ponderosa Pine Firewise Defensible-Space Brush Clearing (May)">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Work Hall Task</span>
+              <span class="field-val">Inspect irrigation head timers along Meadowlark trailhead common tract</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Inspect irrigation head timers along Meadowlark trailhead common tract">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Checking Ending Balance ($)</span>
+              <span class="field-val">24610.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="24610.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Reserve Ending Balance ($)</span>
+              <span class="field-val">76300.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="76300.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Budget vs. Actual Notes</span>
+              <span class="field-val">Private lane crack-sealing reserve funded ahead of June Deschutes Paving visit.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Private lane crack-sealing reserve funded ahead of June Deschutes Paving visit.">Copy</button>
+          </div>
+            <div class="file-row">
+              <div>
+                <strong>📈 Month 1 Financial Statement (PDF)</strong>
+                <span class="file-note">05_First_Month_Financial_Packet_sunnyside-meadow-hoa.pdf</span>
+              </div>
+              <a class="btn-outline btn-sm" href="./sunnyside-meadow-hoa/05_First_Month_Financial_Packet_sunnyside-meadow-hoa.pdf" target="_blank">View / Save PDF</a>
+            </div>
+          </div>
+
+          <!-- STEP D: FIRST COMMUNITY NEWSLETTER -->
+          <div class="subcard">
+            <h4>Step D — Issue #1 Community Newsletter (Import HTML or Gazette Copy)</h4>
+            <p class="subcard-desc">Drop <code>06_Issue_1_Newsletter_sunnyside-meadow-hoa.html</code> into <strong>Import Word HTML ★</strong> on <code>/newsletter</code>, or paste into the Built-In Gazette Editor:</p>
+            <div class="file-row">
+              <div>
+                <strong>📰 Issue #1 Word HTML Edition</strong>
+                <span class="file-note">06_Issue_1_Newsletter_sunnyside-meadow-hoa.html</span>
+              </div>
+              <a class="btn btn-sm" href="./sunnyside-meadow-hoa/06_Issue_1_Newsletter_sunnyside-meadow-hoa.html" download>⬇ Download .html</a>
+            </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Newsletter Name</span>
+              <span class="field-val">The Meadowlark Monthly</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="The Meadowlark Monthly">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Subtitle / Motto</span>
+              <span class="field-val">High-Desert Trail Notes, ARC Guidelines &amp; Sunnyside Neighbor News</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="High-Desert Trail Notes, ARC Guidelines &amp; Sunnyside Neighbor News">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Edition / Month Label</span>
+              <span class="field-val">January 2027 • Issue #1</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="January 2027 • Issue #1">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Welcome Note</span>
+              <span class="field-val">Crisp bluebird skies over the Cascades — welcome to Sunnyside Meadow on Heron HOA!</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Crisp bluebird skies over the Cascades — welcome to Sunnyside Meadow on Heron HOA!">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Headline</span>
+              <span class="field-val">Spring Firewise Pine-Needle Cleanup &amp; Trailhead Coffee Social Set</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Spring Firewise Pine-Needle Cleanup &amp; Trailhead Coffee Social Set">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Byline</span>
+              <span class="field-val">By Claire Bennett, Secretary — Lot 1</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="By Claire Bennett, Secretary — Lot 1">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Body</span>
+              <span class="field-val">Deschutes Firewise Forestry confirmed our neighborhood chipper grant! Join fellow Lot 1–12 homeowners at the west cul-de-sac kiosk on May 8 at 8:30 AM for coffee, cinnamon rolls, and common-belt brush clearing.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Deschutes Firewise Forestry confirmed our neighborhood chipper grant! Join fellow Lot 1–12 homeowners at the west cul-de-sac kiosk on May 8 at 8:30 AM for coffee, cinnamon rolls, and common-belt brush clearing.">Copy</button>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="pane-hufflepuff-hearthstone-lofts" class="hoa-pane ">
+        <div class="hoa-banner">
+          <div>
+            <span class="badge-emerald">HOA #4 • Wizarding World WA Sandbox • 8-Unit Cozy Stone Basement Lofts</span>
+            <h3>Hufflepuff Hearthstone Lofts HOA</h3>
+            <p class="banner-sub">Local Test Folder Package: <code>hufflepuff-hearthstone-lofts/</code> (16 ready-to-upload files inside <code>hufflepuff-hearthstone-lofts.zip</code>)</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="../packs/hufflepuff-hearthstone-lofts.zip?download=1" download>📦 Download Hufflepuff Hearthstone Lofts Folder (.zip)</a>
+            <a class="btn" href="https://www.heronhoa.cloud/" target="_blank" rel="noopener">Open Heron HOA ↗</a>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP A: REGISTER & CLAIM HOA ADMIN -->
+          <div class="subcard">
+            <h4>Step A — Register Association &amp; Prospective HOA Admin Login</h4>
+            <p class="subcard-desc">Use these on <strong>+ Register New Association</strong>, approve in Super Admin Console, then sign up / log in as the prospective HOA Admin!</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Association Name</span>
+              <span class="field-val">Hufflepuff Hearthstone Lofts HOA</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Hufflepuff Hearthstone Lofts HOA">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Street Address</span>
+              <span class="field-val">100 Kitchen Corridor Way</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="100 Kitchen Corridor Way">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit / Lot</span>
+              <span class="field-val">B-101</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="B-101">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">City</span>
+              <span class="field-val">Hogwarts Village</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Hogwarts Village">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">State</span>
+              <span class="field-val">WA</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="WA">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">ZIP Code</span>
+              <span class="field-val">98101</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="98101">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Name</span>
+              <span class="field-val">Cedric Diggory</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Cedric Diggory">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin Email</span>
+              <span class="field-val">cedric.diggory@hearthstonelofts.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="cedric.diggory@hearthstonelofts.test">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Password (All 4 QA HOAs)</span>
+              <span class="field-val">HeronTest!2027</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="HeronTest!2027">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Phone</span>
+              <span class="field-val">206-555-0177</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="206-555-0177">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Position / Title</span>
+              <span class="field-val">Board President &amp; Head Steward</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Board President &amp; Head Steward">Copy</button>
+          </div>
+          </div>
+
+          <!-- STEP B: FILES FOR PAVED PATH STEPS 1 & 2 -->
+          <div class="subcard">
+            <h4>Step B — Paved Path Step 1 (Governing Docs) &amp; Step 2 (Member Slots)</h4>
+            <p class="subcard-desc"><strong><a href="../packs/hufflepuff-hearthstone-lofts.zip?download=1" download style="color:#38bdf8;text-decoration:underline;">⬇ Download hufflepuff-hearthstone-lofts.zip (all 16 files in one folder)</a></strong> and unzip locally to upload, OR click <strong>Copy Full Roster Text</strong> to paste directly into Bulk Import!</p>
+
+            <div class="file-list">
+              <div class="file-row">
+                <div>
+                  <strong>📊 Hufflepuff_Hearthstone_QuickBooks_Export.csv</strong>
+                  <span class="file-note">QuickBooks Customer Export (.csv)</span>
+                </div>
+                <div class="btn-row">
+                  <a class="btn btn-sm" href="./hufflepuff-hearthstone-lofts/Hufflepuff_Hearthstone_QuickBooks_Export.csv" download>⬇ Roster</a>
+                  <button type="button" class="copy-btn" data-copy="Customer,Main Email,Main Phone,Bill to 1
+&quot;B-101 - Cedric Diggory&quot;,cedric.diggory@hearthstonelofts.test,206-555-0177,&quot;100 Kitchen Corridor Way Unit B-101&quot;
+&quot;B-102 - Sprout, Pomona&quot;,pomona.sprout@hearthstonelofts.test,206-555-0178,&quot;100 Kitchen Corridor Way Unit B-102&quot;
+&quot;B-103 - Nymphadora Tonks&quot;,n.tonks@hearthstonelofts.test,206-555-0179,&quot;100 Kitchen Corridor Way Unit B-103&quot;
+&quot;B-104 - Hannah Abbott&quot;,hannah.abbott@hearthstonelofts.test,206-555-0180,&quot;100 Kitchen Corridor Way Unit B-104&quot;
+&quot;B-105 - Ernie Macmillan&quot;,ernie.macmillan@hearthstonelofts.test,206-555-0181,&quot;100 Kitchen Corridor Way Unit B-105&quot;
+&quot;B-106 - Justin Finch-Fletchley&quot;,justin.ff@hearthstonelofts.test,206-555-0182,&quot;100 Kitchen Corridor Way Unit B-106&quot;
+&quot;B-107 - Susan Bones&quot;,susan.bones@hearthstonelofts.test,206-555-0183,&quot;100 Kitchen Corridor Way Unit B-107&quot;
+&quot;Newt Scamander (Unit B-108)&quot;,newt.scamander@hearthstonelofts.test,206-555-0184,&quot;100 Kitchen Corridor Way Unit B-108&quot;">Copy Roster Text</button>
+                </div>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>📜 CC&amp;Rs (PDF)</strong>
+                  <span class="file-note">01_CCRs_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/01_CCRs_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>⚖️ Association Bylaws (PDF)</strong>
+                  <span class="file-note">02_Bylaws_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/02_Bylaws_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>💰 Adopted 2027 Budget (PDF)</strong>
+                  <span class="file-note">03_Adopted_2027_Budget_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/03_Adopted_2027_Budget_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+
+              <div class="file-row">
+                <div>
+                  <strong>🏗️ 2027 Reserve Study (PDF)</strong>
+                  <span class="file-note">04_Reserve_Study_2027_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/04_Reserve_Study_2027_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📊 Prior Year Income Statement — P&L (PDF)</strong>
+                  <span class="file-note">07_Prior_Year_Income_Statement_2026_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/07_Prior_Year_Income_Statement_2026_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🏦 Year-End Balance Sheet 2026 (PDF)</strong>
+                  <span class="file-note">08_Year_End_Balance_Sheet_2026_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/08_Year_End_Balance_Sheet_2026_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🔍 2026 Financial Audit / Review Statement (PDF)</strong>
+                  <span class="file-note">09_Audit_Review_Statement_2026_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/09_Audit_Review_Statement_2026_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📋 2027 Monthly Dues by Unit — Budget Annex 1 (PDF)</strong>
+                  <span class="file-note">10_Monthly_Dues_By_Unit_Annex1_2027_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/10_Monthly_Dues_By_Unit_Annex1_2027_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📈 2027 Reserve Funding & Per-Unit Deficiency — Annex 2 (PDF)</strong>
+                  <span class="file-note">11_Reserve_Deficiency_Annex2_2027_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/11_Reserve_Deficiency_Annex2_2027_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>🛡️ 2027 Master Insurance Summary (PDF)</strong>
+                  <span class="file-note">12_Insurance_Summary_2027_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/12_Insurance_Summary_2027_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📘 House Rules & ARC Guidelines — Other Docs (PDF)</strong>
+                  <span class="file-note">13_House_Rules_and_ARC_Guidelines_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/13_House_Rules_and_ARC_Guidelines_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Nov 2026 Board Meeting Minutes — Manual Upload #1 (PDF)</strong>
+                  <span class="file-note">14_Minutes_2026_11_Board_Meeting_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/14_Minutes_2026_11_Board_Meeting_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+              <div class="file-row">
+                <div>
+                  <strong>📝 Dec 2026 Annual Owners Meeting Minutes — Manual Upload #2 (PDF)</strong>
+                  <span class="file-note">15_Minutes_2026_12_Annual_Owners_Meeting_hufflepuff-hearthstone-lofts.pdf</span>
+                </div>
+                <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/15_Minutes_2026_12_Annual_Owners_Meeting_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+              </div>
+            </div>
+
+            <div class="organic-box">
+              <strong>🔗 Test Organic Non-Link Slot Claiming:</strong>
+              <p class="file-note">Tests Wizarding organic sign-up WITHOUT personal link -&gt; claims pre-created slot B-107!</p>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Name</span>
+              <span class="field-val">Susan Bones</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Susan Bones">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Organic Member Email</span>
+              <span class="field-val">susan.bones.personal@hearthstonelofts.test</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="susan.bones.personal@hearthstonelofts.test">Copy</button>
+          </div>
+              
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Unit to Enter on Join Form</span>
+              <span class="field-val">Unit B-107</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Unit B-107">Copy</button>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- STEP C: CALENDAR, WORK HALL & FIRST MONTH FINANCIALS -->
+          <div class="subcard">
+            <h4>Step C — Calendar, Work Hall &amp; First Month's Financial Packet</h4>
+            <p class="subcard-desc">Use the 1-click Seasonal Starter on <code>/maintenance</code> + add these sample items and your first monthly financial snapshot on <code>/financials</code>:</p>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Annual Vendor / Calendar Item</span>
+              <span class="field-val">Quarterly Copper Barrel Entrance Rhythm-Tap Lock Calibration</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Quarterly Copper Barrel Entrance Rhythm-Tap Lock Calibration">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Sample Work Hall Task</span>
+              <span class="field-val">Re-pot hanging ferns &amp; polish brass skylight frames in Common Rotunda</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Re-pot hanging ferns &amp; polish brass skylight frames in Common Rotunda">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Checking Ending Balance ($)</span>
+              <span class="field-val">31775.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="31775.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Month 1 Reserve Ending Balance ($)</span>
+              <span class="field-val">94120.00</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="94120.00">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Budget vs. Actual Notes</span>
+              <span class="field-val">Zero delinquencies across all 8 lofts — Hufflepuff fairness and punctuality shining bright!</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Zero delinquencies across all 8 lofts — Hufflepuff fairness and punctuality shining bright!">Copy</button>
+          </div>
+            <div class="file-row">
+              <div>
+                <strong>📈 Month 1 Financial Statement (PDF)</strong>
+                <span class="file-note">05_First_Month_Financial_Packet_hufflepuff-hearthstone-lofts.pdf</span>
+              </div>
+              <a class="btn-outline btn-sm" href="./hufflepuff-hearthstone-lofts/05_First_Month_Financial_Packet_hufflepuff-hearthstone-lofts.pdf" target="_blank">View / Save PDF</a>
+            </div>
+          </div>
+
+          <!-- STEP D: FIRST COMMUNITY NEWSLETTER -->
+          <div class="subcard">
+            <h4>Step D — Issue #1 Community Newsletter (Import HTML or Gazette Copy)</h4>
+            <p class="subcard-desc">Drop <code>06_Issue_1_Newsletter_hufflepuff-hearthstone-lofts.html</code> into <strong>Import Word HTML ★</strong> on <code>/newsletter</code>, or paste into the Built-In Gazette Editor:</p>
+            <div class="file-row">
+              <div>
+                <strong>📰 Issue #1 Word HTML Edition</strong>
+                <span class="file-note">06_Issue_1_Newsletter_hufflepuff-hearthstone-lofts.html</span>
+              </div>
+              <a class="btn btn-sm" href="./hufflepuff-hearthstone-lofts/06_Issue_1_Newsletter_hufflepuff-hearthstone-lofts.html" download>⬇ Download .html</a>
+            </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Newsletter Name</span>
+              <span class="field-val">The Badger's Burrow Bulletin</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="The Badger's Burrow Bulletin">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Subtitle / Motto</span>
+              <span class="field-val">Loyalty, Fair Play, Warm Pastries &amp; Timely Loft Maintenance</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Loyalty, Fair Play, Warm Pastries &amp; Timely Loft Maintenance">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Edition / Month Label</span>
+              <span class="field-val">January 2027 • Charter Issue #1</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="January 2027 • Charter Issue #1">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Welcome Note</span>
+              <span class="field-val">Tap the barrel lid in the rhythm of Helga Hufflepuff — welcome to Heron HOA!</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Tap the barrel lid in the rhythm of Helga Hufflepuff — welcome to Heron HOA!">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Headline</span>
+              <span class="field-val">Rhythm-Tap Barrel Entrance Tuned &amp; Vinegar Repellent Seal Inspected</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Rhythm-Tap Barrel Entrance Tuned &amp; Vinegar Repellent Seal Inspected">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Byline</span>
+              <span class="field-val">By Cedric Diggory, Board President — Unit B-101</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="By Cedric Diggory, Board President — Unit B-101">Copy</button>
+          </div>
+            
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Lead Story Body</span>
+              <span class="field-val">Master cooper Barnaby Stave calibrated the lower second-from-bottom barrel lock on Monday morning so no spurious vinegar dousings occur when residents carry grocery baskets.</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Master cooper Barnaby Stave calibrated the lower second-from-bottom barrel lock on Monday morning so no spurious vinegar dousings occur when residents carry grocery baskets.">Copy</button>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Ibis Labs LLC • Heron HOA (heronhoa.cloud) Guided Onboarding QA Suite</footer>
+
+  <script>
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.getAttribute('data-copy') || '';
+        const orig = btn.textContent;
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        btn.textContent = '✓ Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.classList.remove('copied');
+        }, 1500);
+      });
+    });
+
+    document.querySelectorAll('.hoa-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const id = tab.getAttribute('data-target');
+        document.querySelectorAll('.hoa-tab').forEach((t) => t.classList.remove('active'));
+        document.querySelectorAll('.hoa-pane').forEach((p) => p.classList.remove('active'));
+        tab.classList.add('active');
+        const el = document.getElementById(id);
+        if (el) el.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

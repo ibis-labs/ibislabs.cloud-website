@@ -1,0 +1,19 @@
+AccountNumber,AccountName,AccountType,ParentAccountName,AccountLast4,OpeningBalance2023
+1000,General Operating Checking,Asset,,3310,9800.00
+1050,Restricted Scholarship Savings,Asset,,3388,12500.00
+1100,Undeposited Funds,Asset,,,0.00
+1200,Grants Receivable,Asset,,,0.00
+1300,Prepaid Insurance,Asset,,,0.00
+2050,Accounts Payable,Liability,,,0.00
+3000,Unrestricted Net Assets,Equity,,,9800.00
+3100,Restricted Scholarship Net Assets,Equity,,,12500.00
+4000,Individual Donations,Income,,,0.00
+4010,Foundation Grants,Income,,,0.00
+4090,Savings Interest Income,Income,,,0.00
+5010,Instructor Stipends (1099),Expense,,,0.00
+5020,Rehearsal Hall Rent,Expense,,,0.00
+5030,Instrument Maintenance,Expense,,,0.00
+5040,Insurance Expense,Expense,,,0.00
+5050,Rehearsal Utilities,Expense,,,0.00
+5060,Sheet Music & Reimbursements,Expense,,,0.00
+5090,Bank & Payment Fees,Expense,,,0.00

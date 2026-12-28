@@ -1,0 +1,753 @@
+Date,EntryNumber,Type,Payee,RefNumber,AccountName,Debit,Credit,Memo,ClearedStatus
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,General Operating Checking,9800.00,0.00,Opening balances as of 2023-01-01,Cleared
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,Restricted Scholarship Savings,12500.00,0.00,Opening balances as of 2023-01-01,Cleared
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,Unrestricted Net Assets,0.00,9800.00,Opening balances as of 2023-01-01,Cleared
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,Restricted Scholarship Net Assets,0.00,12500.00,Opening balances as of 2023-01-01,Cleared
+2023-01-05,JE-2023-0002,Payment,Recurring Donors Batch,DON-202301,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jan 2023),Cleared
+2023-01-05,JE-2023-0002,Payment,Recurring Donors Batch,DON-202301,Individual Donations,0.00,2200.00,Monthly recurring donations (Jan 2023),Cleared
+2023-01-12,JE-2023-0003,Deposit,Batch Deposit,DEP-202301,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-01-12,JE-2023-0003,Deposit,Batch Deposit,DEP-202301,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-01-20,JE-2023-0004,Bill Payment,Burien Community Hall,RENT-202301,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-01-20,JE-2023-0004,Bill Payment,Burien Community Hall,RENT-202301,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-01-20,JE-2023-0005,Bill Payment,Cascadia Utility Co,UTIL-202301,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-01-20,JE-2023-0005,Bill Payment,Cascadia Utility Co,UTIL-202301,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-01-26,JE-2023-0006,Bill Payment,Elena Vance Music,STIP-202301,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-01-26,JE-2023-0006,Bill Payment,Elena Vance Music,STIP-202301,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-01-26,JE-2023-0007,Transfer,Restricted Scholarship Savings,SCH-202301,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-01-26,JE-2023-0007,Transfer,Restricted Scholarship Savings,SCH-202301,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-01-31,JE-2023-0008,Interest,Puget Civic Credit Union,INT-202301,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-01-31,JE-2023-0008,Interest,Puget Civic Credit Union,INT-202301,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-02-05,JE-2023-0009,Payment,Recurring Donors Batch,DON-202302,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Feb 2023),Cleared
+2023-02-05,JE-2023-0009,Payment,Recurring Donors Batch,DON-202302,Individual Donations,0.00,2200.00,Monthly recurring donations (Feb 2023),Cleared
+2023-02-12,JE-2023-0010,Deposit,Batch Deposit,DEP-202302,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-02-12,JE-2023-0010,Deposit,Batch Deposit,DEP-202302,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-02-20,JE-2023-0011,Bill Payment,Burien Community Hall,RENT-202302,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-02-20,JE-2023-0011,Bill Payment,Burien Community Hall,RENT-202302,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-02-20,JE-2023-0012,Bill Payment,Cascadia Utility Co,UTIL-202302,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-02-20,JE-2023-0012,Bill Payment,Cascadia Utility Co,UTIL-202302,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-02-26,JE-2023-0013,Bill Payment,Elena Vance Music,STIP-202302,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-02-26,JE-2023-0013,Bill Payment,Elena Vance Music,STIP-202302,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-02-26,JE-2023-0014,Transfer,Restricted Scholarship Savings,SCH-202302,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-02-26,JE-2023-0014,Transfer,Restricted Scholarship Savings,SCH-202302,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-02-28,JE-2023-0015,Interest,Puget Civic Credit Union,INT-202302,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-02-28,JE-2023-0015,Interest,Puget Civic Credit Union,INT-202302,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-03-05,JE-2023-0016,Payment,Recurring Donors Batch,DON-202303,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Mar 2023),Cleared
+2023-03-05,JE-2023-0016,Payment,Recurring Donors Batch,DON-202303,Individual Donations,0.00,2200.00,Monthly recurring donations (Mar 2023),Cleared
+2023-03-12,JE-2023-0017,Deposit,Batch Deposit,DEP-202303,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-03-12,JE-2023-0017,Deposit,Batch Deposit,DEP-202303,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-03-12,JE-2023-0018,Grant,Evergreen Arts Foundation,GRT-2023,General Operating Checking,7500.00,0.00,Annual youth arts grant 2023,Cleared
+2023-03-12,JE-2023-0018,Grant,Evergreen Arts Foundation,GRT-2023,Foundation Grants,0.00,7500.00,Annual youth arts grant 2023,Cleared
+2023-03-20,JE-2023-0019,Bill Payment,Burien Community Hall,RENT-202303,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-03-20,JE-2023-0019,Bill Payment,Burien Community Hall,RENT-202303,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-03-20,JE-2023-0020,Bill Payment,Cascadia Utility Co,UTIL-202303,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-03-20,JE-2023-0020,Bill Payment,Cascadia Utility Co,UTIL-202303,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-03-26,JE-2023-0021,Bill Payment,Elena Vance Music,STIP-202303,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-03-26,JE-2023-0021,Bill Payment,Elena Vance Music,STIP-202303,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-03-26,JE-2023-0022,Transfer,Restricted Scholarship Savings,SCH-202303,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-03-26,JE-2023-0022,Transfer,Restricted Scholarship Savings,SCH-202303,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-03-31,JE-2023-0023,Interest,Puget Civic Credit Union,INT-202303,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-03-31,JE-2023-0023,Interest,Puget Civic Credit Union,INT-202303,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-04-05,JE-2023-0024,Payment,Recurring Donors Batch,DON-202304,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Apr 2023),Cleared
+2023-04-05,JE-2023-0024,Payment,Recurring Donors Batch,DON-202304,Individual Donations,0.00,2200.00,Monthly recurring donations (Apr 2023),Cleared
+2023-04-12,JE-2023-0025,Deposit,Batch Deposit,DEP-202304,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-04-12,JE-2023-0025,Deposit,Batch Deposit,DEP-202304,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-04-20,JE-2023-0026,Bill Payment,Burien Community Hall,RENT-202304,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-04-20,JE-2023-0026,Bill Payment,Burien Community Hall,RENT-202304,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-04-20,JE-2023-0027,Bill Payment,Cascadia Utility Co,UTIL-202304,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-04-20,JE-2023-0027,Bill Payment,Cascadia Utility Co,UTIL-202304,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-04-26,JE-2023-0028,Bill Payment,Elena Vance Music,STIP-202304,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-04-26,JE-2023-0028,Bill Payment,Elena Vance Music,STIP-202304,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-04-26,JE-2023-0029,Transfer,Restricted Scholarship Savings,SCH-202304,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-04-26,JE-2023-0029,Transfer,Restricted Scholarship Savings,SCH-202304,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-04-30,JE-2023-0030,Interest,Puget Civic Credit Union,INT-202304,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-04-30,JE-2023-0030,Interest,Puget Civic Credit Union,INT-202304,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-05-05,JE-2023-0031,Payment,Recurring Donors Batch,DON-202305,Undeposited Funds,2200.00,0.00,Monthly recurring donations (May 2023),Cleared
+2023-05-05,JE-2023-0031,Payment,Recurring Donors Batch,DON-202305,Individual Donations,0.00,2200.00,Monthly recurring donations (May 2023),Cleared
+2023-05-12,JE-2023-0032,Deposit,Batch Deposit,DEP-202305,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-05-12,JE-2023-0032,Deposit,Batch Deposit,DEP-202305,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-05-20,JE-2023-0033,Bill Payment,Burien Community Hall,RENT-202305,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-05-20,JE-2023-0033,Bill Payment,Burien Community Hall,RENT-202305,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-05-20,JE-2023-0034,Bill Payment,Cascadia Utility Co,UTIL-202305,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-05-20,JE-2023-0034,Bill Payment,Cascadia Utility Co,UTIL-202305,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-05-26,JE-2023-0035,Bill Payment,Elena Vance Music,STIP-202305,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-05-26,JE-2023-0035,Bill Payment,Elena Vance Music,STIP-202305,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-05-26,JE-2023-0036,Transfer,Restricted Scholarship Savings,SCH-202305,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-05-26,JE-2023-0036,Transfer,Restricted Scholarship Savings,SCH-202305,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-05-31,JE-2023-0037,Interest,Puget Civic Credit Union,INT-202305,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-05-31,JE-2023-0037,Interest,Puget Civic Credit Union,INT-202305,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-06-05,JE-2023-0038,Payment,Recurring Donors Batch,DON-202306,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jun 2023),Cleared
+2023-06-05,JE-2023-0038,Payment,Recurring Donors Batch,DON-202306,Individual Donations,0.00,2200.00,Monthly recurring donations (Jun 2023),Cleared
+2023-06-12,JE-2023-0039,Deposit,Batch Deposit,DEP-202306,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-06-12,JE-2023-0039,Deposit,Batch Deposit,DEP-202306,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-06-20,JE-2023-0040,Bill Payment,Burien Community Hall,RENT-202306,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-06-20,JE-2023-0040,Bill Payment,Burien Community Hall,RENT-202306,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-06-20,JE-2023-0041,Bill Payment,Cascadia Utility Co,UTIL-202306,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-06-20,JE-2023-0041,Bill Payment,Cascadia Utility Co,UTIL-202306,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-06-26,JE-2023-0042,Bill Payment,Elena Vance Music,STIP-202306,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-06-26,JE-2023-0042,Bill Payment,Elena Vance Music,STIP-202306,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-06-26,JE-2023-0043,Transfer,Restricted Scholarship Savings,SCH-202306,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-06-26,JE-2023-0043,Transfer,Restricted Scholarship Savings,SCH-202306,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-06-30,JE-2023-0044,Interest,Puget Civic Credit Union,INT-202306,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-06-30,JE-2023-0044,Interest,Puget Civic Credit Union,INT-202306,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-07-05,JE-2023-0045,Payment,Recurring Donors Batch,DON-202307,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jul 2023),Cleared
+2023-07-05,JE-2023-0045,Payment,Recurring Donors Batch,DON-202307,Individual Donations,0.00,2200.00,Monthly recurring donations (Jul 2023),Cleared
+2023-07-12,JE-2023-0046,Deposit,Batch Deposit,DEP-202307,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-07-12,JE-2023-0046,Deposit,Batch Deposit,DEP-202307,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-07-20,JE-2023-0047,Bill Payment,Burien Community Hall,RENT-202307,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-07-20,JE-2023-0047,Bill Payment,Burien Community Hall,RENT-202307,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-07-20,JE-2023-0048,Bill Payment,Cascadia Utility Co,UTIL-202307,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-07-20,JE-2023-0048,Bill Payment,Cascadia Utility Co,UTIL-202307,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-07-26,JE-2023-0049,Bill Payment,Elena Vance Music,STIP-202307,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-07-26,JE-2023-0049,Bill Payment,Elena Vance Music,STIP-202307,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-07-26,JE-2023-0050,Transfer,Restricted Scholarship Savings,SCH-202307,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-07-26,JE-2023-0050,Transfer,Restricted Scholarship Savings,SCH-202307,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-07-31,JE-2023-0051,Interest,Puget Civic Credit Union,INT-202307,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-07-31,JE-2023-0051,Interest,Puget Civic Credit Union,INT-202307,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-08-05,JE-2023-0052,Payment,Recurring Donors Batch,DON-202308,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Aug 2023),Cleared
+2023-08-05,JE-2023-0052,Payment,Recurring Donors Batch,DON-202308,Individual Donations,0.00,2200.00,Monthly recurring donations (Aug 2023),Cleared
+2023-08-12,JE-2023-0053,Deposit,Batch Deposit,DEP-202308,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-08-12,JE-2023-0053,Deposit,Batch Deposit,DEP-202308,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-08-20,JE-2023-0054,Bill Payment,Burien Community Hall,RENT-202308,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-08-20,JE-2023-0054,Bill Payment,Burien Community Hall,RENT-202308,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-08-20,JE-2023-0055,Bill Payment,Cascadia Utility Co,UTIL-202308,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-08-20,JE-2023-0055,Bill Payment,Cascadia Utility Co,UTIL-202308,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-08-26,JE-2023-0056,Bill Payment,Elena Vance Music,STIP-202308,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-08-26,JE-2023-0056,Bill Payment,Elena Vance Music,STIP-202308,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-08-26,JE-2023-0057,Transfer,Restricted Scholarship Savings,SCH-202308,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-08-26,JE-2023-0057,Transfer,Restricted Scholarship Savings,SCH-202308,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-08-31,JE-2023-0058,Interest,Puget Civic Credit Union,INT-202308,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-08-31,JE-2023-0058,Interest,Puget Civic Credit Union,INT-202308,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-09-05,JE-2023-0059,Payment,Recurring Donors Batch,DON-202309,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Sep 2023),Cleared
+2023-09-05,JE-2023-0059,Payment,Recurring Donors Batch,DON-202309,Individual Donations,0.00,2200.00,Monthly recurring donations (Sep 2023),Cleared
+2023-09-12,JE-2023-0060,Deposit,Batch Deposit,DEP-202309,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-09-12,JE-2023-0060,Deposit,Batch Deposit,DEP-202309,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-09-20,JE-2023-0061,Bill Payment,Burien Community Hall,RENT-202309,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-09-20,JE-2023-0061,Bill Payment,Burien Community Hall,RENT-202309,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-09-20,JE-2023-0062,Bill Payment,Cascadia Utility Co,UTIL-202309,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-09-20,JE-2023-0062,Bill Payment,Cascadia Utility Co,UTIL-202309,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-09-26,JE-2023-0063,Bill Payment,Elena Vance Music,STIP-202309,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-09-26,JE-2023-0063,Bill Payment,Elena Vance Music,STIP-202309,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-09-26,JE-2023-0064,Transfer,Restricted Scholarship Savings,SCH-202309,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-09-26,JE-2023-0064,Transfer,Restricted Scholarship Savings,SCH-202309,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-09-30,JE-2023-0065,Interest,Puget Civic Credit Union,INT-202309,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-09-30,JE-2023-0065,Interest,Puget Civic Credit Union,INT-202309,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-10-05,JE-2023-0066,Payment,Recurring Donors Batch,DON-202310,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Oct 2023),Cleared
+2023-10-05,JE-2023-0066,Payment,Recurring Donors Batch,DON-202310,Individual Donations,0.00,2200.00,Monthly recurring donations (Oct 2023),Cleared
+2023-10-12,JE-2023-0067,Deposit,Batch Deposit,DEP-202310,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-10-12,JE-2023-0067,Deposit,Batch Deposit,DEP-202310,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-10-20,JE-2023-0068,Bill Payment,Burien Community Hall,RENT-202310,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-10-20,JE-2023-0068,Bill Payment,Burien Community Hall,RENT-202310,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-10-20,JE-2023-0069,Bill Payment,Cascadia Utility Co,UTIL-202310,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-10-20,JE-2023-0069,Bill Payment,Cascadia Utility Co,UTIL-202310,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-10-26,JE-2023-0070,Bill Payment,Elena Vance Music,STIP-202310,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-10-26,JE-2023-0070,Bill Payment,Elena Vance Music,STIP-202310,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-10-26,JE-2023-0071,Transfer,Restricted Scholarship Savings,SCH-202310,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-10-26,JE-2023-0071,Transfer,Restricted Scholarship Savings,SCH-202310,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-10-31,JE-2023-0072,Interest,Puget Civic Credit Union,INT-202310,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-10-31,JE-2023-0072,Interest,Puget Civic Credit Union,INT-202310,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-11-05,JE-2023-0073,Payment,Recurring Donors Batch,DON-202311,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Nov 2023),Cleared
+2023-11-05,JE-2023-0073,Payment,Recurring Donors Batch,DON-202311,Individual Donations,0.00,2200.00,Monthly recurring donations (Nov 2023),Cleared
+2023-11-12,JE-2023-0074,Deposit,Batch Deposit,DEP-202311,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-11-12,JE-2023-0074,Deposit,Batch Deposit,DEP-202311,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-11-20,JE-2023-0075,Bill Payment,Burien Community Hall,RENT-202311,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-11-20,JE-2023-0075,Bill Payment,Burien Community Hall,RENT-202311,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-11-20,JE-2023-0076,Bill Payment,Cascadia Utility Co,UTIL-202311,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-11-20,JE-2023-0076,Bill Payment,Cascadia Utility Co,UTIL-202311,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-11-26,JE-2023-0077,Bill Payment,Elena Vance Music,STIP-202311,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-11-26,JE-2023-0077,Bill Payment,Elena Vance Music,STIP-202311,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-11-26,JE-2023-0078,Transfer,Restricted Scholarship Savings,SCH-202311,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-11-26,JE-2023-0078,Transfer,Restricted Scholarship Savings,SCH-202311,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-11-30,JE-2023-0079,Interest,Puget Civic Credit Union,INT-202311,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-11-30,JE-2023-0079,Interest,Puget Civic Credit Union,INT-202311,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2023-12-05,JE-2023-0080,Payment,Recurring Donors Batch,DON-202312,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Dec 2023),Cleared
+2023-12-05,JE-2023-0080,Payment,Recurring Donors Batch,DON-202312,Individual Donations,0.00,2200.00,Monthly recurring donations (Dec 2023),Cleared
+2023-12-12,JE-2023-0081,Deposit,Batch Deposit,DEP-202312,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2023-12-12,JE-2023-0081,Deposit,Batch Deposit,DEP-202312,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2023-12-20,JE-2023-0082,Bill Payment,Burien Community Hall,RENT-202312,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2023-12-20,JE-2023-0082,Bill Payment,Burien Community Hall,RENT-202312,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2023-12-20,JE-2023-0083,Bill Payment,Cascadia Utility Co,UTIL-202312,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2023-12-20,JE-2023-0083,Bill Payment,Cascadia Utility Co,UTIL-202312,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2023-12-20,JE-2023-0086,Bill Payment,CivicGuard Nonprofit Ins.,INS-2023,Prepaid Insurance,1800.00,0.00,Annual D&O and liability policy 2024,Cleared
+2023-12-20,JE-2023-0086,Bill Payment,CivicGuard Nonprofit Ins.,INS-2023,General Operating Checking,0.00,1800.00,Annual D&O and liability policy 2024,Cleared
+2023-12-26,JE-2023-0084,Bill Payment,Elena Vance Music,STIP-202312,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2023-12-26,JE-2023-0084,Bill Payment,Elena Vance Music,STIP-202312,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2023-12-26,JE-2023-0085,Transfer,Restricted Scholarship Savings,SCH-202312,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2023-12-26,JE-2023-0085,Transfer,Restricted Scholarship Savings,SCH-202312,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2023-12-31,JE-2023-0087,Interest,Puget Civic Credit Union,INT-202312,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2023-12-31,JE-2023-0087,Interest,Puget Civic Credit Union,INT-202312,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-01-05,JE-2024-0088,Payment,Recurring Donors Batch,DON-202401,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jan 2024),Cleared
+2024-01-05,JE-2024-0088,Payment,Recurring Donors Batch,DON-202401,Individual Donations,0.00,2200.00,Monthly recurring donations (Jan 2024),Cleared
+2024-01-12,JE-2024-0089,Deposit,Batch Deposit,DEP-202401,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-01-12,JE-2024-0089,Deposit,Batch Deposit,DEP-202401,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-01-20,JE-2024-0090,Bill Payment,Burien Community Hall,RENT-202401,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-01-20,JE-2024-0090,Bill Payment,Burien Community Hall,RENT-202401,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-01-20,JE-2024-0091,Bill Payment,Cascadia Utility Co,UTIL-202401,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-01-20,JE-2024-0091,Bill Payment,Cascadia Utility Co,UTIL-202401,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-01-26,JE-2024-0092,Bill Payment,Elena Vance Music,STIP-202401,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-01-26,JE-2024-0092,Bill Payment,Elena Vance Music,STIP-202401,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-01-26,JE-2024-0093,Transfer,Restricted Scholarship Savings,SCH-202401,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-01-26,JE-2024-0093,Transfer,Restricted Scholarship Savings,SCH-202401,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-01-31,JE-2024-0094,Journal Entry,Insurance Amortization,AMZ-202401,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-01-31,JE-2024-0094,Journal Entry,Insurance Amortization,AMZ-202401,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-01-31,JE-2024-0095,Interest,Puget Civic Credit Union,INT-202401,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-01-31,JE-2024-0095,Interest,Puget Civic Credit Union,INT-202401,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-02-05,JE-2024-0096,Payment,Recurring Donors Batch,DON-202402,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Feb 2024),Cleared
+2024-02-05,JE-2024-0096,Payment,Recurring Donors Batch,DON-202402,Individual Donations,0.00,2200.00,Monthly recurring donations (Feb 2024),Cleared
+2024-02-12,JE-2024-0097,Deposit,Batch Deposit,DEP-202402,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-02-12,JE-2024-0097,Deposit,Batch Deposit,DEP-202402,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-02-20,JE-2024-0098,Bill Payment,Burien Community Hall,RENT-202402,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-02-20,JE-2024-0098,Bill Payment,Burien Community Hall,RENT-202402,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-02-20,JE-2024-0099,Bill Payment,Cascadia Utility Co,UTIL-202402,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-02-20,JE-2024-0099,Bill Payment,Cascadia Utility Co,UTIL-202402,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-02-26,JE-2024-0100,Bill Payment,Elena Vance Music,STIP-202402,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-02-26,JE-2024-0100,Bill Payment,Elena Vance Music,STIP-202402,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-02-26,JE-2024-0101,Transfer,Restricted Scholarship Savings,SCH-202402,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-02-26,JE-2024-0101,Transfer,Restricted Scholarship Savings,SCH-202402,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-02-29,JE-2024-0102,Journal Entry,Insurance Amortization,AMZ-202402,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-02-29,JE-2024-0102,Journal Entry,Insurance Amortization,AMZ-202402,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-02-29,JE-2024-0103,Interest,Puget Civic Credit Union,INT-202402,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-02-29,JE-2024-0103,Interest,Puget Civic Credit Union,INT-202402,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-03-05,JE-2024-0104,Payment,Recurring Donors Batch,DON-202403,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Mar 2024),Cleared
+2024-03-05,JE-2024-0104,Payment,Recurring Donors Batch,DON-202403,Individual Donations,0.00,2200.00,Monthly recurring donations (Mar 2024),Cleared
+2024-03-12,JE-2024-0105,Deposit,Batch Deposit,DEP-202403,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-03-12,JE-2024-0105,Deposit,Batch Deposit,DEP-202403,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-03-12,JE-2024-0106,Grant,Evergreen Arts Foundation,GRT-2024,General Operating Checking,7500.00,0.00,Annual youth arts grant 2024,Cleared
+2024-03-12,JE-2024-0106,Grant,Evergreen Arts Foundation,GRT-2024,Foundation Grants,0.00,7500.00,Annual youth arts grant 2024,Cleared
+2024-03-20,JE-2024-0107,Bill Payment,Burien Community Hall,RENT-202403,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-03-20,JE-2024-0107,Bill Payment,Burien Community Hall,RENT-202403,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-03-20,JE-2024-0108,Bill Payment,Cascadia Utility Co,UTIL-202403,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-03-20,JE-2024-0108,Bill Payment,Cascadia Utility Co,UTIL-202403,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-03-26,JE-2024-0109,Bill Payment,Elena Vance Music,STIP-202403,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-03-26,JE-2024-0109,Bill Payment,Elena Vance Music,STIP-202403,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-03-26,JE-2024-0110,Transfer,Restricted Scholarship Savings,SCH-202403,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-03-26,JE-2024-0110,Transfer,Restricted Scholarship Savings,SCH-202403,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-03-31,JE-2024-0111,Journal Entry,Insurance Amortization,AMZ-202403,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-03-31,JE-2024-0111,Journal Entry,Insurance Amortization,AMZ-202403,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-03-31,JE-2024-0112,Interest,Puget Civic Credit Union,INT-202403,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-03-31,JE-2024-0112,Interest,Puget Civic Credit Union,INT-202403,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-04-05,JE-2024-0113,Payment,Recurring Donors Batch,DON-202404,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Apr 2024),Cleared
+2024-04-05,JE-2024-0113,Payment,Recurring Donors Batch,DON-202404,Individual Donations,0.00,2200.00,Monthly recurring donations (Apr 2024),Cleared
+2024-04-12,JE-2024-0114,Deposit,Batch Deposit,DEP-202404,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-04-12,JE-2024-0114,Deposit,Batch Deposit,DEP-202404,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-04-20,JE-2024-0115,Bill Payment,Burien Community Hall,RENT-202404,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-04-20,JE-2024-0115,Bill Payment,Burien Community Hall,RENT-202404,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-04-20,JE-2024-0116,Bill Payment,Cascadia Utility Co,UTIL-202404,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-04-20,JE-2024-0116,Bill Payment,Cascadia Utility Co,UTIL-202404,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-04-26,JE-2024-0117,Bill Payment,Elena Vance Music,STIP-202404,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-04-26,JE-2024-0117,Bill Payment,Elena Vance Music,STIP-202404,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-04-26,JE-2024-0118,Transfer,Restricted Scholarship Savings,SCH-202404,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-04-26,JE-2024-0118,Transfer,Restricted Scholarship Savings,SCH-202404,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-04-30,JE-2024-0119,Journal Entry,Insurance Amortization,AMZ-202404,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-04-30,JE-2024-0119,Journal Entry,Insurance Amortization,AMZ-202404,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-04-30,JE-2024-0120,Interest,Puget Civic Credit Union,INT-202404,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-04-30,JE-2024-0120,Interest,Puget Civic Credit Union,INT-202404,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-05-05,JE-2024-0121,Payment,Recurring Donors Batch,DON-202405,Undeposited Funds,2200.00,0.00,Monthly recurring donations (May 2024),Cleared
+2024-05-05,JE-2024-0121,Payment,Recurring Donors Batch,DON-202405,Individual Donations,0.00,2200.00,Monthly recurring donations (May 2024),Cleared
+2024-05-12,JE-2024-0122,Deposit,Batch Deposit,DEP-202405,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-05-12,JE-2024-0122,Deposit,Batch Deposit,DEP-202405,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-05-20,JE-2024-0123,Bill Payment,Burien Community Hall,RENT-202405,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-05-20,JE-2024-0123,Bill Payment,Burien Community Hall,RENT-202405,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-05-20,JE-2024-0124,Bill Payment,Cascadia Utility Co,UTIL-202405,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-05-20,JE-2024-0124,Bill Payment,Cascadia Utility Co,UTIL-202405,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-05-26,JE-2024-0125,Bill Payment,Elena Vance Music,STIP-202405,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-05-26,JE-2024-0125,Bill Payment,Elena Vance Music,STIP-202405,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-05-26,JE-2024-0126,Transfer,Restricted Scholarship Savings,SCH-202405,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-05-26,JE-2024-0126,Transfer,Restricted Scholarship Savings,SCH-202405,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-05-31,JE-2024-0127,Journal Entry,Insurance Amortization,AMZ-202405,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-05-31,JE-2024-0127,Journal Entry,Insurance Amortization,AMZ-202405,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-05-31,JE-2024-0128,Interest,Puget Civic Credit Union,INT-202405,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-05-31,JE-2024-0128,Interest,Puget Civic Credit Union,INT-202405,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-06-05,JE-2024-0129,Payment,Recurring Donors Batch,DON-202406,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jun 2024),Cleared
+2024-06-05,JE-2024-0129,Payment,Recurring Donors Batch,DON-202406,Individual Donations,0.00,2200.00,Monthly recurring donations (Jun 2024),Cleared
+2024-06-12,JE-2024-0130,Deposit,Batch Deposit,DEP-202406,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-06-12,JE-2024-0130,Deposit,Batch Deposit,DEP-202406,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-06-20,JE-2024-0131,Bill Payment,Burien Community Hall,RENT-202406,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-06-20,JE-2024-0131,Bill Payment,Burien Community Hall,RENT-202406,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-06-20,JE-2024-0132,Bill Payment,Cascadia Utility Co,UTIL-202406,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-06-20,JE-2024-0132,Bill Payment,Cascadia Utility Co,UTIL-202406,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-06-26,JE-2024-0133,Bill Payment,Elena Vance Music,STIP-202406,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-06-26,JE-2024-0133,Bill Payment,Elena Vance Music,STIP-202406,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-06-26,JE-2024-0134,Transfer,Restricted Scholarship Savings,SCH-202406,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-06-26,JE-2024-0134,Transfer,Restricted Scholarship Savings,SCH-202406,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-06-30,JE-2024-0135,Journal Entry,Insurance Amortization,AMZ-202406,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-06-30,JE-2024-0135,Journal Entry,Insurance Amortization,AMZ-202406,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-06-30,JE-2024-0136,Interest,Puget Civic Credit Union,INT-202406,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-06-30,JE-2024-0136,Interest,Puget Civic Credit Union,INT-202406,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-07-05,JE-2024-0137,Payment,Recurring Donors Batch,DON-202407,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jul 2024),Cleared
+2024-07-05,JE-2024-0137,Payment,Recurring Donors Batch,DON-202407,Individual Donations,0.00,2200.00,Monthly recurring donations (Jul 2024),Cleared
+2024-07-12,JE-2024-0138,Deposit,Batch Deposit,DEP-202407,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-07-12,JE-2024-0138,Deposit,Batch Deposit,DEP-202407,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-07-20,JE-2024-0139,Bill Payment,Burien Community Hall,RENT-202407,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-07-20,JE-2024-0139,Bill Payment,Burien Community Hall,RENT-202407,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-07-20,JE-2024-0140,Bill Payment,Cascadia Utility Co,UTIL-202407,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-07-20,JE-2024-0140,Bill Payment,Cascadia Utility Co,UTIL-202407,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-07-26,JE-2024-0141,Bill Payment,Elena Vance Music,STIP-202407,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-07-26,JE-2024-0141,Bill Payment,Elena Vance Music,STIP-202407,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-07-26,JE-2024-0142,Transfer,Restricted Scholarship Savings,SCH-202407,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-07-26,JE-2024-0142,Transfer,Restricted Scholarship Savings,SCH-202407,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-07-31,JE-2024-0143,Journal Entry,Insurance Amortization,AMZ-202407,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-07-31,JE-2024-0143,Journal Entry,Insurance Amortization,AMZ-202407,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-07-31,JE-2024-0144,Interest,Puget Civic Credit Union,INT-202407,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-07-31,JE-2024-0144,Interest,Puget Civic Credit Union,INT-202407,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-08-05,JE-2024-0145,Payment,Recurring Donors Batch,DON-202408,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Aug 2024),Cleared
+2024-08-05,JE-2024-0145,Payment,Recurring Donors Batch,DON-202408,Individual Donations,0.00,2200.00,Monthly recurring donations (Aug 2024),Cleared
+2024-08-12,JE-2024-0146,Deposit,Batch Deposit,DEP-202408,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-08-12,JE-2024-0146,Deposit,Batch Deposit,DEP-202408,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-08-20,JE-2024-0147,Bill Payment,Burien Community Hall,RENT-202408,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-08-20,JE-2024-0147,Bill Payment,Burien Community Hall,RENT-202408,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-08-20,JE-2024-0148,Bill Payment,Cascadia Utility Co,UTIL-202408,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-08-20,JE-2024-0148,Bill Payment,Cascadia Utility Co,UTIL-202408,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-08-26,JE-2024-0149,Bill Payment,Elena Vance Music,STIP-202408,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-08-26,JE-2024-0149,Bill Payment,Elena Vance Music,STIP-202408,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-08-26,JE-2024-0150,Transfer,Restricted Scholarship Savings,SCH-202408,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-08-26,JE-2024-0150,Transfer,Restricted Scholarship Savings,SCH-202408,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-08-31,JE-2024-0151,Journal Entry,Insurance Amortization,AMZ-202408,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-08-31,JE-2024-0151,Journal Entry,Insurance Amortization,AMZ-202408,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-08-31,JE-2024-0152,Interest,Puget Civic Credit Union,INT-202408,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-08-31,JE-2024-0152,Interest,Puget Civic Credit Union,INT-202408,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-09-05,JE-2024-0153,Payment,Recurring Donors Batch,DON-202409,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Sep 2024),Cleared
+2024-09-05,JE-2024-0153,Payment,Recurring Donors Batch,DON-202409,Individual Donations,0.00,2200.00,Monthly recurring donations (Sep 2024),Cleared
+2024-09-10,JE-2024-0373,Check,Old Sheet Music Co,3018,Sheet Music & Reimbursements,35.50,0.00,Ensemble charts (STALE UNCLEARED CHECK),Uncleared
+2024-09-10,JE-2024-0373,Check,Old Sheet Music Co,3018,General Operating Checking,0.00,35.50,Ensemble charts (STALE UNCLEARED CHECK),Uncleared
+2024-09-12,JE-2024-0154,Deposit,Batch Deposit,DEP-202409,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-09-12,JE-2024-0154,Deposit,Batch Deposit,DEP-202409,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-09-20,JE-2024-0155,Bill Payment,Burien Community Hall,RENT-202409,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-09-20,JE-2024-0155,Bill Payment,Burien Community Hall,RENT-202409,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-09-20,JE-2024-0156,Bill Payment,Cascadia Utility Co,UTIL-202409,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-09-20,JE-2024-0156,Bill Payment,Cascadia Utility Co,UTIL-202409,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-09-26,JE-2024-0157,Bill Payment,Elena Vance Music,STIP-202409,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-09-26,JE-2024-0157,Bill Payment,Elena Vance Music,STIP-202409,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-09-26,JE-2024-0158,Transfer,Restricted Scholarship Savings,SCH-202409,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-09-26,JE-2024-0158,Transfer,Restricted Scholarship Savings,SCH-202409,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-09-30,JE-2024-0159,Journal Entry,Insurance Amortization,AMZ-202409,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-09-30,JE-2024-0159,Journal Entry,Insurance Amortization,AMZ-202409,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-09-30,JE-2024-0160,Interest,Puget Civic Credit Union,INT-202409,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-09-30,JE-2024-0160,Interest,Puget Civic Credit Union,INT-202409,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-10-05,JE-2024-0161,Payment,Recurring Donors Batch,DON-202410,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Oct 2024),Cleared
+2024-10-05,JE-2024-0161,Payment,Recurring Donors Batch,DON-202410,Individual Donations,0.00,2200.00,Monthly recurring donations (Oct 2024),Cleared
+2024-10-12,JE-2024-0162,Deposit,Batch Deposit,DEP-202410,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-10-12,JE-2024-0162,Deposit,Batch Deposit,DEP-202410,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-10-20,JE-2024-0163,Bill Payment,Burien Community Hall,RENT-202410,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-10-20,JE-2024-0163,Bill Payment,Burien Community Hall,RENT-202410,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-10-20,JE-2024-0164,Bill Payment,Cascadia Utility Co,UTIL-202410,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-10-20,JE-2024-0164,Bill Payment,Cascadia Utility Co,UTIL-202410,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-10-26,JE-2024-0165,Bill Payment,Elena Vance Music,STIP-202410,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-10-26,JE-2024-0165,Bill Payment,Elena Vance Music,STIP-202410,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-10-26,JE-2024-0166,Transfer,Restricted Scholarship Savings,SCH-202410,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-10-26,JE-2024-0166,Transfer,Restricted Scholarship Savings,SCH-202410,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-10-31,JE-2024-0167,Journal Entry,Insurance Amortization,AMZ-202410,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-10-31,JE-2024-0167,Journal Entry,Insurance Amortization,AMZ-202410,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-10-31,JE-2024-0168,Interest,Puget Civic Credit Union,INT-202410,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-10-31,JE-2024-0168,Interest,Puget Civic Credit Union,INT-202410,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-11-05,JE-2024-0169,Payment,Recurring Donors Batch,DON-202411,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Nov 2024),Cleared
+2024-11-05,JE-2024-0169,Payment,Recurring Donors Batch,DON-202411,Individual Donations,0.00,2200.00,Monthly recurring donations (Nov 2024),Cleared
+2024-11-12,JE-2024-0170,Deposit,Batch Deposit,DEP-202411,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-11-12,JE-2024-0170,Deposit,Batch Deposit,DEP-202411,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-11-20,JE-2024-0171,Bill Payment,Burien Community Hall,RENT-202411,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-11-20,JE-2024-0171,Bill Payment,Burien Community Hall,RENT-202411,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-11-20,JE-2024-0172,Bill Payment,Cascadia Utility Co,UTIL-202411,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-11-20,JE-2024-0172,Bill Payment,Cascadia Utility Co,UTIL-202411,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-11-26,JE-2024-0173,Bill Payment,Elena Vance Music,STIP-202411,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-11-26,JE-2024-0173,Bill Payment,Elena Vance Music,STIP-202411,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-11-26,JE-2024-0174,Transfer,Restricted Scholarship Savings,SCH-202411,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-11-26,JE-2024-0174,Transfer,Restricted Scholarship Savings,SCH-202411,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-11-30,JE-2024-0175,Journal Entry,Insurance Amortization,AMZ-202411,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-11-30,JE-2024-0175,Journal Entry,Insurance Amortization,AMZ-202411,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-11-30,JE-2024-0176,Interest,Puget Civic Credit Union,INT-202411,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-11-30,JE-2024-0176,Interest,Puget Civic Credit Union,INT-202411,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2024-12-05,JE-2024-0177,Payment,Recurring Donors Batch,DON-202412,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Dec 2024),Cleared
+2024-12-05,JE-2024-0177,Payment,Recurring Donors Batch,DON-202412,Individual Donations,0.00,2200.00,Monthly recurring donations (Dec 2024),Cleared
+2024-12-12,JE-2024-0178,Deposit,Batch Deposit,DEP-202412,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2024-12-12,JE-2024-0178,Deposit,Batch Deposit,DEP-202412,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2024-12-20,JE-2024-0179,Bill Payment,Burien Community Hall,RENT-202412,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2024-12-20,JE-2024-0179,Bill Payment,Burien Community Hall,RENT-202412,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2024-12-20,JE-2024-0180,Bill Payment,Cascadia Utility Co,UTIL-202412,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2024-12-20,JE-2024-0180,Bill Payment,Cascadia Utility Co,UTIL-202412,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2024-12-20,JE-2024-0183,Bill Payment,CivicGuard Nonprofit Ins.,INS-2024,Prepaid Insurance,1800.00,0.00,Annual D&O and liability policy 2025,Cleared
+2024-12-20,JE-2024-0183,Bill Payment,CivicGuard Nonprofit Ins.,INS-2024,General Operating Checking,0.00,1800.00,Annual D&O and liability policy 2025,Cleared
+2024-12-26,JE-2024-0181,Bill Payment,Elena Vance Music,STIP-202412,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2024-12-26,JE-2024-0181,Bill Payment,Elena Vance Music,STIP-202412,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2024-12-26,JE-2024-0182,Transfer,Restricted Scholarship Savings,SCH-202412,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2024-12-26,JE-2024-0182,Transfer,Restricted Scholarship Savings,SCH-202412,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2024-12-31,JE-2024-0184,Journal Entry,Insurance Amortization,AMZ-202412,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-12-31,JE-2024-0184,Journal Entry,Insurance Amortization,AMZ-202412,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-12-31,JE-2024-0185,Interest,Puget Civic Credit Union,INT-202412,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2024-12-31,JE-2024-0185,Interest,Puget Civic Credit Union,INT-202412,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-01-05,JE-2025-0186,Payment,Recurring Donors Batch,DON-202501,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jan 2025),Cleared
+2025-01-05,JE-2025-0186,Payment,Recurring Donors Batch,DON-202501,Individual Donations,0.00,2200.00,Monthly recurring donations (Jan 2025),Cleared
+2025-01-12,JE-2025-0187,Deposit,Batch Deposit,DEP-202501,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-01-12,JE-2025-0187,Deposit,Batch Deposit,DEP-202501,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-01-20,JE-2025-0188,Bill Payment,Burien Community Hall,RENT-202501,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-01-20,JE-2025-0188,Bill Payment,Burien Community Hall,RENT-202501,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-01-20,JE-2025-0189,Bill Payment,Cascadia Utility Co,UTIL-202501,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-01-20,JE-2025-0189,Bill Payment,Cascadia Utility Co,UTIL-202501,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-01-26,JE-2025-0190,Bill Payment,Elena Vance Music,STIP-202501,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-01-26,JE-2025-0190,Bill Payment,Elena Vance Music,STIP-202501,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-01-26,JE-2025-0191,Transfer,Restricted Scholarship Savings,SCH-202501,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-01-26,JE-2025-0191,Transfer,Restricted Scholarship Savings,SCH-202501,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-01-31,JE-2025-0192,Journal Entry,Insurance Amortization,AMZ-202501,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-01-31,JE-2025-0192,Journal Entry,Insurance Amortization,AMZ-202501,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-01-31,JE-2025-0193,Interest,Puget Civic Credit Union,INT-202501,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-01-31,JE-2025-0193,Interest,Puget Civic Credit Union,INT-202501,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-02-05,JE-2025-0194,Payment,Recurring Donors Batch,DON-202502,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Feb 2025),Cleared
+2025-02-05,JE-2025-0194,Payment,Recurring Donors Batch,DON-202502,Individual Donations,0.00,2200.00,Monthly recurring donations (Feb 2025),Cleared
+2025-02-12,JE-2025-0195,Deposit,Batch Deposit,DEP-202502,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-02-12,JE-2025-0195,Deposit,Batch Deposit,DEP-202502,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-02-20,JE-2025-0196,Bill Payment,Burien Community Hall,RENT-202502,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-02-20,JE-2025-0196,Bill Payment,Burien Community Hall,RENT-202502,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-02-20,JE-2025-0197,Bill Payment,Cascadia Utility Co,UTIL-202502,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-02-20,JE-2025-0197,Bill Payment,Cascadia Utility Co,UTIL-202502,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-02-26,JE-2025-0198,Bill Payment,Elena Vance Music,STIP-202502,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-02-26,JE-2025-0198,Bill Payment,Elena Vance Music,STIP-202502,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-02-26,JE-2025-0199,Transfer,Restricted Scholarship Savings,SCH-202502,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-02-26,JE-2025-0199,Transfer,Restricted Scholarship Savings,SCH-202502,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-02-28,JE-2025-0200,Journal Entry,Insurance Amortization,AMZ-202502,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-02-28,JE-2025-0200,Journal Entry,Insurance Amortization,AMZ-202502,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-02-28,JE-2025-0201,Interest,Puget Civic Credit Union,INT-202502,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-02-28,JE-2025-0201,Interest,Puget Civic Credit Union,INT-202502,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-03-05,JE-2025-0202,Payment,Recurring Donors Batch,DON-202503,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Mar 2025),Cleared
+2025-03-05,JE-2025-0202,Payment,Recurring Donors Batch,DON-202503,Individual Donations,0.00,2200.00,Monthly recurring donations (Mar 2025),Cleared
+2025-03-12,JE-2025-0203,Deposit,Batch Deposit,DEP-202503,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-03-12,JE-2025-0203,Deposit,Batch Deposit,DEP-202503,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-03-12,JE-2025-0204,Grant,Evergreen Arts Foundation,GRT-2025,General Operating Checking,7500.00,0.00,Annual youth arts grant 2025,Cleared
+2025-03-12,JE-2025-0204,Grant,Evergreen Arts Foundation,GRT-2025,Foundation Grants,0.00,7500.00,Annual youth arts grant 2025,Cleared
+2025-03-20,JE-2025-0205,Bill Payment,Burien Community Hall,RENT-202503,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-03-20,JE-2025-0205,Bill Payment,Burien Community Hall,RENT-202503,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-03-20,JE-2025-0206,Bill Payment,Cascadia Utility Co,UTIL-202503,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-03-20,JE-2025-0206,Bill Payment,Cascadia Utility Co,UTIL-202503,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-03-26,JE-2025-0207,Bill Payment,Elena Vance Music,STIP-202503,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-03-26,JE-2025-0207,Bill Payment,Elena Vance Music,STIP-202503,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-03-26,JE-2025-0208,Transfer,Restricted Scholarship Savings,SCH-202503,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-03-26,JE-2025-0208,Transfer,Restricted Scholarship Savings,SCH-202503,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-03-31,JE-2025-0209,Journal Entry,Insurance Amortization,AMZ-202503,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-03-31,JE-2025-0209,Journal Entry,Insurance Amortization,AMZ-202503,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-03-31,JE-2025-0210,Interest,Puget Civic Credit Union,INT-202503,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-03-31,JE-2025-0210,Interest,Puget Civic Credit Union,INT-202503,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-04-05,JE-2025-0211,Payment,Recurring Donors Batch,DON-202504,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Apr 2025),Cleared
+2025-04-05,JE-2025-0211,Payment,Recurring Donors Batch,DON-202504,Individual Donations,0.00,2200.00,Monthly recurring donations (Apr 2025),Cleared
+2025-04-12,JE-2025-0212,Deposit,Batch Deposit,DEP-202504,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-04-12,JE-2025-0212,Deposit,Batch Deposit,DEP-202504,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-04-20,JE-2025-0213,Bill Payment,Burien Community Hall,RENT-202504,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-04-20,JE-2025-0213,Bill Payment,Burien Community Hall,RENT-202504,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-04-20,JE-2025-0214,Bill Payment,Cascadia Utility Co,UTIL-202504,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-04-20,JE-2025-0214,Bill Payment,Cascadia Utility Co,UTIL-202504,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-04-26,JE-2025-0215,Bill Payment,Elena Vance Music,STIP-202504,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-04-26,JE-2025-0215,Bill Payment,Elena Vance Music,STIP-202504,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-04-26,JE-2025-0216,Transfer,Restricted Scholarship Savings,SCH-202504,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-04-26,JE-2025-0216,Transfer,Restricted Scholarship Savings,SCH-202504,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-04-30,JE-2025-0217,Journal Entry,Insurance Amortization,AMZ-202504,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-04-30,JE-2025-0217,Journal Entry,Insurance Amortization,AMZ-202504,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-04-30,JE-2025-0218,Interest,Puget Civic Credit Union,INT-202504,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-04-30,JE-2025-0218,Interest,Puget Civic Credit Union,INT-202504,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-05-05,JE-2025-0219,Payment,Recurring Donors Batch,DON-202505,Undeposited Funds,2200.00,0.00,Monthly recurring donations (May 2025),Cleared
+2025-05-05,JE-2025-0219,Payment,Recurring Donors Batch,DON-202505,Individual Donations,0.00,2200.00,Monthly recurring donations (May 2025),Cleared
+2025-05-12,JE-2025-0220,Deposit,Batch Deposit,DEP-202505,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-05-12,JE-2025-0220,Deposit,Batch Deposit,DEP-202505,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-05-20,JE-2025-0221,Bill Payment,Burien Community Hall,RENT-202505,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-05-20,JE-2025-0221,Bill Payment,Burien Community Hall,RENT-202505,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-05-20,JE-2025-0222,Bill Payment,Cascadia Utility Co,UTIL-202505,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-05-20,JE-2025-0222,Bill Payment,Cascadia Utility Co,UTIL-202505,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-05-26,JE-2025-0223,Bill Payment,Elena Vance Music,STIP-202505,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-05-26,JE-2025-0223,Bill Payment,Elena Vance Music,STIP-202505,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-05-26,JE-2025-0224,Transfer,Restricted Scholarship Savings,SCH-202505,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-05-26,JE-2025-0224,Transfer,Restricted Scholarship Savings,SCH-202505,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-05-31,JE-2025-0225,Journal Entry,Insurance Amortization,AMZ-202505,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-05-31,JE-2025-0225,Journal Entry,Insurance Amortization,AMZ-202505,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-05-31,JE-2025-0226,Interest,Puget Civic Credit Union,INT-202505,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-05-31,JE-2025-0226,Interest,Puget Civic Credit Union,INT-202505,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-06-05,JE-2025-0227,Payment,Recurring Donors Batch,DON-202506,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jun 2025),Cleared
+2025-06-05,JE-2025-0227,Payment,Recurring Donors Batch,DON-202506,Individual Donations,0.00,2200.00,Monthly recurring donations (Jun 2025),Cleared
+2025-06-12,JE-2025-0228,Deposit,Batch Deposit,DEP-202506,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-06-12,JE-2025-0228,Deposit,Batch Deposit,DEP-202506,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-06-20,JE-2025-0229,Bill Payment,Burien Community Hall,RENT-202506,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-06-20,JE-2025-0229,Bill Payment,Burien Community Hall,RENT-202506,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-06-20,JE-2025-0230,Bill Payment,Cascadia Utility Co,UTIL-202506,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-06-20,JE-2025-0230,Bill Payment,Cascadia Utility Co,UTIL-202506,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-06-26,JE-2025-0231,Bill Payment,Elena Vance Music,STIP-202506,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-06-26,JE-2025-0231,Bill Payment,Elena Vance Music,STIP-202506,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-06-26,JE-2025-0232,Transfer,Restricted Scholarship Savings,SCH-202506,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-06-26,JE-2025-0232,Transfer,Restricted Scholarship Savings,SCH-202506,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-06-30,JE-2025-0233,Journal Entry,Insurance Amortization,AMZ-202506,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-06-30,JE-2025-0233,Journal Entry,Insurance Amortization,AMZ-202506,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-06-30,JE-2025-0234,Interest,Puget Civic Credit Union,INT-202506,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-06-30,JE-2025-0234,Interest,Puget Civic Credit Union,INT-202506,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-07-05,JE-2025-0235,Payment,Recurring Donors Batch,DON-202507,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jul 2025),Cleared
+2025-07-05,JE-2025-0235,Payment,Recurring Donors Batch,DON-202507,Individual Donations,0.00,2200.00,Monthly recurring donations (Jul 2025),Cleared
+2025-07-12,JE-2025-0236,Deposit,Batch Deposit,DEP-202507,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-07-12,JE-2025-0236,Deposit,Batch Deposit,DEP-202507,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-07-20,JE-2025-0237,Bill Payment,Burien Community Hall,RENT-202507,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-07-20,JE-2025-0237,Bill Payment,Burien Community Hall,RENT-202507,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-07-20,JE-2025-0238,Bill Payment,Cascadia Utility Co,UTIL-202507,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-07-20,JE-2025-0238,Bill Payment,Cascadia Utility Co,UTIL-202507,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-07-26,JE-2025-0239,Bill Payment,Elena Vance Music,STIP-202507,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-07-26,JE-2025-0239,Bill Payment,Elena Vance Music,STIP-202507,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-07-26,JE-2025-0240,Transfer,Restricted Scholarship Savings,SCH-202507,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-07-26,JE-2025-0240,Transfer,Restricted Scholarship Savings,SCH-202507,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-07-31,JE-2025-0241,Journal Entry,Insurance Amortization,AMZ-202507,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-07-31,JE-2025-0241,Journal Entry,Insurance Amortization,AMZ-202507,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-07-31,JE-2025-0242,Interest,Puget Civic Credit Union,INT-202507,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-07-31,JE-2025-0242,Interest,Puget Civic Credit Union,INT-202507,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-08-05,JE-2025-0243,Payment,Recurring Donors Batch,DON-202508,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Aug 2025),Cleared
+2025-08-05,JE-2025-0243,Payment,Recurring Donors Batch,DON-202508,Individual Donations,0.00,2200.00,Monthly recurring donations (Aug 2025),Cleared
+2025-08-12,JE-2025-0244,Deposit,Batch Deposit,DEP-202508,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-08-12,JE-2025-0244,Deposit,Batch Deposit,DEP-202508,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-08-20,JE-2025-0245,Bill Payment,Burien Community Hall,RENT-202508,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-08-20,JE-2025-0245,Bill Payment,Burien Community Hall,RENT-202508,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-08-20,JE-2025-0246,Bill Payment,Cascadia Utility Co,UTIL-202508,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-08-20,JE-2025-0246,Bill Payment,Cascadia Utility Co,UTIL-202508,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-08-26,JE-2025-0247,Bill Payment,Elena Vance Music,STIP-202508,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-08-26,JE-2025-0247,Bill Payment,Elena Vance Music,STIP-202508,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-08-26,JE-2025-0248,Transfer,Restricted Scholarship Savings,SCH-202508,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-08-26,JE-2025-0248,Transfer,Restricted Scholarship Savings,SCH-202508,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-08-31,JE-2025-0249,Journal Entry,Insurance Amortization,AMZ-202508,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-08-31,JE-2025-0249,Journal Entry,Insurance Amortization,AMZ-202508,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-08-31,JE-2025-0250,Interest,Puget Civic Credit Union,INT-202508,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-08-31,JE-2025-0250,Interest,Puget Civic Credit Union,INT-202508,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-09-05,JE-2025-0251,Payment,Recurring Donors Batch,DON-202509,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Sep 2025),Cleared
+2025-09-05,JE-2025-0251,Payment,Recurring Donors Batch,DON-202509,Individual Donations,0.00,2200.00,Monthly recurring donations (Sep 2025),Cleared
+2025-09-12,JE-2025-0252,Deposit,Batch Deposit,DEP-202509,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-09-12,JE-2025-0252,Deposit,Batch Deposit,DEP-202509,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-09-20,JE-2025-0253,Bill Payment,Burien Community Hall,RENT-202509,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-09-20,JE-2025-0253,Bill Payment,Burien Community Hall,RENT-202509,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-09-20,JE-2025-0254,Bill Payment,Cascadia Utility Co,UTIL-202509,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-09-20,JE-2025-0254,Bill Payment,Cascadia Utility Co,UTIL-202509,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-09-26,JE-2025-0255,Bill Payment,Elena Vance Music,STIP-202509,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-09-26,JE-2025-0255,Bill Payment,Elena Vance Music,STIP-202509,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-09-26,JE-2025-0256,Transfer,Restricted Scholarship Savings,SCH-202509,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-09-26,JE-2025-0256,Transfer,Restricted Scholarship Savings,SCH-202509,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-09-30,JE-2025-0257,Journal Entry,Insurance Amortization,AMZ-202509,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-09-30,JE-2025-0257,Journal Entry,Insurance Amortization,AMZ-202509,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-09-30,JE-2025-0258,Interest,Puget Civic Credit Union,INT-202509,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-09-30,JE-2025-0258,Interest,Puget Civic Credit Union,INT-202509,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-10-05,JE-2025-0259,Payment,Recurring Donors Batch,DON-202510,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Oct 2025),Cleared
+2025-10-05,JE-2025-0259,Payment,Recurring Donors Batch,DON-202510,Individual Donations,0.00,2200.00,Monthly recurring donations (Oct 2025),Cleared
+2025-10-12,JE-2025-0260,Deposit,Batch Deposit,DEP-202510,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-10-12,JE-2025-0260,Deposit,Batch Deposit,DEP-202510,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-10-20,JE-2025-0261,Bill Payment,Burien Community Hall,RENT-202510,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-10-20,JE-2025-0261,Bill Payment,Burien Community Hall,RENT-202510,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-10-20,JE-2025-0262,Bill Payment,Cascadia Utility Co,UTIL-202510,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-10-20,JE-2025-0262,Bill Payment,Cascadia Utility Co,UTIL-202510,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-10-26,JE-2025-0263,Bill Payment,Elena Vance Music,STIP-202510,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-10-26,JE-2025-0263,Bill Payment,Elena Vance Music,STIP-202510,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-10-26,JE-2025-0264,Transfer,Restricted Scholarship Savings,SCH-202510,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-10-26,JE-2025-0264,Transfer,Restricted Scholarship Savings,SCH-202510,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-10-31,JE-2025-0265,Journal Entry,Insurance Amortization,AMZ-202510,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-10-31,JE-2025-0265,Journal Entry,Insurance Amortization,AMZ-202510,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-10-31,JE-2025-0266,Interest,Puget Civic Credit Union,INT-202510,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-10-31,JE-2025-0266,Interest,Puget Civic Credit Union,INT-202510,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-11-05,JE-2025-0267,Payment,Recurring Donors Batch,DON-202511,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Nov 2025),Cleared
+2025-11-05,JE-2025-0267,Payment,Recurring Donors Batch,DON-202511,Individual Donations,0.00,2200.00,Monthly recurring donations (Nov 2025),Cleared
+2025-11-12,JE-2025-0268,Deposit,Batch Deposit,DEP-202511,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-11-12,JE-2025-0268,Deposit,Batch Deposit,DEP-202511,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-11-20,JE-2025-0269,Bill Payment,Burien Community Hall,RENT-202511,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-11-20,JE-2025-0269,Bill Payment,Burien Community Hall,RENT-202511,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-11-20,JE-2025-0270,Bill Payment,Cascadia Utility Co,UTIL-202511,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-11-20,JE-2025-0270,Bill Payment,Cascadia Utility Co,UTIL-202511,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-11-26,JE-2025-0271,Bill Payment,Elena Vance Music,STIP-202511,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-11-26,JE-2025-0271,Bill Payment,Elena Vance Music,STIP-202511,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-11-26,JE-2025-0272,Transfer,Restricted Scholarship Savings,SCH-202511,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-11-26,JE-2025-0272,Transfer,Restricted Scholarship Savings,SCH-202511,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-11-30,JE-2025-0273,Journal Entry,Insurance Amortization,AMZ-202511,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-11-30,JE-2025-0273,Journal Entry,Insurance Amortization,AMZ-202511,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-11-30,JE-2025-0274,Interest,Puget Civic Credit Union,INT-202511,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-11-30,JE-2025-0274,Interest,Puget Civic Credit Union,INT-202511,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2025-12-05,JE-2025-0275,Payment,Recurring Donors Batch,DON-202512,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Dec 2025),Cleared
+2025-12-05,JE-2025-0275,Payment,Recurring Donors Batch,DON-202512,Individual Donations,0.00,2200.00,Monthly recurring donations (Dec 2025),Cleared
+2025-12-12,JE-2025-0276,Deposit,Batch Deposit,DEP-202512,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2025-12-12,JE-2025-0276,Deposit,Batch Deposit,DEP-202512,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2025-12-20,JE-2025-0277,Bill Payment,Burien Community Hall,RENT-202512,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2025-12-20,JE-2025-0277,Bill Payment,Burien Community Hall,RENT-202512,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2025-12-20,JE-2025-0278,Bill Payment,Cascadia Utility Co,UTIL-202512,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2025-12-20,JE-2025-0278,Bill Payment,Cascadia Utility Co,UTIL-202512,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2025-12-20,JE-2025-0281,Bill Payment,CivicGuard Nonprofit Ins.,INS-2025,Prepaid Insurance,1800.00,0.00,Annual D&O and liability policy 2026,Cleared
+2025-12-20,JE-2025-0281,Bill Payment,CivicGuard Nonprofit Ins.,INS-2025,General Operating Checking,0.00,1800.00,Annual D&O and liability policy 2026,Cleared
+2025-12-26,JE-2025-0279,Bill Payment,Elena Vance Music,STIP-202512,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2025-12-26,JE-2025-0279,Bill Payment,Elena Vance Music,STIP-202512,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2025-12-26,JE-2025-0280,Transfer,Restricted Scholarship Savings,SCH-202512,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2025-12-26,JE-2025-0280,Transfer,Restricted Scholarship Savings,SCH-202512,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2025-12-31,JE-2025-0282,Journal Entry,Insurance Amortization,AMZ-202512,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-12-31,JE-2025-0282,Journal Entry,Insurance Amortization,AMZ-202512,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-12-31,JE-2025-0283,Interest,Puget Civic Credit Union,INT-202512,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2025-12-31,JE-2025-0283,Interest,Puget Civic Credit Union,INT-202512,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-01-05,JE-2026-0284,Payment,Recurring Donors Batch,DON-202601,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jan 2026),Cleared
+2026-01-05,JE-2026-0284,Payment,Recurring Donors Batch,DON-202601,Individual Donations,0.00,2200.00,Monthly recurring donations (Jan 2026),Cleared
+2026-01-12,JE-2026-0285,Deposit,Batch Deposit,DEP-202601,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-01-12,JE-2026-0285,Deposit,Batch Deposit,DEP-202601,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-01-20,JE-2026-0286,Bill Payment,Burien Community Hall,RENT-202601,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-01-20,JE-2026-0286,Bill Payment,Burien Community Hall,RENT-202601,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-01-20,JE-2026-0287,Bill Payment,Cascadia Utility Co,UTIL-202601,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-01-20,JE-2026-0287,Bill Payment,Cascadia Utility Co,UTIL-202601,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-01-26,JE-2026-0288,Bill Payment,Elena Vance Music,STIP-202601,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-01-26,JE-2026-0288,Bill Payment,Elena Vance Music,STIP-202601,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-01-26,JE-2026-0289,Transfer,Restricted Scholarship Savings,SCH-202601,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-01-26,JE-2026-0289,Transfer,Restricted Scholarship Savings,SCH-202601,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-01-31,JE-2026-0290,Journal Entry,Insurance Amortization,AMZ-202601,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-01-31,JE-2026-0290,Journal Entry,Insurance Amortization,AMZ-202601,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-01-31,JE-2026-0291,Interest,Puget Civic Credit Union,INT-202601,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-01-31,JE-2026-0291,Interest,Puget Civic Credit Union,INT-202601,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-02-05,JE-2026-0292,Payment,Recurring Donors Batch,DON-202602,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Feb 2026),Cleared
+2026-02-05,JE-2026-0292,Payment,Recurring Donors Batch,DON-202602,Individual Donations,0.00,2200.00,Monthly recurring donations (Feb 2026),Cleared
+2026-02-12,JE-2026-0293,Deposit,Batch Deposit,DEP-202602,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-02-12,JE-2026-0293,Deposit,Batch Deposit,DEP-202602,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-02-20,JE-2026-0294,Bill Payment,Burien Community Hall,RENT-202602,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-02-20,JE-2026-0294,Bill Payment,Burien Community Hall,RENT-202602,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-02-20,JE-2026-0295,Bill Payment,Cascadia Utility Co,UTIL-202602,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-02-20,JE-2026-0295,Bill Payment,Cascadia Utility Co,UTIL-202602,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-02-26,JE-2026-0296,Bill Payment,Elena Vance Music,STIP-202602,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-02-26,JE-2026-0296,Bill Payment,Elena Vance Music,STIP-202602,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-02-26,JE-2026-0297,Transfer,Restricted Scholarship Savings,SCH-202602,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-02-26,JE-2026-0297,Transfer,Restricted Scholarship Savings,SCH-202602,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-02-28,JE-2026-0298,Journal Entry,Insurance Amortization,AMZ-202602,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-02-28,JE-2026-0298,Journal Entry,Insurance Amortization,AMZ-202602,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-02-28,JE-2026-0299,Interest,Puget Civic Credit Union,INT-202602,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-02-28,JE-2026-0299,Interest,Puget Civic Credit Union,INT-202602,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-03-05,JE-2026-0300,Payment,Recurring Donors Batch,DON-202603,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Mar 2026),Cleared
+2026-03-05,JE-2026-0300,Payment,Recurring Donors Batch,DON-202603,Individual Donations,0.00,2200.00,Monthly recurring donations (Mar 2026),Cleared
+2026-03-12,JE-2026-0301,Deposit,Batch Deposit,DEP-202603,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-03-12,JE-2026-0301,Deposit,Batch Deposit,DEP-202603,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-03-12,JE-2026-0302,Grant,Evergreen Arts Foundation,GRT-2026,General Operating Checking,7500.00,0.00,Annual youth arts grant 2026,Cleared
+2026-03-12,JE-2026-0302,Grant,Evergreen Arts Foundation,GRT-2026,Foundation Grants,0.00,7500.00,Annual youth arts grant 2026,Cleared
+2026-03-20,JE-2026-0303,Bill Payment,Burien Community Hall,RENT-202603,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-03-20,JE-2026-0303,Bill Payment,Burien Community Hall,RENT-202603,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-03-20,JE-2026-0304,Bill Payment,Cascadia Utility Co,UTIL-202603,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-03-20,JE-2026-0304,Bill Payment,Cascadia Utility Co,UTIL-202603,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-03-26,JE-2026-0305,Bill Payment,Elena Vance Music,STIP-202603,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-03-26,JE-2026-0305,Bill Payment,Elena Vance Music,STIP-202603,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-03-26,JE-2026-0306,Transfer,Restricted Scholarship Savings,SCH-202603,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-03-26,JE-2026-0306,Transfer,Restricted Scholarship Savings,SCH-202603,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-03-31,JE-2026-0307,Journal Entry,Insurance Amortization,AMZ-202603,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-03-31,JE-2026-0307,Journal Entry,Insurance Amortization,AMZ-202603,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-03-31,JE-2026-0308,Interest,Puget Civic Credit Union,INT-202603,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-03-31,JE-2026-0308,Interest,Puget Civic Credit Union,INT-202603,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-04-05,JE-2026-0309,Payment,Recurring Donors Batch,DON-202604,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Apr 2026),Cleared
+2026-04-05,JE-2026-0309,Payment,Recurring Donors Batch,DON-202604,Individual Donations,0.00,2200.00,Monthly recurring donations (Apr 2026),Cleared
+2026-04-12,JE-2026-0310,Deposit,Batch Deposit,DEP-202604,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-04-12,JE-2026-0310,Deposit,Batch Deposit,DEP-202604,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-04-20,JE-2026-0311,Bill Payment,Burien Community Hall,RENT-202604,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-04-20,JE-2026-0311,Bill Payment,Burien Community Hall,RENT-202604,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-04-20,JE-2026-0312,Bill Payment,Cascadia Utility Co,UTIL-202604,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-04-20,JE-2026-0312,Bill Payment,Cascadia Utility Co,UTIL-202604,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-04-26,JE-2026-0313,Bill Payment,Elena Vance Music,STIP-202604,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-04-26,JE-2026-0313,Bill Payment,Elena Vance Music,STIP-202604,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-04-26,JE-2026-0314,Transfer,Restricted Scholarship Savings,SCH-202604,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-04-26,JE-2026-0314,Transfer,Restricted Scholarship Savings,SCH-202604,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-04-30,JE-2026-0315,Journal Entry,Insurance Amortization,AMZ-202604,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-04-30,JE-2026-0315,Journal Entry,Insurance Amortization,AMZ-202604,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-04-30,JE-2026-0316,Interest,Puget Civic Credit Union,INT-202604,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-04-30,JE-2026-0316,Interest,Puget Civic Credit Union,INT-202604,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-05-05,JE-2026-0317,Payment,Recurring Donors Batch,DON-202605,Undeposited Funds,2200.00,0.00,Monthly recurring donations (May 2026),Cleared
+2026-05-05,JE-2026-0317,Payment,Recurring Donors Batch,DON-202605,Individual Donations,0.00,2200.00,Monthly recurring donations (May 2026),Cleared
+2026-05-12,JE-2026-0318,Deposit,Batch Deposit,DEP-202605,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-05-12,JE-2026-0318,Deposit,Batch Deposit,DEP-202605,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-05-20,JE-2026-0319,Bill Payment,Burien Community Hall,RENT-202605,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-05-20,JE-2026-0319,Bill Payment,Burien Community Hall,RENT-202605,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-05-20,JE-2026-0320,Bill Payment,Cascadia Utility Co,UTIL-202605,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-05-20,JE-2026-0320,Bill Payment,Cascadia Utility Co,UTIL-202605,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-05-26,JE-2026-0321,Bill Payment,Elena Vance Music,STIP-202605,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-05-26,JE-2026-0321,Bill Payment,Elena Vance Music,STIP-202605,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-05-26,JE-2026-0322,Transfer,Restricted Scholarship Savings,SCH-202605,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-05-26,JE-2026-0322,Transfer,Restricted Scholarship Savings,SCH-202605,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-05-31,JE-2026-0323,Journal Entry,Insurance Amortization,AMZ-202605,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-05-31,JE-2026-0323,Journal Entry,Insurance Amortization,AMZ-202605,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-05-31,JE-2026-0324,Interest,Puget Civic Credit Union,INT-202605,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-05-31,JE-2026-0324,Interest,Puget Civic Credit Union,INT-202605,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-06-05,JE-2026-0325,Payment,Recurring Donors Batch,DON-202606,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jun 2026),Cleared
+2026-06-05,JE-2026-0325,Payment,Recurring Donors Batch,DON-202606,Individual Donations,0.00,2200.00,Monthly recurring donations (Jun 2026),Cleared
+2026-06-12,JE-2026-0326,Deposit,Batch Deposit,DEP-202606,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-06-12,JE-2026-0326,Deposit,Batch Deposit,DEP-202606,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-06-20,JE-2026-0327,Bill Payment,Burien Community Hall,RENT-202606,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-06-20,JE-2026-0327,Bill Payment,Burien Community Hall,RENT-202606,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-06-20,JE-2026-0328,Bill Payment,Cascadia Utility Co,UTIL-202606,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-06-20,JE-2026-0328,Bill Payment,Cascadia Utility Co,UTIL-202606,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-06-26,JE-2026-0329,Bill Payment,Elena Vance Music,STIP-202606,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-06-26,JE-2026-0329,Bill Payment,Elena Vance Music,STIP-202606,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-06-26,JE-2026-0330,Transfer,Restricted Scholarship Savings,SCH-202606,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-06-26,JE-2026-0330,Transfer,Restricted Scholarship Savings,SCH-202606,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-06-30,JE-2026-0331,Journal Entry,Insurance Amortization,AMZ-202606,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-06-30,JE-2026-0331,Journal Entry,Insurance Amortization,AMZ-202606,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-06-30,JE-2026-0332,Interest,Puget Civic Credit Union,INT-202606,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-06-30,JE-2026-0332,Interest,Puget Civic Credit Union,INT-202606,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-07-05,JE-2026-0333,Payment,Recurring Donors Batch,DON-202607,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Jul 2026),Cleared
+2026-07-05,JE-2026-0333,Payment,Recurring Donors Batch,DON-202607,Individual Donations,0.00,2200.00,Monthly recurring donations (Jul 2026),Cleared
+2026-07-12,JE-2026-0334,Deposit,Batch Deposit,DEP-202607,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-07-12,JE-2026-0334,Deposit,Batch Deposit,DEP-202607,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-07-20,JE-2026-0335,Bill Payment,Burien Community Hall,RENT-202607,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-07-20,JE-2026-0335,Bill Payment,Burien Community Hall,RENT-202607,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-07-20,JE-2026-0336,Bill Payment,Cascadia Utility Co,UTIL-202607,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-07-20,JE-2026-0336,Bill Payment,Cascadia Utility Co,UTIL-202607,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-07-26,JE-2026-0337,Bill Payment,Elena Vance Music,STIP-202607,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-07-26,JE-2026-0337,Bill Payment,Elena Vance Music,STIP-202607,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-07-26,JE-2026-0338,Transfer,Restricted Scholarship Savings,SCH-202607,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-07-26,JE-2026-0338,Transfer,Restricted Scholarship Savings,SCH-202607,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-07-31,JE-2026-0339,Journal Entry,Insurance Amortization,AMZ-202607,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-07-31,JE-2026-0339,Journal Entry,Insurance Amortization,AMZ-202607,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-07-31,JE-2026-0340,Interest,Puget Civic Credit Union,INT-202607,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-07-31,JE-2026-0340,Interest,Puget Civic Credit Union,INT-202607,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-08-05,JE-2026-0341,Payment,Recurring Donors Batch,DON-202608,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Aug 2026),Cleared
+2026-08-05,JE-2026-0341,Payment,Recurring Donors Batch,DON-202608,Individual Donations,0.00,2200.00,Monthly recurring donations (Aug 2026),Cleared
+2026-08-12,JE-2026-0342,Deposit,Batch Deposit,DEP-202608,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-08-12,JE-2026-0342,Deposit,Batch Deposit,DEP-202608,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-08-20,JE-2026-0343,Bill Payment,Burien Community Hall,RENT-202608,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-08-20,JE-2026-0343,Bill Payment,Burien Community Hall,RENT-202608,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-08-20,JE-2026-0344,Bill Payment,Cascadia Utility Co,UTIL-202608,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-08-20,JE-2026-0344,Bill Payment,Cascadia Utility Co,UTIL-202608,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-08-26,JE-2026-0345,Bill Payment,Elena Vance Music,STIP-202608,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-08-26,JE-2026-0345,Bill Payment,Elena Vance Music,STIP-202608,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-08-26,JE-2026-0346,Transfer,Restricted Scholarship Savings,SCH-202608,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-08-26,JE-2026-0346,Transfer,Restricted Scholarship Savings,SCH-202608,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-08-31,JE-2026-0347,Journal Entry,Insurance Amortization,AMZ-202608,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-08-31,JE-2026-0347,Journal Entry,Insurance Amortization,AMZ-202608,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-08-31,JE-2026-0348,Interest,Puget Civic Credit Union,INT-202608,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-08-31,JE-2026-0348,Interest,Puget Civic Credit Union,INT-202608,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-09-05,JE-2026-0349,Payment,Recurring Donors Batch,DON-202609,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Sep 2026),Cleared
+2026-09-05,JE-2026-0349,Payment,Recurring Donors Batch,DON-202609,Individual Donations,0.00,2200.00,Monthly recurring donations (Sep 2026),Cleared
+2026-09-12,JE-2026-0350,Deposit,Batch Deposit,DEP-202609,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-09-12,JE-2026-0350,Deposit,Batch Deposit,DEP-202609,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-09-20,JE-2026-0351,Bill Payment,Burien Community Hall,RENT-202609,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-09-20,JE-2026-0351,Bill Payment,Burien Community Hall,RENT-202609,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-09-20,JE-2026-0352,Bill Payment,Cascadia Utility Co,UTIL-202609,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-09-20,JE-2026-0352,Bill Payment,Cascadia Utility Co,UTIL-202609,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-09-26,JE-2026-0353,Bill Payment,Elena Vance Music,STIP-202609,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-09-26,JE-2026-0353,Bill Payment,Elena Vance Music,STIP-202609,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-09-26,JE-2026-0354,Transfer,Restricted Scholarship Savings,SCH-202609,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-09-26,JE-2026-0354,Transfer,Restricted Scholarship Savings,SCH-202609,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-09-30,JE-2026-0355,Journal Entry,Insurance Amortization,AMZ-202609,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-09-30,JE-2026-0355,Journal Entry,Insurance Amortization,AMZ-202609,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-09-30,JE-2026-0356,Interest,Puget Civic Credit Union,INT-202609,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-09-30,JE-2026-0356,Interest,Puget Civic Credit Union,INT-202609,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-10-05,JE-2026-0357,Payment,Recurring Donors Batch,DON-202610,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Oct 2026),Cleared
+2026-10-05,JE-2026-0357,Payment,Recurring Donors Batch,DON-202610,Individual Donations,0.00,2200.00,Monthly recurring donations (Oct 2026),Cleared
+2026-10-12,JE-2026-0358,Deposit,Batch Deposit,DEP-202610,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-10-12,JE-2026-0358,Deposit,Batch Deposit,DEP-202610,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-10-20,JE-2026-0359,Bill Payment,Burien Community Hall,RENT-202610,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-10-20,JE-2026-0359,Bill Payment,Burien Community Hall,RENT-202610,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-10-20,JE-2026-0360,Bill Payment,Cascadia Utility Co,UTIL-202610,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-10-20,JE-2026-0360,Bill Payment,Cascadia Utility Co,UTIL-202610,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-10-26,JE-2026-0361,Bill Payment,Elena Vance Music,STIP-202610,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-10-26,JE-2026-0361,Bill Payment,Elena Vance Music,STIP-202610,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-10-26,JE-2026-0362,Transfer,Restricted Scholarship Savings,SCH-202610,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-10-26,JE-2026-0362,Transfer,Restricted Scholarship Savings,SCH-202610,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-10-31,JE-2026-0363,Journal Entry,Insurance Amortization,AMZ-202610,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-10-31,JE-2026-0363,Journal Entry,Insurance Amortization,AMZ-202610,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-10-31,JE-2026-0364,Interest,Puget Civic Credit Union,INT-202610,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-10-31,JE-2026-0364,Interest,Puget Civic Credit Union,INT-202610,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared
+2026-11-05,JE-2026-0365,Payment,Recurring Donors Batch,DON-202611,Undeposited Funds,2200.00,0.00,Monthly recurring donations (Nov 2026),Cleared
+2026-11-05,JE-2026-0365,Payment,Recurring Donors Batch,DON-202611,Individual Donations,0.00,2200.00,Monthly recurring donations (Nov 2026),Cleared
+2026-11-12,JE-2026-0366,Deposit,Batch Deposit,DEP-202611,General Operating Checking,2200.00,0.00,Grouped donor deposit,Cleared
+2026-11-12,JE-2026-0366,Deposit,Batch Deposit,DEP-202611,Undeposited Funds,0.00,2200.00,Grouped donor deposit,Cleared
+2026-11-20,JE-2026-0367,Bill Payment,Burien Community Hall,RENT-202611,Rehearsal Hall Rent,850.00,0.00,Monthly rehearsal hall rent,Cleared
+2026-11-20,JE-2026-0367,Bill Payment,Burien Community Hall,RENT-202611,General Operating Checking,0.00,850.00,Monthly rehearsal hall rent,Cleared
+2026-11-20,JE-2026-0368,Bill Payment,Cascadia Utility Co,UTIL-202611,Rehearsal Utilities,160.00,0.00,Storage & practice room utilities,Cleared
+2026-11-20,JE-2026-0368,Bill Payment,Cascadia Utility Co,UTIL-202611,General Operating Checking,0.00,160.00,Storage & practice room utilities,Cleared
+2026-11-25,JE-2026-0375,Expense,Samira Patel (Treasurer Reimbursement),REIMB-2026-11,Sheet Music & Reimbursements,89.50,0.00,Concert programs ($48.00) + sheet music ($41.50) — 2 receipts attached,Cleared
+2026-11-25,JE-2026-0375,Expense,Samira Patel (Treasurer Reimbursement),REIMB-2026-11,General Operating Checking,0.00,89.50,Concert programs ($48.00) + sheet music ($41.50) — 2 receipts attached,Cleared
+2026-11-26,JE-2026-0369,Bill Payment,Elena Vance Music,STIP-202611,Instructor Stipends (1099),650.00,0.00,Monthly orchestra instructor stipend,Cleared
+2026-11-26,JE-2026-0369,Bill Payment,Elena Vance Music,STIP-202611,General Operating Checking,0.00,650.00,Monthly orchestra instructor stipend,Cleared
+2026-11-26,JE-2026-0370,Transfer,Restricted Scholarship Savings,SCH-202611,Restricted Scholarship Savings,250.00,0.00,Monthly scholarship reserve transfer,Cleared
+2026-11-26,JE-2026-0370,Transfer,Restricted Scholarship Savings,SCH-202611,General Operating Checking,0.00,250.00,Monthly scholarship reserve transfer,Cleared
+2026-11-28,JE-2026-0374,Bill,Olympic Piano & Strings,BILL-OPS-2026-11,Instrument Maintenance,620.00,0.00,Pre-concert piano tuning & cello repair (due 2026-12-15),Cleared
+2026-11-28,JE-2026-0374,Bill,Olympic Piano & Strings,BILL-OPS-2026-11,Accounts Payable,0.00,620.00,Pre-concert piano tuning & cello repair (due 2026-12-15),Cleared
+2026-11-30,JE-2026-0371,Journal Entry,Insurance Amortization,AMZ-202611,Insurance Expense,150.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-11-30,JE-2026-0371,Journal Entry,Insurance Amortization,AMZ-202611,Prepaid Insurance,0.00,150.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-11-30,JE-2026-0372,Interest,Puget Civic Credit Union,INT-202611,Restricted Scholarship Savings,6.10,0.00,Monthly scholarship savings interest,Cleared
+2026-11-30,JE-2026-0372,Interest,Puget Civic Credit Union,INT-202611,Savings Interest Income,0.00,6.10,Monthly scholarship savings interest,Cleared

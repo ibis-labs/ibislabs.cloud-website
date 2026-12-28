@@ -138,6 +138,7 @@ const REFERENCE_LINKS = [
   { label: 'Publication 5719 (ATS Tests)', url: 'https://www.irs.gov/forms-pubs/about-publication-5719' },
   { label: 'Kingfisher Live App', url: 'https://kingfisher.ibislabs.cloud' },
   { label: 'Heron HOA Live App', url: 'https://www.heronhoa.cloud' },
+  { label: 'Remote QA Vault (/qa)', url: '/qa' },
 ];
 
 const PROGRESS_WIDTH_CLASSES = [

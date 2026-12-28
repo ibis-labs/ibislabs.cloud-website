@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heron HOA — QA Testing Hub (Standard &amp; Wizarding World Personas)</title>
+  <style>
+    :root {
+      --navy: #1B2633;
+      --steel: #4B6174;
+      --slate: #6C8296;
+      --mist: #D1DCE5;
+      --amber: #D68426;
+      --rust: #93563D;
+      --straw: #F2DDB8;
+      --ink: #141A21;
+      --muted: #535E6B;
+      --bg: #F6F8FA;
+      --ivory: #FAF8F2;
+      --moss: #60783A;
+      --lagoon: #2A4E53;
+      --crimson: #7F1D1D;
+      --card: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Plus Jakarta Sans", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: var(--ivory);
+      padding: 1.25rem 1.75rem;
+      border-bottom: 3px solid var(--amber);
+    }
+
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .topbar h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      letter-spacing: -0.01em;
+    }
+
+    .topbar-sub {
+      margin: 0.25rem 0 0;
+      font-size: 0.86rem;
+      color: var(--mist);
+    }
+
+    .badge-amber {
+      display: inline-block;
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      background: rgba(214, 132, 38, 0.2);
+      border: 1px solid var(--amber);
+      color: var(--straw);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1.5px solid var(--mist);
+      border-radius: 12px;
+      padding: 1.25rem 1.4rem;
+      box-shadow: 0 2px 8px rgba(20, 26, 33, 0.04);
+    }
+
+    .panel--wizard {
+      border-color: #D97706;
+      background: linear-gradient(180deg, #FFFDF7 0%, #FFFFFF 100%);
+    }
+
+    .panel h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.12rem;
+      color: var(--navy);
+    }
+
+    .panel-sub {
+      margin: 0 0 1rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .tip-banner {
+      background: var(--ivory);
+      border: 1.5px solid #E5AA45;
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+      font-size: 0.88rem;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 0.8rem;
+    }
+
+    .file-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.45rem;
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--mist);
+      background: var(--bg);
+      text-decoration: none;
+      color: var(--ink);
+      transition: border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .file-card--wizard {
+      background: #FFFBEB;
+      border-color: #F59E0B;
+    }
+
+    .file-card:hover {
+      border-color: var(--steel);
+      transform: translateY(-1px);
+    }
+
+    .file-card-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--navy);
+    }
+
+    .file-card-desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .file-card-path {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--lagoon);
+    }
+
+    .app-launch-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.85rem;
+      border-radius: 8px;
+      border: 1.5px solid var(--navy);
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--navy);
+      border-color: var(--steel);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg);
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .filter-tab {
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--mist);
+      background: var(--bg);
+      color: var(--navy);
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-tab.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .personas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1rem;
+    }
+
+    .persona-card {
+      border: 1.5px solid var(--mist);
+      border-radius: 11px;
+      padding: 1rem 1.1rem;
+      background: var(--ivory);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .persona-card--wizard {
+      border-color: #E5AA45;
+      background: #FFFDF7;
+    }
+
+    .persona-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--mist);
+      padding-bottom: 0.55rem;
+    }
+
+    .persona-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0;
+    }
+
+    .persona-role {
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--crimson);
+    }
+
+    .scenario-tag {
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--steel);
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--steel);
+      white-space: nowrap;
+    }
+
+    .field-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      background: #FFFFFF;
+      border: 1px solid var(--mist);
+      border-radius: 7px;
+      padding: 0.34rem 0.55rem;
+      font-size: 0.8rem;
+    }
+
+    .field-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .field-val {
+      display: block;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--ink);
+      word-break: break-all;
+    }
+
+    .copy-btn {
+      padding: 0.24rem 0.55rem;
+      border-radius: 6px;
+      border: 1px solid var(--mist);
+      background: var(--bg);
+      color: var(--navy);
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--steel);
+      background: #E8EEF3;
+    }
+
+    .copy-btn.copied {
+      background: var(--moss);
+      border-color: var(--moss);
+      color: #FFFFFF;
+    }
+
+    .checklist-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .checklist-group h3 {
+      margin: 0 0 0.45rem;
+      font-size: 0.96rem;
+      color: var(--navy);
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      padding: 0.48rem 0.65rem;
+      border-radius: 8px;
+      margin-bottom: 0.35rem;
+      background: var(--bg);
+      border: 1px solid transparent;
+      font-size: 0.87rem;
+      cursor: pointer;
+    }
+
+    .check-item:hover {
+      border-color: var(--mist);
+    }
+
+    .check-item input[type="checkbox"] {
+      margin-top: 0.22rem;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--moss);
+      cursor: pointer;
+    }
+
+    .header-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    code {
+      font-family: "Courier New", Courier, monospace;
+      background: #EBF0F5;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.83em;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>Heron HOA • QA Testing Kit &amp; Wizarding World Personas</h1>
+        <p class="topbar-sub">Ibis Labs Operations Suite • Pro &amp; Buyer Resale Portal, Shared Mailboxes (<code>/mail</code>), Budget Workspace &amp; Governance QA</p>
+      </div>
+      <span class="badge-amber">Heron HOA QA Suite</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TWO-WINDOW TESTING TIP -->
+    <div class="tip-banner">
+      <strong>💡 Fastest Way to Test Both Sides Side-by-Side:</strong>
+      Keep your <strong>HOA Admin / Board</strong> account (e.g., <em>Minerva McGonagall</em> or <em>Percy Weasley</em>) signed in inside your normal browser window, and open an
+      <strong>Incognito / InPrivate window</strong> (<code>Ctrl+Shift+N</code> in Chrome/Edge) for fake
+      <strong>Homeowner</strong> (<em>Harry Potter</em>) or <strong>Real Estate / Buyer</strong> (<em>Arthur Weasley</em>, <em>Cho Chang</em>, <em>Griphook</em>) accounts!
+      <div class="app-launch-bar">
+        <a class="btn" href="https://www.heronhoa.cloud/" target="_blank" rel="noopener">Heron HOA (www.heronhoa.cloud) ↗</a>
+        <a class="btn btn-secondary" href="https://www.heronhoa.cloud/mail" target="_blank" rel="noopener">Shared Mailboxes (/mail) ↗</a>
+        <a class="btn btn-secondary" href="https://www.heronhoa.cloud/financials" target="_blank" rel="noopener">Financials &amp; Budget Workspace (/financials) ↗</a>
+        <a class="btn btn-secondary" href="https://www.heronhoa.cloud/pro-signup" target="_blank" rel="noopener">Pro &amp; Buyer Sign-Up (/pro-signup) ↗</a>
+        <a class="btn btn-secondary" href="https://www.heronhoa.cloud/pro-portal" target="_blank" rel="noopener">Pro Portfolio (/pro-portal) ↗</a>
+        <a class="btn btn-secondary" href="https://www.heronhoa.cloud/members" target="_blank" rel="noopener">Manage Members (/members) ↗</a>
+      </div>
+    </div>
+
+    <!-- PACKAGE FILES DIRECTORY (ALL 9 FILES LINKED) -->
+    <section class="panel">
+      <h2>📁 All Files Included in This Testing Package</h2>
+      <p class="panel-sub">Click any card below to open or download the corresponding test file directly in your browser.</p>
+      <div class="links-grid">
+        <a class="file-card file-card--wizard" href="../onboarding-four-hoas-kit/index.html" target="_blank">
+          <div>
+            <div class="file-card-title">★ NEW: 🪶 4 Complete HOA Onboarding QA Kits</div>
+            <div class="file-card-desc">Salish Heron Cove, Cedar Ridge Townhomes, Sunnyside Meadow (OR), &amp; Hufflepuff Hearthstone Lofts — QuickBooks CSVs, CC&amp;Rs, Bylaws, Budgets, Financials &amp; Newsletters!</div>
+          </div>
+          <span class="file-card-path">../onboarding-four-hoas-kit/index.html</span>
+        </a>
+
+        <a class="file-card" href="./index.html">
+          <div>
+            <div class="file-card-title">1. Interactive QA Hub (This Page)</div>
+            <div class="file-card-desc">1-click copy for Wizarding World &amp; Pacific NW personas, deep-links, and QA checklist.</div>
+          </div>
+          <span class="file-card-path">./index.html</span>
+        </a>
+
+        <a class="file-card file-card--wizard" href="./wizarding-unit-707-resale-sheet.html" target="_blank">
+          <div>
+            <div class="file-card-title">2. ⚡ Gryffindor Bunks Unit 707 Resale &amp; Mail Sheet</div>
+            <div class="file-card-desc">Broomstick rack, Owlery perch, shared <code>@mail.hoa-hub.cloud</code> addresses, ARC email &amp; Newsletter copy.</div>
+          </div>
+          <span class="file-card-path">./wizarding-unit-707-resale-sheet.html</span>
+        </a>
+
+        <a class="file-card file-card--wizard" href="./wizarding-world-hoa-test-data.json" target="_blank">
+          <div>
+            <div class="file-card-title">3. ⚡ Wizarding World Full Dataset (JSON)</div>
+            <div class="file-card-desc">2 Wizarding HOAs, 6 Hogwarts Board/Owner accounts, 5 Diagon Alley/Gringotts Pros, &amp; sample content.</div>
+          </div>
+          <span class="file-card-path">./wizarding-world-hoa-test-data.json</span>
+        </a>
+
+        <a class="file-card file-card--wizard" href="./wizarding-world-accounts.csv" target="_blank">
+          <div>
+            <div class="file-card-title">4. ⚡ Wizarding World Accounts Roster (CSV)</div>
+            <div class="file-card-desc">Spreadsheet-ready CSV of all 11 Hogwarts HOA officers, homeowners, and Pro/Buyer test accounts.</div>
+          </div>
+          <span class="file-card-path">./wizarding-world-accounts.csv</span>
+        </a>
+
+        <a class="file-card" href="./sample-unit-202-resale-sheet.html" target="_blank">
+          <div>
+            <div class="file-card-title">5. Sample Unit 202 Resale Fact Sheet</div>
+            <div class="file-card-desc">Standard Pacific NW condo parking stall, storage locker, voting share %, and resale notes.</div>
+          </div>
+          <span class="file-card-path">./sample-unit-202-resale-sheet.html</span>
+        </a>
+
+        <a class="file-card" href="./step-by-step-walkthrough.md" target="_blank">
+          <div>
+            <div class="file-card-title">6. Step-by-Step QA Script (Markdown)</div>
+            <div class="file-card-desc">Complete 5-scenario walkthrough covering email grant, buyer request, read-only rules, &amp; revoke.</div>
+          </div>
+          <span class="file-card-path">./step-by-step-walkthrough.md</span>
+        </a>
+
+        <a class="file-card" href="./test-personas.json" target="_blank">
+          <div>
+            <div class="file-card-title">7. Standard Pro Personas Dataset (JSON)</div>
+            <div class="file-card-desc">Structured JSON records for Pacific NW real estate, buyer, escrow, CPA, and reserve analyst accounts.</div>
+          </div>
+          <span class="file-card-path">./test-personas.json</span>
+        </a>
+
+        <a class="file-card" href="./test-personas.csv" target="_blank">
+          <div>
+            <div class="file-card-title">8. Standard Pro Personas Roster (CSV)</div>
+            <div class="file-card-desc">Spreadsheet-ready CSV table of standard Pacific NW Pro &amp; Buyer test personas.</div>
+          </div>
+          <span class="file-card-path">./test-personas.csv</span>
+        </a>
+
+        <a class="file-card" href="./sample-escrow-document-checklist.txt" target="_blank">
+          <div>
+            <div class="file-card-title">9. WA Resale &amp; Buyer Review Checklist</div>
+            <div class="file-card-desc">Maps RCW 64.90.640 condo resale disclosures to what buyers &amp; agents inspect inside Heron HOA.</div>
+          </div>
+          <span class="file-card-path">./sample-escrow-document-checklist.txt</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4 COMPLETE ONBOARDING TEST HOAS (QUICK SUMMARY + DIRECT DEEP LINKS) -->
+    <section class="panel panel--wizard">
+      <div class="header-between">
+        <div>
+          <h2>🪶 4 Complete Heron HOA Onboarding Test Communities (+ Local Dev Reset)</h2>
+          <p class="panel-sub">
+            Each HOA includes a prospective HOA Admin login, an organic non-link slot claimer, a QuickBooks/CSV/TSV unit roster, CC&amp;Rs, Bylaws, Adopted 2027 Budget, Reserve Study, Month-1 Financial Packet, and Issue #1 HTML Newsletter. Use <strong>🧪 Reset or Remove Association (Dev Only)</strong> in Manage Members or Super Admin to wipe and re-test anytime!
+          </p>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="../packs/00_All_4_Heron_HOA_Folders.zip?download=1" download>📦 Download All 4 HOA Folders (.zip)</a>
+          <a class="btn btn-secondary" href="../onboarding-four-hoas-kit/index.html">Open 4-HOA Workbench →</a>
+        </div>
+      </div>
+
+      <div class="personas-grid">
+        <div class="persona-card persona-card--wizard">
+          <div class="persona-header">
+            <div>
+              <h3 class="persona-name">1. Salish Heron Cove Condominiums</h3>
+              <span class="persona-role">Seattle, WA • 8-Unit Waterfront WUCIOA Condo</span>
+            </div>
+            <span class="scenario-tag">QuickBooks CSV</span>
+          </div>
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin (Password: HeronTest!2027)</span>
+              <span class="field-val">eleanor.vance@salishheron.test</span>
+            </div>
+            <button type="button" class="copy-btn" onclick="navigator.clipboard.writeText('eleanor.vance@salishheron.test')">Copy</button>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="../onboarding-four-hoas-kit/salish-heron-cove/Salish_Heron_Cove_QuickBooks_Customers.csv" download>⬇ QuickBooks CSV</a>
+            <a class="btn" href="../packs/salish-heron-cove.zip?download=1" download>📦 All 16 Files (.zip)</a>
+          </div>
+        </div>
+
+        <div class="persona-card persona-card--wizard">
+          <div class="persona-header">
+            <div>
+              <h3 class="persona-name">2. Cedar Ridge Townhome Owners Assoc.</h3>
+              <span class="persona-role">Bellevue, WA • 10 Townhomes (Co-Owners on TH-4)</span>
+            </div>
+            <span class="scenario-tag">Standard CSV</span>
+          </div>
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin (Password: HeronTest!2027)</span>
+              <span class="field-val">marcus.thorne@cedarridgehoa.test</span>
+            </div>
+            <button type="button" class="copy-btn" onclick="navigator.clipboard.writeText('marcus.thorne@cedarridgehoa.test')">Copy</button>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="../onboarding-four-hoas-kit/cedar-ridge-townhomes/Cedar_Ridge_10_Unit_Roster.csv" download>⬇ 10-Unit CSV</a>
+            <a class="btn" href="../packs/cedar-ridge-townhomes.zip?download=1" download>📦 All 16 Files (.zip)</a>
+          </div>
+        </div>
+
+        <div class="persona-card persona-card--wizard">
+          <div class="persona-header">
+            <div>
+              <h3 class="persona-name">3. Sunnyside Meadow Lane HOA</h3>
+              <span class="persona-role">Bend, OR • 12 Single-Family Lots (Non-WA Test)</span>
+            </div>
+            <span class="scenario-tag">Sheets TSV</span>
+          </div>
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin (Password: HeronTest!2027)</span>
+              <span class="field-val">claire.bennett@sunnysidemeadow.test</span>
+            </div>
+            <button type="button" class="copy-btn" onclick="navigator.clipboard.writeText('claire.bennett@sunnysidemeadow.test')">Copy</button>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="../onboarding-four-hoas-kit/sunnyside-meadow-hoa/Sunnyside_Meadow_12_Lots_Spreadsheet.tsv" download>⬇ 12-Lot TSV</a>
+            <a class="btn" href="../packs/sunnyside-meadow-hoa.zip?download=1" download>📦 All 16 Files (.zip)</a>
+          </div>
+        </div>
+
+        <div class="persona-card persona-card--wizard">
+          <div class="persona-header">
+            <div>
+              <h3 class="persona-name">4. Hufflepuff Hearthstone Lofts HOA</h3>
+              <span class="persona-role">Hogwarts Village, WA • 8 Wizarding Basement Lofts</span>
+            </div>
+            <span class="scenario-tag">Wizarding QB CSV</span>
+          </div>
+          <div class="field-row">
+            <div class="field-meta">
+              <span class="field-label">Prospective HOA Admin (Password: HeronTest!2027)</span>
+              <span class="field-val">cedric.diggory@hearthstonelofts.test</span>
+            </div>
+            <button type="button" class="copy-btn" onclick="navigator.clipboard.writeText('cedric.diggory@hearthstonelofts.test')">Copy</button>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="../onboarding-four-hoas-kit/hufflepuff-hearthstone-lofts/Hufflepuff_Hearthstone_QuickBooks_Export.csv" download>⬇ Wizarding CSV</a>
+            <a class="btn" href="../packs/hufflepuff-hearthstone-lofts.zip?download=1" download>📦 All 16 Files (.zip)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAKE TEST PERSONAS WITH GROUP FILTER & 1-CLICK COPY -->
+    <section class="panel panel--wizard">
+      <h2>⚡ Fake Test Accounts &amp; 1-Click Copy Onboarding Data</h2>
+      <p class="panel-sub">
+        All fake emails use RFC-2606 reserved <code>@example.com</code> addresses (100% safe for live Firebase Auth — guaranteed never to email a real person).
+        HOA Member/Officer Password: <code>Expelliarmus!2026</code> • Pro &amp; Buyer Portal Password: <code>TestPro!2026</code>
+      </p>
+
+      <div class="filter-tabs" id="persona-tabs">
+        <button type="button" class="filter-tab active" data-group="wizard-pro">⚡ Wizarding Pro &amp; Buyers (5)</button>
+        <button type="button" class="filter-tab" data-group="wizard-hoa">🏰 Gryffindor Bunks Board &amp; Owners (6)</button>
+        <button type="button" class="filter-tab" data-group="wizard-assoc">📬 Wizarding HOAs &amp; Shared Mailboxes (2)</button>
+        <button type="button" class="filter-tab" data-group="standard-pro">🌲 Standard Pacific NW Pros (5)</button>
+        <button type="button" class="filter-tab" data-group="all">Show All (18)</button>
+      </div>
+
+      <div class="personas-grid" id="personas-container"></div>
+    </section>
+
+    <!-- INTERACTIVE QA WALKTHROUGH CHECKLIST -->
+    <section class="panel">
+      <div class="header-between">
+        <div>
+          <h2>✅ Interactive End-to-End QA Checklist</h2>
+          <p class="panel-sub">Check off items as you test — progress saves automatically in your browser.</p>
+        </div>
+        <button type="button" class="btn btn-secondary" id="reset-checks-btn">Reset Checkmarks</button>
+      </div>
+
+      <div class="checklist-group">
+        <h3>Scenario A — HOA Admin Grants Direct Email Access First (30 Days + Unit 707 Resale Notes)</h3>
+        <label class="check-item"><input type="checkbox" data-check="a1" /><span>In your <strong>Gryffindor Bunks HOA Admin</strong> window, open <strong>Manage Members</strong> (<code>/members</code>) and scroll to <strong>💼 Temporary Real Estate, Buyer &amp; Accountant Access</strong>.</span></label>
+        <label class="check-item"><input type="checkbox" data-check="a2" /><span>Copy <strong>Arthur Weasley&rsquo;s</strong> email (<code>arthur.weasley.realtor@example.com</code>), enter Unit <code>707</code>, paste his Broomstick Rack / Owlery Perch &amp; Resale Note, keep <strong>30 Days</strong> selected, and click <strong>Grant 30-Day Read-Only Access</strong>.</span></label>
+        <label class="check-item"><input type="checkbox" data-check="a3" /><span>In an <strong>Incognito window</strong>, open <code>https://www.heronhoa.cloud/pro-signup</code> and create Arthur Weasley&rsquo;s account (<code>arthur.weasley.realtor@example.com</code> / <code>TestPro!2026</code>).</span></label>
+        <label class="check-item"><input type="checkbox" data-check="a4" /><span>Verify Arthur lands directly on <strong>My Associations Dashboard</strong>, sees <strong>Gryffindor Bunks HOA</strong>, clicks <strong>Accept &amp; Open →</strong>, and tests the pop-up <strong>Quick Downloads</strong> checklists!</span></label>
+      </div>
+
+      <div class="checklist-group">
+        <h3>Scenario B — Verify Read-Only Guardrails &amp; Shared Mailbox Isolation</h3>
+        <label class="check-item"><input type="checkbox" data-check="b1" /><span>Confirm the top ribbon displays <strong>Temporary Read-Only Access • Unit 707 • 30 days remaining</strong> and a <strong>← My Pro Dashboard</strong> button.</span></label>
+        <label class="check-item"><input type="checkbox" data-check="b2" /><span>Confirm <strong>Community Messages</strong>, <strong>Mail (<code>/mail</code>)</strong>, <strong>Vote Here</strong>, and <strong>Verified Vendors</strong> are completely hidden from Arthur&rsquo;s navigation bar and Home tiles.</span></label>
+        <label class="check-item"><input type="checkbox" data-check="b3" /><span>Open <strong>Unit Info / Unit Resale Info &amp; Buyer Guide</strong> and verify Arthur sees Unit 707&rsquo;s Voting Share %, Broomstick/Owlery notes, and Unit 707&rsquo;s uploaded <strong>Resale Certificate</strong> — with zero private owner deeds or HO-6 policies.</span></label>
+      </div>
+
+      <div class="checklist-group">
+        <h3>Scenario C — Prospective Buyer (Cho Chang) Sends Pending Access Request &amp; Admin Revokes</h3>
+        <label class="check-item"><input type="checkbox" data-check="c1" /><span>Sign out of Incognito, open <code>/pro-signup</code>, select <strong>Prospective Buyer / Home Shopper</strong>, and create <strong>Cho Chang&rsquo;s</strong> account (<code>cho.chang.buyer@example.com</code>).</span></label>
+        <label class="check-item"><input type="checkbox" data-check="c2" /><span>Type <code>Gryffindor</code> in <strong>Request Access to an Association</strong>, request <strong>7 Days</strong> for Unit <code>707</code>, approve in your Admin window, and then test <strong>Revoke</strong> → <strong>🔄 Request Access Again</strong>.</span></label>
+      </div>
+
+      <div class="checklist-group">
+        <h3>Scenario D — Shared Association Mailboxes (<code>/mail</code> on <code>mail.hoa-hub.cloud</code>)</h3>
+        <label class="check-item"><input type="checkbox" data-check="m1" /><span>As <strong>Minerva</strong> or <strong>Percy</strong>, open <strong>Mail</strong> (<code>/mail</code>) and click <strong>Activate Shared Mailboxes</strong> to provision <code>board.gryffindorbunks@mail.hoa-hub.cloud</code>, <code>notices.gryffindorbunks@mail.hoa-hub.cloud</code>, and <code>arc.gryffindorbunks@mail.hoa-hub.cloud</code>.</span></label>
+        <label class="check-item"><input type="checkbox" data-check="m2" /><span>Send a real email (with a PDF attached!) to <code>arc.gryffindorbunks@mail.hoa-hub.cloud</code>, watch it arrive live with the top-nav unread badge, and click <strong>Reply → Attach File → Send &amp; Archive</strong>!</span></label>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Heron HOA QA Testing Package • <code>docs/qa/pro-portal-testing-kit/index.html</code> • Ibis Labs LLC
+  </footer>
+
+  <script>
+    const PERSONAS = [
+      // --- WIZARDING WORLD PRO & BUYER PORTAL ACCOUNTS ---
+      {
+        group: "wizard-pro",
+        wizard: true,
+        name: "⚡ Arthur Weasley",
+        role: "Real Estate Agent / Managing Broker",
+        scenario: "Direct Email Grant (30d • Unit 707)",
+        fields: [
+          ["Email", "arthur.weasley.realtor@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Arthur"],
+          ["Last Name", "Weasley"],
+          ["Phone", "(206) 555-0971"],
+          ["Brokerage / Firm", "Diagon Alley Magical Properties LLC"],
+          ["License / Credential #", "WA Managing Broker #39407"],
+          ["Regions Served", "Washington (Godric's Hollow & King County)"],
+          ["Target Unit #", "707"],
+          ["Parking / Storage Note", "Broomstick Rack #7B, Owlery Perch #14, Potion Cellar Locker #707-A"],
+          ["Unit Resale Note", "Top-floor corner turret (1 owl, cat, or toad permitted per House Rule 3); Floo chimney swept Nov 2026."]
+        ]
+      },
+      {
+        group: "wizard-pro",
+        wizard: true,
+        name: "⚡ Cho Chang",
+        role: "Prospective Buyer / Home Shopper",
+        scenario: "In-App Pending Request (7d • Unit 707)",
+        fields: [
+          ["Email", "cho.chang.buyer@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Cho"],
+          ["Last Name", "Chang"],
+          ["Phone", "(206) 555-0972"],
+          ["Buyer Agent / Brokerage", "Represented by Arthur Weasley (Diagon Alley Magical Properties)"],
+          ["Credential / Reference", "Under Contract — Unit 707"],
+          ["Target Unit #", "707"],
+          ["Context Note for Admin", "Prospective buyer under contract on Unit 707 — reviewing CC&Rs, 2027 Budget, Reserve Study & Owlery rules."]
+        ]
+      },
+      {
+        group: "wizard-pro",
+        wizard: true,
+        name: "⚡ Griphook Vaultkeeper",
+        role: "Escrow / Title / Vault Officer",
+        scenario: "Closing & Revoke Test (7d • Unit 707)",
+        fields: [
+          ["Email", "griphook.escrow@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Griphook"],
+          ["Last Name", "Vaultkeeper"],
+          ["Phone", "(206) 555-0973"],
+          ["Brokerage / Firm", "Gringotts Wizarding Title & Escrow"],
+          ["License / Credential #", "WA LPO #71300"],
+          ["Target Unit #", "707"],
+          ["Context Note for Admin", "Closing Gringotts Escrow #GV-71307 for Unit 707 — verifying Master Dragon-Fire Insurance & monthly dues."]
+        ]
+      },
+      {
+        group: "wizard-pro",
+        wizard: true,
+        name: "⚡ Bill Weasley, CPA",
+        role: "Forensic CPA & Curse-Breaker (Accounting Pro)",
+        scenario: "Annual Financial Audit (60d)",
+        fields: [
+          ["Email", "bill.weasley.cpa@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Bill"],
+          ["Last Name", "Weasley"],
+          ["Phone", "(206) 555-0974"],
+          ["Brokerage / Firm", "Gringotts & Weasley Forensic Accounting PLLC"],
+          ["License / Credential #", "WA CPA #71309"],
+          ["Regions Served", "Washington, Oregon & Idaho"],
+          ["Context Note for Admin", "Annual financial review — inspecting Kingfisher KF-SIG reconciliations and Year-End Balance Sheet."]
+        ]
+      },
+      {
+        group: "wizard-pro",
+        wizard: true,
+        name: "⚡ Pomona Sprout, RS",
+        role: "Reserve Study Analyst / Structural Herbalist",
+        scenario: "Custom 14-Day Reserve Study Review",
+        fields: [
+          ["Email", "pomona.sprout.analyst@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Pomona"],
+          ["Last Name", "Sprout"],
+          ["Phone", "(206) 555-0975"],
+          ["Brokerage / Firm", "Herbology & Stonework Reserve Advisors"],
+          ["License / Credential #", "CAI Reserve Specialist #1890"],
+          ["Context Note for Admin", "30-year castle masonry, greenhouse glass & parapet reserve study update."]
+        ]
+      },
+
+      // --- WIZARDING WORLD HOA BOARD, OFFICERS & HOMEOWNERS ---
+      {
+        group: "wizard-hoa",
+        wizard: true,
+        name: "🏰 Minerva McGonagall",
+        role: "Board President & HOA Admin (Gryffindor Bunks)",
+        scenario: "Unit 701 • Full Admin & Boardroom Chair",
+        fields: [
+          ["Email", "minerva.mcgonagall@example.com"],
+          ["Password", "Expelliarmus!2026"],
+          ["First Name", "Minerva"],
+          ["Last Name", "McGonagall"],
+          ["Phone", "(206) 555-0901"],
+          ["Unit #", "701"],
+          ["Street Address", "742 Godric's Hollow Way, Unit 701, Seattle, WA 98101"],
+          ["Role Notes", "Presides over Virtual Boardroom, manages Pro Resale grants, and activates /mail."]
+        ]
+      },
+      {
+        group: "wizard-hoa",
+        wizard: true,
+        name: "🏰 Percy Weasley",
+        role: "HOA Treasurer & Kingfisher Direct-Publish Officer",
+        scenario: "Unit 304 • Financials & Budget Workspace",
+        fields: [
+          ["Email (Fake Auth)", "percy.weasley@example.com"],
+          ["Existing Live Account", "percy.w@hogwarts.edu"],
+          ["Password", "Expelliarmus!2026"],
+          ["First Name", "Percy"],
+          ["Last Name", "Weasley"],
+          ["Phone", "(206) 555-0902"],
+          ["Unit #", "304"],
+          ["Role Notes", "Pairs Kingfisher Direct Publish, stages 3-stage Annual Budget Workspace, and signs HH-SIG ratified budgets."]
+        ]
+      },
+      {
+        group: "wizard-hoa",
+        wizard: true,
+        name: "🏰 Hermione Granger",
+        role: "Board Secretary & Records Officer",
+        scenario: "Unit 402 • Documents, Exhibit A & Minutes",
+        fields: [
+          ["Email", "hermione.granger@example.com"],
+          ["Password", "Expelliarmus!2026"],
+          ["First Name", "Hermione"],
+          ["Last Name", "Granger"],
+          ["Phone", "(206) 555-0903"],
+          ["Unit #", "402"],
+          ["Role Notes", "Maintains CC&Rs, Bylaws, Exhibit A Official Meeting Notice Logs, and HH-SIG Minutes PDFs."]
+        ]
+      },
+      {
+        group: "wizard-hoa",
+        wizard: true,
+        name: "🏰 Neville Longbottom",
+        role: "Grounds, Greenhouse & ARC Committee Chair",
+        scenario: "Unit 105 • Work Hall & ARC Mailbox",
+        fields: [
+          ["Email", "neville.longbottom@example.com"],
+          ["Password", "Expelliarmus!2026"],
+          ["First Name", "Neville"],
+          ["Last Name", "Longbottom"],
+          ["Phone", "(206) 555-0904"],
+          ["Unit #", "105"],
+          ["Role Notes", "Manages Work Hall recurring tasks & replies from arc.gryffindorbunks@mail.hoa-hub.cloud."]
+        ]
+      },
+      {
+        group: "wizard-hoa",
+        wizard: true,
+        name: "🏰 Harry Potter",
+        role: "Homeowner & Unit 707 Voting Rep (Seller)",
+        scenario: "Unit 707 • Standard Member View & Voting",
+        fields: [
+          ["Email", "harry.potter@example.com"],
+          ["Password", "Expelliarmus!2026"],
+          ["First Name", "Harry"],
+          ["Last Name", "Potter"],
+          ["Phone", "(206) 555-0907"],
+          ["Unit #", "707"],
+          ["Role Notes", "Non-board homeowner: casts Unit 707 secret ballots & sees Official Mailbox Directory without private board inbox."]
+        ]
+      },
+      {
+        group: "wizard-hoa",
+        wizard: true,
+        name: "🏰 Luna Lovegood",
+        role: "Homeowner & Community Newsletter Editor",
+        scenario: "Unit 508 • The Gryffindor Tower Chronicle",
+        fields: [
+          ["Email", "luna.lovegood@example.com"],
+          ["Password", "Expelliarmus!2026"],
+          ["First Name", "Luna"],
+          ["Last Name", "Lovegood"],
+          ["Phone", "(206) 555-0908"],
+          ["Unit #", "508"],
+          ["Role Notes", "Authors & prints the monthly Community Newsletter Gazette and submits balcony planter ARC requests."]
+        ]
+      },
+
+      // --- WIZARDING ASSOCIATIONS & SHARED MAILBOXES ---
+      {
+        group: "wizard-assoc",
+        wizard: true,
+        name: "📬 Gryffindor Bunks HOA",
+        role: "12-Unit Seattle WA Condominium (WUCIOA)",
+        scenario: "Primary Wizarding Test Association",
+        fields: [
+          ["Association Name", "Gryffindor Bunks HOA"],
+          ["Principal Address", "742 Godric's Hollow Way, Seattle, WA 98101"],
+          ["Board Mailbox", "board.gryffindorbunks@mail.hoa-hub.cloud"],
+          ["Notices Mailbox", "notices.gryffindorbunks@mail.hoa-hub.cloud"],
+          ["ARC Mailbox", "arc.gryffindorbunks@mail.hoa-hub.cloud"],
+          ["Operating Checking (••••7130)", "$40,497.50"],
+          ["Reserve Savings (••••7139)", "$65,319.95"]
+        ]
+      },
+      {
+        group: "wizard-assoc",
+        wizard: true,
+        name: "📬 Hogsmeade Cottages Association",
+        role: "16-Unit Bellevue WA Townhome HOA",
+        scenario: "Second HOA for Multi-Association Testing",
+        fields: [
+          ["Association Name", "Hogsmeade Cottages Association"],
+          ["Principal Address", "318 High Street, Bellevue, WA 98004"],
+          ["Board Mailbox", "board.hogsmeadecottages@mail.hoa-hub.cloud"],
+          ["Notices Mailbox", "notices.hogsmeadecottages@mail.hoa-hub.cloud"],
+          ["ARC Mailbox", "arc.hogsmeadecottages@mail.hoa-hub.cloud"]
+        ]
+      },
+
+      // --- STANDARD PACIFIC NW PRO PERSONAS ---
+      {
+        group: "standard-pro",
+        wizard: false,
+        name: "Sarah Chen",
+        role: "Real Estate Agent / Broker",
+        scenario: "Direct Email Grant (30d • Unit 202)",
+        fields: [
+          ["Email", "sarah.chen.realtor@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Sarah"],
+          ["Last Name", "Chen"],
+          ["Phone", "(206) 555-0142"],
+          ["Brokerage / Firm", "Soundview Realty Group"],
+          ["License / Credential #", "WA Managing Broker #24018"],
+          ["Target Unit #", "202"],
+          ["Parking / Storage Note", "Covered Stall #14, Storage Locker #202-B"]
+        ]
+      },
+      {
+        group: "standard-pro",
+        wizard: false,
+        name: "Alex Mercer",
+        role: "Prospective Buyer / Home Shopper",
+        scenario: "In-App Pending Request (7d • Unit 202)",
+        fields: [
+          ["Email", "alex.mercer.buyer@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Alex"],
+          ["Last Name", "Mercer"],
+          ["Phone", "(206) 555-0189"],
+          ["Buyer Agent / Brokerage", "Represented by Sarah Chen (Soundview Realty)"],
+          ["Target Unit #", "202"]
+        ]
+      },
+      {
+        group: "standard-pro",
+        wizard: false,
+        name: "Marcus Vance",
+        role: "Escrow / Title / Lending Officer",
+        scenario: "Closing & Insurance Check (7d)",
+        fields: [
+          ["Email", "marcus.vance.escrow@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Marcus"],
+          ["Last Name", "Vance"],
+          ["Phone", "(206) 555-0164"],
+          ["Brokerage / Firm", "Cascadia Title & Escrow"],
+          ["License / Credential #", "WA LPO #90412"]
+        ]
+      },
+      {
+        group: "standard-pro",
+        wizard: false,
+        name: "Elena Rostova, CPA",
+        role: "Bookkeeper / CPA (Accounting Pro)",
+        scenario: "Annual Financial Review (60d)",
+        fields: [
+          ["Email", "elena.rostova.cpa@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "Elena"],
+          ["Last Name", "Rostova"],
+          ["Phone", "(206) 555-0193"],
+          ["Brokerage / Firm", "Evergreen HOA Accounting & Tax PLLC"],
+          ["License / Credential #", "WA CPA #38412"]
+        ]
+      },
+      {
+        group: "standard-pro",
+        wizard: false,
+        name: "David Kim, RS",
+        role: "Reserve Study Analyst / Engineer",
+        scenario: "Custom 14-Day Reserve Study Review",
+        fields: [
+          ["Email", "david.kim.analyst@example.com"],
+          ["Password", "TestPro!2026"],
+          ["First Name", "David"],
+          ["Last Name", "Kim"],
+          ["Phone", "(206) 555-0177"],
+          ["Brokerage / Firm", "Northwest Reserve Advisors"],
+          ["License / Credential #", "CAI Reserve Specialist #4410"]
+        ]
+      }
+    ];
+
+    const container = document.getElementById("personas-container");
+
+    function renderPersonas(activeGroup) {
+      container.innerHTML = "";
+      const filtered = PERSONAS.filter((p) => activeGroup === "all" || p.group === activeGroup);
+
+      filtered.forEach((p) => {
+        const card = document.createElement("div");
+        card.className = p.wizard ? "persona-card persona-card--wizard" : "persona-card";
+
+        const header = document.createElement("div");
+        header.className = "persona-header";
+        header.innerHTML =
+          '<div><p class="persona-name">' + p.name + '</p><div class="persona-role">' + p.role + '</div></div>' +
+          '<span class="scenario-tag">' + p.scenario + '</span>';
+        card.appendChild(header);
+
+        p.fields.forEach(([label, val]) => {
+          const row = document.createElement("div");
+          row.className = "field-row";
+
+          const meta = document.createElement("div");
+          meta.className = "field-meta";
+
+          const lbl = document.createElement("span");
+          lbl.className = "field-label";
+          lbl.textContent = label;
+
+          const v = document.createElement("span");
+          v.className = "field-val";
+          v.textContent = val;
+
+          meta.appendChild(lbl);
+          meta.appendChild(v);
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "copy-btn";
+          btn.textContent = "Copy";
+          btn.addEventListener("click", async () => {
+            try {
+              await navigator.clipboard.writeText(val);
+              btn.textContent = "Copied!";
+              btn.classList.add("copied");
+              setTimeout(() => {
+                btn.textContent = "Copy";
+                btn.classList.remove("copied");
+              }, 1400);
+            } catch {
+              window.prompt("Copy value:", val);
+            }
+          });
+
+          row.appendChild(meta);
+          row.appendChild(btn);
+          card.appendChild(row);
+        });
+
+        container.appendChild(card);
+      });
+    }
+
+    renderPersonas("wizard-pro");
+
+    document.querySelectorAll("#persona-tabs .filter-tab").forEach((tabBtn) => {
+      tabBtn.addEventListener("click", () => {
+        document.querySelectorAll("#persona-tabs .filter-tab").forEach((b) => b.classList.remove("active"));
+        tabBtn.classList.add("active");
+        renderPersonas(tabBtn.getAttribute("data-group"));
+      });
+    });
+
+    // Persist QA checkmarks in localStorage
+    const STORAGE_KEY = "hoa_hub_pro_qa_checks_v2";
+    let savedChecks = {};
+    try {
+      savedChecks = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    } catch {
+      savedChecks = {};
+    }
+
+    document.querySelectorAll("input[data-check]").forEach((box) => {
+      const key = box.getAttribute("data-check");
+      box.checked = Boolean(savedChecks[key]);
+      box.addEventListener("change", () => {
+        savedChecks[key] = box.checked;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(savedChecks));
+        } catch {}
+      });
+    });
+
+    document.getElementById("reset-checks-btn").addEventListener("click", () => {
+      savedChecks = {};
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch {}
+      document.querySelectorAll("input[data-check]").forEach((box) => {
+        box.checked = false;
+      });
+    });
+  </script>
+</body>
+</html>

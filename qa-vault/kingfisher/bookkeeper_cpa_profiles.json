@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bk_jordan_rivera",
+    "recommendedOrgRole": "bookkeeper",
+    "firstName": "Jordan",
+    "lastName": "Rivera",
+    "email": "jordan@soundviewhoabooks.example",
+    "phone": "(206) 555-0147",
+    "accountKind": "bookkeeper_pro",
+    "bookkeeperProfile": {
+      "practiceName": "Soundview HOA Bookkeeping LLC",
+      "licenseOrCredential": "NACPB Certified Public Bookkeeper #88412",
+      "yearsExperience": "9 years",
+      "statesServed": "Washington (Puget Sound & Remote Nationwide)",
+      "specialties": ["hoa", "nonprofit"],
+      "acceptingClients": true,
+      "rateNote": "From $150/mo per small HOA (under 40 units)",
+      "website": "https://soundviewhoabooks.example",
+      "bio": "Dedicated bookkeeper for self-managed condominiums and neighborhood HOAs in Washington. Clean monthly bank reconciliations, reserve fund tracking, and board-ready PDF packets.",
+      "proModeEnabled": true
+    }
+  },
+  {
+    "id": "cpa_patricia_chen",
+    "recommendedOrgRole": "bookkeeper",
+    "firstName": "Patricia",
+    "lastName": "Chen",
+    "email": "pchen@cascadiacommunitycpa.example",
+    "phone": "(425) 555-0193",
+    "accountKind": "bookkeeper_pro",
+    "bookkeeperProfile": {
+      "practiceName": "Cascadia Community CPA Group PLLC",
+      "licenseOrCredential": "WA CPA #38412 (Active)",
+      "yearsExperience": "14 years",
+      "statesServed": "Washington, Oregon, Idaho",
+      "specialties": ["hoa", "small_business", "nonprofit"],
+      "acceptingClients": true,
+      "rateNote": "From $250/mo full-service; $650 annual HOA review & Form 1120-H",
+      "website": "https://cascadiacommunitycpa.example",
+      "bio": "Licensed Washington CPA specializing in small HOA tax filings (Form 1120-H), annual reserve reconciliations, and audit-ready financial statements for community boards and small LLCs.",
+      "proModeEnabled": true
+    }
+  },
+  {
+    "id": "bk_marcus_vance",
+    "recommendedOrgRole": "bookkeeper",
+    "firstName": "Marcus",
+    "lastName": "Vance",
+    "email": "marcus@evergreenboosterbooks.example",
+    "phone": "(360) 555-0164",
+    "accountKind": "bookkeeper_pro",
+    "bookkeeperProfile": {
+      "practiceName": "Evergreen Small Biz & Booster Books",
+      "licenseOrCredential": "Certified Bookkeeper (AIPB #60291)",
+      "yearsExperience": "6 years",
+      "statesServed": "Washington & Oregon (Remote)",
+      "specialties": ["small_business", "nonprofit"],
+      "acceptingClients": true,
+      "rateNote": "$125/mo flat for booster clubs & solo LLCs",
+      "website": "https://evergreenboosterbooks.example",
+      "bio": "Helping solo design studios, tradespeople, and school booster clubs ditch QuickBooks bloat for clean monthly books, vendor 1099 tracking, and stress-free tax prep.",
+      "proModeEnabled": true
+    }
+  },
+  {
+    "id": "cpa_elena_kowalski",
+    "recommendedOrgRole": "auditor",
+    "firstName": "Elena",
+    "lastName": "Kowalski",
+    "email": "elena@pnwreserveaudit.example",
+    "phone": "(253) 555-0128",
+    "accountKind": "bookkeeper_pro",
+    "bookkeeperProfile": {
+      "practiceName": "PNW Reserve & Audit Advisory",
+      "licenseOrCredential": "WA CPA #51904 • CFE",
+      "yearsExperience": "19 years",
+      "statesServed": "Washington State",
+      "specialties": ["hoa", "nonprofit"],
+      "acceptingClients": false,
+      "rateNote": "$900 flat annual statutory HOA audit (under 50 units)",
+      "website": "https://pnwreserveaudit.example",
+      "bio": "Independent CPA & Certified Fraud Examiner performing annual statutory reviews and read-only ledger audits for Washington condominium and homeowner associations.",
+      "proModeEnabled": true
+    }
+  }
+]

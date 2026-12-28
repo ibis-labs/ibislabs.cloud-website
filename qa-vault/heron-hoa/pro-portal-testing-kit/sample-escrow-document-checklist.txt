@@ -1,0 +1,35 @@
+WASHINGTON CONDOMINIUM RESALE & BUYER DUE-DILIGENCE MAPPING (RCW 64.90.640)
+===========================================================================
+Testing Reference for HOA-hub Temporary Pro & Prospective Buyer Read-Only Access
+
+1. GOVERNING DOCUMENTS (Declaration/CC&Rs, Bylaws, House Rules & Amendments)
+   -> Inspect in HOA-hub: Documents (/documents)
+   -> Authenticity Check: Verify HH-SIG cryptographic seals in "Verify Signature & Authenticity"
+
+2. CURRENT OPERATING BUDGET, PROPOSED BUDGET ANNEXES & MONTHLY FINANCIAL STATEMENTS
+   -> Inspect in HOA-hub: Financial Dashboard (/financials) & Documents (/documents)
+
+3. CURRENT RESERVE STUDY & 12-MONTH PREVENTIVE / CAPITAL MAINTENANCE SCHEDULE
+   -> Inspect in HOA-hub: Documents (/documents -> Reserve Study), Building & Maintenance (/maintenance), & Work Hall (/work-hall)
+
+4. APPROVED BOARD & MEMBERSHIP MEETING MINUTES
+   -> Inspect in HOA-hub: Meetings (/meetings) & Documents -> Official Minutes Repository
+
+5. MASTER ASSOCIATION INSURANCE CERTIFICATE
+   -> Inspect in HOA-hub: Documents (/documents -> Insurance)
+
+6. UNIT ALLOCATED INTEREST / VOTING SHARE %, LIMITED COMMON ELEMENTS & NEW OWNER REQUIREMENTS
+   -> Inspect in HOA-hub: Unit Info / Unit Resale Info & Buyer Guide (/unit-profile)
+
+7. MONTHLY DUES PAYMENT METHODS (Zelle, Free Automatic Bank Bill Pay, Remittance Address)
+   -> Inspect in HOA-hub: How to Pay Dues (/pay-dues)
+
+8. COMMUNITY CULTURE & RECENT BOARD UPDATES
+   -> Inspect in HOA-hub: Community Newsletter (/newsletter) & Board & Governance (/governance)
+
+STRICTLY EXCLUDED FROM TEMPORARY PRO / BUYER ACCESS (PRIVACY & GOVERNANCE BOUNDARIES):
+   [X] Community Messages / Neighbor Chat (/messages) — Blocked in UI & Firestore Rules
+   [X] Vote Here — Elections & Secret Ballots (/voting) — Blocked in UI & Firestore Rules
+   [X] Verified Vendors Peer Exchange (/verified-vendors) — Hidden from Pro Navigation & Home
+   [X] Member List / Private Homeowner Contact Directory (/members/list) — Hidden & Blocked
+   [X] Seller's Private Unit Dossier (Deed uploads, HO-6 PDF, Lock Codes, Mortgagee, Tenant Info) — Blocked in Firestore & Storage Rules

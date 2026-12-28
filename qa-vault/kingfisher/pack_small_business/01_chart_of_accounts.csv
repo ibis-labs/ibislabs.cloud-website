@@ -1,0 +1,21 @@
+AccountNumber,AccountName,AccountType,ParentAccountName,AccountLast4,OpeningBalance2023
+1000,Business Operating Checking,Asset,,4812,18500.00
+1050,Quarterly Tax Savings,Asset,,4819,6000.00
+1100,Undeposited Funds,Asset,,,0.00
+1200,Accounts Receivable,Asset,,,0.00
+1300,Prepaid Insurance,Asset,,,0.00
+2050,Accounts Payable,Liability,,,0.00
+2100,Business Credit Card,Liability,,9021,500.00
+3000,Owner's Equity,Equity,,,24000.00
+3100,Owner Draws,Equity,,,0.00
+4000,Design Retainer Income,Income,,,0.00
+4010,Project Design Income,Income,,,0.00
+4090,Interest Income,Income,,,0.00
+5010,Contractor Labor (1099),Expense,,,0.00
+5020,Software & Cloud Hosting,Expense,,,0.00
+5030,Insurance Expense,Expense,,,0.00
+5040,Studio Utilities,Expense,,,0.00
+5050,Marketing & Ads,Expense,,,0.00
+5060,Office Supplies & Reimbursements,Expense,,,0.00
+5070,Accounting & Legal,Expense,,,0.00
+5090,Bank & Payment Fees,Expense,,,0.00

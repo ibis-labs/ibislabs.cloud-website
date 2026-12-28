@@ -1,0 +1,1121 @@
+Date,EntryNumber,Type,Payee,RefNumber,AccountName,Debit,Credit,Memo,ClearedStatus
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,Operating Checking,14200.00,0.00,Opening balances as of 2023-01-01,Cleared
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,Reserve Fund Savings,31500.00,0.00,Opening balances as of 2023-01-01,Cleared
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,Operating Fund Balance,0.00,14200.00,Opening balances as of 2023-01-01,Cleared
+2023-01-01,JE-2023-0001,Opening Balance,Opening Balances,OPEN-2023,Capital Reserve Fund Balance,0.00,31500.00,Opening balances as of 2023-01-01,Cleared
+2023-01-01,JE-2023-0002,Invoice,All 12 Units,DUES-202301,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jan 2023),Cleared
+2023-01-01,JE-2023-0002,Invoice,All 12 Units,DUES-202301,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jan 2023),Cleared
+2023-01-01,JE-2023-0003,Credit Memo,Officers (Units 101 & 204),MGMT-202301,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-01-01,JE-2023-0003,Credit Memo,Officers (Units 101 & 204),MGMT-202301,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-01-12,JE-2023-0004,Payment,Member Payments Batch,RCPT-202301,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-01-12,JE-2023-0004,Payment,Member Payments Batch,RCPT-202301,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-01-18,JE-2023-0005,Deposit,Batch Bank Deposit,DEP-202301,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-01-18,JE-2023-0005,Deposit,Batch Bank Deposit,DEP-202301,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-01-18,JE-2023-0006,Bill Payment,Harbor Water & Sewer,AUTO-W-202301,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-01-18,JE-2023-0006,Bill Payment,Harbor Water & Sewer,AUTO-W-202301,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-01-18,JE-2023-0007,Bill Payment,Sound Waste Removal,AUTO-T-202301,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-01-18,JE-2023-0007,Bill Payment,Sound Waste Removal,AUTO-T-202301,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-01-18,JE-2023-0008,Bill Payment,Sound Power Utility,AUTO-E-202301,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-01-18,JE-2023-0008,Bill Payment,Sound Power Utility,AUTO-E-202301,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-01-25,JE-2023-0009,Bill Payment,GreenLeaf Landscaping,CHK-202301,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-01-25,JE-2023-0009,Bill Payment,GreenLeaf Landscaping,CHK-202301,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-01-25,JE-2023-0010,Transfer,Reserve Fund Transfer,RTXF-202301,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-01-25,JE-2023-0010,Transfer,Reserve Fund Transfer,RTXF-202301,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-01-25,JE-2023-0011,Journal Entry,Reserve Equity Allocation,REQ-202301,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-01-25,JE-2023-0011,Journal Entry,Reserve Equity Allocation,REQ-202301,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-01-31,JE-2023-0012,Interest,SoundFirst Bank,INT-202301,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-01-31,JE-2023-0012,Interest,SoundFirst Bank,INT-202301,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-02-01,JE-2023-0013,Invoice,All 12 Units,DUES-202302,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Feb 2023),Cleared
+2023-02-01,JE-2023-0013,Invoice,All 12 Units,DUES-202302,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Feb 2023),Cleared
+2023-02-01,JE-2023-0014,Credit Memo,Officers (Units 101 & 204),MGMT-202302,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-02-01,JE-2023-0014,Credit Memo,Officers (Units 101 & 204),MGMT-202302,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-02-12,JE-2023-0015,Payment,Member Payments Batch,RCPT-202302,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-02-12,JE-2023-0015,Payment,Member Payments Batch,RCPT-202302,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-02-18,JE-2023-0016,Deposit,Batch Bank Deposit,DEP-202302,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-02-18,JE-2023-0016,Deposit,Batch Bank Deposit,DEP-202302,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-02-18,JE-2023-0017,Bill Payment,Harbor Water & Sewer,AUTO-W-202302,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-02-18,JE-2023-0017,Bill Payment,Harbor Water & Sewer,AUTO-W-202302,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-02-18,JE-2023-0018,Bill Payment,Sound Waste Removal,AUTO-T-202302,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-02-18,JE-2023-0018,Bill Payment,Sound Waste Removal,AUTO-T-202302,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-02-18,JE-2023-0019,Bill Payment,Sound Power Utility,AUTO-E-202302,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-02-18,JE-2023-0019,Bill Payment,Sound Power Utility,AUTO-E-202302,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-02-25,JE-2023-0020,Bill Payment,GreenLeaf Landscaping,CHK-202302,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-02-25,JE-2023-0020,Bill Payment,GreenLeaf Landscaping,CHK-202302,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-02-25,JE-2023-0021,Transfer,Reserve Fund Transfer,RTXF-202302,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-02-25,JE-2023-0021,Transfer,Reserve Fund Transfer,RTXF-202302,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-02-25,JE-2023-0022,Journal Entry,Reserve Equity Allocation,REQ-202302,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-02-25,JE-2023-0022,Journal Entry,Reserve Equity Allocation,REQ-202302,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-02-28,JE-2023-0023,Interest,SoundFirst Bank,INT-202302,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-02-28,JE-2023-0023,Interest,SoundFirst Bank,INT-202302,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-03-01,JE-2023-0024,Invoice,All 12 Units,DUES-202303,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Mar 2023),Cleared
+2023-03-01,JE-2023-0024,Invoice,All 12 Units,DUES-202303,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Mar 2023),Cleared
+2023-03-01,JE-2023-0025,Credit Memo,Officers (Units 101 & 204),MGMT-202303,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-03-01,JE-2023-0025,Credit Memo,Officers (Units 101 & 204),MGMT-202303,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-03-12,JE-2023-0026,Payment,Member Payments Batch,RCPT-202303,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-03-12,JE-2023-0026,Payment,Member Payments Batch,RCPT-202303,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-03-18,JE-2023-0027,Deposit,Batch Bank Deposit,DEP-202303,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-03-18,JE-2023-0027,Deposit,Batch Bank Deposit,DEP-202303,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-03-18,JE-2023-0028,Bill Payment,Harbor Water & Sewer,AUTO-W-202303,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-03-18,JE-2023-0028,Bill Payment,Harbor Water & Sewer,AUTO-W-202303,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-03-18,JE-2023-0029,Bill Payment,Sound Waste Removal,AUTO-T-202303,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-03-18,JE-2023-0029,Bill Payment,Sound Waste Removal,AUTO-T-202303,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-03-18,JE-2023-0030,Bill Payment,Sound Power Utility,AUTO-E-202303,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-03-18,JE-2023-0030,Bill Payment,Sound Power Utility,AUTO-E-202303,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-03-25,JE-2023-0031,Bill Payment,GreenLeaf Landscaping,CHK-202303,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-03-25,JE-2023-0031,Bill Payment,GreenLeaf Landscaping,CHK-202303,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-03-25,JE-2023-0032,Transfer,Reserve Fund Transfer,RTXF-202303,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-03-25,JE-2023-0032,Transfer,Reserve Fund Transfer,RTXF-202303,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-03-25,JE-2023-0033,Journal Entry,Reserve Equity Allocation,REQ-202303,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-03-25,JE-2023-0033,Journal Entry,Reserve Equity Allocation,REQ-202303,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-03-31,JE-2023-0034,Interest,SoundFirst Bank,INT-202303,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-03-31,JE-2023-0034,Interest,SoundFirst Bank,INT-202303,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-04-01,JE-2023-0035,Invoice,All 12 Units,DUES-202304,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Apr 2023),Cleared
+2023-04-01,JE-2023-0035,Invoice,All 12 Units,DUES-202304,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Apr 2023),Cleared
+2023-04-01,JE-2023-0036,Credit Memo,Officers (Units 101 & 204),MGMT-202304,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-04-01,JE-2023-0036,Credit Memo,Officers (Units 101 & 204),MGMT-202304,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-04-12,JE-2023-0037,Payment,Member Payments Batch,RCPT-202304,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-04-12,JE-2023-0037,Payment,Member Payments Batch,RCPT-202304,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-04-18,JE-2023-0038,Deposit,Batch Bank Deposit,DEP-202304,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-04-18,JE-2023-0038,Deposit,Batch Bank Deposit,DEP-202304,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-04-18,JE-2023-0039,Bill Payment,Harbor Water & Sewer,AUTO-W-202304,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-04-18,JE-2023-0039,Bill Payment,Harbor Water & Sewer,AUTO-W-202304,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-04-18,JE-2023-0040,Bill Payment,Sound Waste Removal,AUTO-T-202304,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-04-18,JE-2023-0040,Bill Payment,Sound Waste Removal,AUTO-T-202304,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-04-18,JE-2023-0041,Bill Payment,Sound Power Utility,AUTO-E-202304,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-04-18,JE-2023-0041,Bill Payment,Sound Power Utility,AUTO-E-202304,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-04-25,JE-2023-0042,Bill Payment,GreenLeaf Landscaping,CHK-202304,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-04-25,JE-2023-0042,Bill Payment,GreenLeaf Landscaping,CHK-202304,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-04-25,JE-2023-0043,Transfer,Reserve Fund Transfer,RTXF-202304,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-04-25,JE-2023-0043,Transfer,Reserve Fund Transfer,RTXF-202304,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-04-25,JE-2023-0044,Journal Entry,Reserve Equity Allocation,REQ-202304,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-04-25,JE-2023-0044,Journal Entry,Reserve Equity Allocation,REQ-202304,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-04-30,JE-2023-0045,Interest,SoundFirst Bank,INT-202304,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-04-30,JE-2023-0045,Interest,SoundFirst Bank,INT-202304,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-05-01,JE-2023-0046,Invoice,All 12 Units,DUES-202305,Member Assessments Receivable,4620.00,0.00,Monthly assessments (May 2023),Cleared
+2023-05-01,JE-2023-0046,Invoice,All 12 Units,DUES-202305,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (May 2023),Cleared
+2023-05-01,JE-2023-0047,Credit Memo,Officers (Units 101 & 204),MGMT-202305,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-05-01,JE-2023-0047,Credit Memo,Officers (Units 101 & 204),MGMT-202305,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-05-12,JE-2023-0048,Payment,Member Payments Batch,RCPT-202305,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-05-12,JE-2023-0048,Payment,Member Payments Batch,RCPT-202305,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-05-18,JE-2023-0049,Deposit,Batch Bank Deposit,DEP-202305,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-05-18,JE-2023-0049,Deposit,Batch Bank Deposit,DEP-202305,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-05-18,JE-2023-0050,Bill Payment,Harbor Water & Sewer,AUTO-W-202305,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-05-18,JE-2023-0050,Bill Payment,Harbor Water & Sewer,AUTO-W-202305,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-05-18,JE-2023-0051,Bill Payment,Sound Waste Removal,AUTO-T-202305,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-05-18,JE-2023-0051,Bill Payment,Sound Waste Removal,AUTO-T-202305,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-05-18,JE-2023-0052,Bill Payment,Sound Power Utility,AUTO-E-202305,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-05-18,JE-2023-0052,Bill Payment,Sound Power Utility,AUTO-E-202305,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-05-25,JE-2023-0053,Bill Payment,GreenLeaf Landscaping,CHK-202305,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-05-25,JE-2023-0053,Bill Payment,GreenLeaf Landscaping,CHK-202305,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-05-25,JE-2023-0054,Transfer,Reserve Fund Transfer,RTXF-202305,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-05-25,JE-2023-0054,Transfer,Reserve Fund Transfer,RTXF-202305,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-05-25,JE-2023-0055,Journal Entry,Reserve Equity Allocation,REQ-202305,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-05-25,JE-2023-0055,Journal Entry,Reserve Equity Allocation,REQ-202305,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-05-31,JE-2023-0056,Interest,SoundFirst Bank,INT-202305,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-05-31,JE-2023-0056,Interest,SoundFirst Bank,INT-202305,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-06-01,JE-2023-0057,Invoice,All 12 Units,DUES-202306,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jun 2023),Cleared
+2023-06-01,JE-2023-0057,Invoice,All 12 Units,DUES-202306,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jun 2023),Cleared
+2023-06-01,JE-2023-0058,Credit Memo,Officers (Units 101 & 204),MGMT-202306,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-06-01,JE-2023-0058,Credit Memo,Officers (Units 101 & 204),MGMT-202306,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-06-12,JE-2023-0059,Payment,Member Payments Batch,RCPT-202306,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-06-12,JE-2023-0059,Payment,Member Payments Batch,RCPT-202306,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-06-18,JE-2023-0060,Deposit,Batch Bank Deposit,DEP-202306,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-06-18,JE-2023-0060,Deposit,Batch Bank Deposit,DEP-202306,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-06-18,JE-2023-0061,Bill Payment,Harbor Water & Sewer,AUTO-W-202306,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-06-18,JE-2023-0061,Bill Payment,Harbor Water & Sewer,AUTO-W-202306,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-06-18,JE-2023-0062,Bill Payment,Sound Waste Removal,AUTO-T-202306,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-06-18,JE-2023-0062,Bill Payment,Sound Waste Removal,AUTO-T-202306,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-06-18,JE-2023-0063,Bill Payment,Sound Power Utility,AUTO-E-202306,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-06-18,JE-2023-0063,Bill Payment,Sound Power Utility,AUTO-E-202306,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-06-25,JE-2023-0064,Bill Payment,GreenLeaf Landscaping,CHK-202306,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-06-25,JE-2023-0064,Bill Payment,GreenLeaf Landscaping,CHK-202306,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-06-25,JE-2023-0065,Transfer,Reserve Fund Transfer,RTXF-202306,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-06-25,JE-2023-0065,Transfer,Reserve Fund Transfer,RTXF-202306,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-06-25,JE-2023-0066,Journal Entry,Reserve Equity Allocation,REQ-202306,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-06-25,JE-2023-0066,Journal Entry,Reserve Equity Allocation,REQ-202306,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-06-30,JE-2023-0067,Interest,SoundFirst Bank,INT-202306,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-06-30,JE-2023-0067,Interest,SoundFirst Bank,INT-202306,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-07-01,JE-2023-0068,Invoice,All 12 Units,DUES-202307,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jul 2023),Cleared
+2023-07-01,JE-2023-0068,Invoice,All 12 Units,DUES-202307,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jul 2023),Cleared
+2023-07-01,JE-2023-0069,Credit Memo,Officers (Units 101 & 204),MGMT-202307,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-07-01,JE-2023-0069,Credit Memo,Officers (Units 101 & 204),MGMT-202307,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-07-12,JE-2023-0070,Payment,Member Payments Batch,RCPT-202307,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-07-12,JE-2023-0070,Payment,Member Payments Batch,RCPT-202307,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-07-18,JE-2023-0071,Deposit,Batch Bank Deposit,DEP-202307,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-07-18,JE-2023-0071,Deposit,Batch Bank Deposit,DEP-202307,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-07-18,JE-2023-0072,Bill Payment,Harbor Water & Sewer,AUTO-W-202307,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-07-18,JE-2023-0072,Bill Payment,Harbor Water & Sewer,AUTO-W-202307,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-07-18,JE-2023-0073,Bill Payment,Sound Waste Removal,AUTO-T-202307,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-07-18,JE-2023-0073,Bill Payment,Sound Waste Removal,AUTO-T-202307,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-07-18,JE-2023-0074,Bill Payment,Sound Power Utility,AUTO-E-202307,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-07-18,JE-2023-0074,Bill Payment,Sound Power Utility,AUTO-E-202307,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-07-25,JE-2023-0075,Bill Payment,GreenLeaf Landscaping,CHK-202307,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-07-25,JE-2023-0075,Bill Payment,GreenLeaf Landscaping,CHK-202307,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-07-25,JE-2023-0076,Transfer,Reserve Fund Transfer,RTXF-202307,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-07-25,JE-2023-0076,Transfer,Reserve Fund Transfer,RTXF-202307,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-07-25,JE-2023-0077,Journal Entry,Reserve Equity Allocation,REQ-202307,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-07-25,JE-2023-0077,Journal Entry,Reserve Equity Allocation,REQ-202307,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-07-31,JE-2023-0078,Interest,SoundFirst Bank,INT-202307,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-07-31,JE-2023-0078,Interest,SoundFirst Bank,INT-202307,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-08-01,JE-2023-0079,Invoice,All 12 Units,DUES-202308,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Aug 2023),Cleared
+2023-08-01,JE-2023-0079,Invoice,All 12 Units,DUES-202308,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Aug 2023),Cleared
+2023-08-01,JE-2023-0080,Credit Memo,Officers (Units 101 & 204),MGMT-202308,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-08-01,JE-2023-0080,Credit Memo,Officers (Units 101 & 204),MGMT-202308,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-08-12,JE-2023-0081,Payment,Member Payments Batch,RCPT-202308,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-08-12,JE-2023-0081,Payment,Member Payments Batch,RCPT-202308,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-08-18,JE-2023-0082,Deposit,Batch Bank Deposit,DEP-202308,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-08-18,JE-2023-0082,Deposit,Batch Bank Deposit,DEP-202308,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-08-18,JE-2023-0083,Bill Payment,Harbor Water & Sewer,AUTO-W-202308,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-08-18,JE-2023-0083,Bill Payment,Harbor Water & Sewer,AUTO-W-202308,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-08-18,JE-2023-0084,Bill Payment,Sound Waste Removal,AUTO-T-202308,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-08-18,JE-2023-0084,Bill Payment,Sound Waste Removal,AUTO-T-202308,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-08-18,JE-2023-0085,Bill Payment,Sound Power Utility,AUTO-E-202308,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-08-18,JE-2023-0085,Bill Payment,Sound Power Utility,AUTO-E-202308,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-08-25,JE-2023-0086,Bill Payment,GreenLeaf Landscaping,CHK-202308,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-08-25,JE-2023-0086,Bill Payment,GreenLeaf Landscaping,CHK-202308,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-08-25,JE-2023-0087,Transfer,Reserve Fund Transfer,RTXF-202308,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-08-25,JE-2023-0087,Transfer,Reserve Fund Transfer,RTXF-202308,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-08-25,JE-2023-0088,Journal Entry,Reserve Equity Allocation,REQ-202308,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-08-25,JE-2023-0088,Journal Entry,Reserve Equity Allocation,REQ-202308,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-08-31,JE-2023-0089,Interest,SoundFirst Bank,INT-202308,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-08-31,JE-2023-0089,Interest,SoundFirst Bank,INT-202308,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-09-01,JE-2023-0090,Invoice,All 12 Units,DUES-202309,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Sep 2023),Cleared
+2023-09-01,JE-2023-0090,Invoice,All 12 Units,DUES-202309,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Sep 2023),Cleared
+2023-09-01,JE-2023-0091,Credit Memo,Officers (Units 101 & 204),MGMT-202309,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-09-01,JE-2023-0091,Credit Memo,Officers (Units 101 & 204),MGMT-202309,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-09-12,JE-2023-0092,Payment,Member Payments Batch,RCPT-202309,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-09-12,JE-2023-0092,Payment,Member Payments Batch,RCPT-202309,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-09-18,JE-2023-0093,Deposit,Batch Bank Deposit,DEP-202309,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-09-18,JE-2023-0093,Deposit,Batch Bank Deposit,DEP-202309,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-09-18,JE-2023-0094,Bill Payment,Harbor Water & Sewer,AUTO-W-202309,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-09-18,JE-2023-0094,Bill Payment,Harbor Water & Sewer,AUTO-W-202309,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-09-18,JE-2023-0095,Bill Payment,Sound Waste Removal,AUTO-T-202309,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-09-18,JE-2023-0095,Bill Payment,Sound Waste Removal,AUTO-T-202309,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-09-18,JE-2023-0096,Bill Payment,Sound Power Utility,AUTO-E-202309,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-09-18,JE-2023-0096,Bill Payment,Sound Power Utility,AUTO-E-202309,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-09-25,JE-2023-0097,Bill Payment,GreenLeaf Landscaping,CHK-202309,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-09-25,JE-2023-0097,Bill Payment,GreenLeaf Landscaping,CHK-202309,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-09-25,JE-2023-0098,Transfer,Reserve Fund Transfer,RTXF-202309,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-09-25,JE-2023-0098,Transfer,Reserve Fund Transfer,RTXF-202309,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-09-25,JE-2023-0099,Journal Entry,Reserve Equity Allocation,REQ-202309,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-09-25,JE-2023-0099,Journal Entry,Reserve Equity Allocation,REQ-202309,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-09-30,JE-2023-0100,Interest,SoundFirst Bank,INT-202309,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-09-30,JE-2023-0100,Interest,SoundFirst Bank,INT-202309,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-10-01,JE-2023-0101,Invoice,All 12 Units,DUES-202310,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Oct 2023),Cleared
+2023-10-01,JE-2023-0101,Invoice,All 12 Units,DUES-202310,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Oct 2023),Cleared
+2023-10-01,JE-2023-0102,Credit Memo,Officers (Units 101 & 204),MGMT-202310,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-10-01,JE-2023-0102,Credit Memo,Officers (Units 101 & 204),MGMT-202310,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-10-12,JE-2023-0103,Payment,Member Payments Batch,RCPT-202310,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-10-12,JE-2023-0103,Payment,Member Payments Batch,RCPT-202310,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-10-18,JE-2023-0104,Deposit,Batch Bank Deposit,DEP-202310,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-10-18,JE-2023-0104,Deposit,Batch Bank Deposit,DEP-202310,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-10-18,JE-2023-0105,Bill Payment,Harbor Water & Sewer,AUTO-W-202310,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-10-18,JE-2023-0105,Bill Payment,Harbor Water & Sewer,AUTO-W-202310,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-10-18,JE-2023-0106,Bill Payment,Sound Waste Removal,AUTO-T-202310,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-10-18,JE-2023-0106,Bill Payment,Sound Waste Removal,AUTO-T-202310,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-10-18,JE-2023-0107,Bill Payment,Sound Power Utility,AUTO-E-202310,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-10-18,JE-2023-0107,Bill Payment,Sound Power Utility,AUTO-E-202310,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-10-25,JE-2023-0108,Bill Payment,GreenLeaf Landscaping,CHK-202310,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-10-25,JE-2023-0108,Bill Payment,GreenLeaf Landscaping,CHK-202310,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-10-25,JE-2023-0109,Transfer,Reserve Fund Transfer,RTXF-202310,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-10-25,JE-2023-0109,Transfer,Reserve Fund Transfer,RTXF-202310,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-10-25,JE-2023-0110,Journal Entry,Reserve Equity Allocation,REQ-202310,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-10-25,JE-2023-0110,Journal Entry,Reserve Equity Allocation,REQ-202310,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-10-31,JE-2023-0111,Interest,SoundFirst Bank,INT-202310,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-10-31,JE-2023-0111,Interest,SoundFirst Bank,INT-202310,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-11-01,JE-2023-0112,Invoice,All 12 Units,DUES-202311,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Nov 2023),Cleared
+2023-11-01,JE-2023-0112,Invoice,All 12 Units,DUES-202311,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Nov 2023),Cleared
+2023-11-01,JE-2023-0113,Credit Memo,Officers (Units 101 & 204),MGMT-202311,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-11-01,JE-2023-0113,Credit Memo,Officers (Units 101 & 204),MGMT-202311,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-11-12,JE-2023-0114,Payment,Member Payments Batch,RCPT-202311,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-11-12,JE-2023-0114,Payment,Member Payments Batch,RCPT-202311,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-11-18,JE-2023-0115,Deposit,Batch Bank Deposit,DEP-202311,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-11-18,JE-2023-0115,Deposit,Batch Bank Deposit,DEP-202311,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-11-18,JE-2023-0116,Bill Payment,Harbor Water & Sewer,AUTO-W-202311,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-11-18,JE-2023-0116,Bill Payment,Harbor Water & Sewer,AUTO-W-202311,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-11-18,JE-2023-0117,Bill Payment,Sound Waste Removal,AUTO-T-202311,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-11-18,JE-2023-0117,Bill Payment,Sound Waste Removal,AUTO-T-202311,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-11-18,JE-2023-0118,Bill Payment,Sound Power Utility,AUTO-E-202311,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-11-18,JE-2023-0118,Bill Payment,Sound Power Utility,AUTO-E-202311,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-11-25,JE-2023-0119,Bill Payment,GreenLeaf Landscaping,CHK-202311,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-11-25,JE-2023-0119,Bill Payment,GreenLeaf Landscaping,CHK-202311,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-11-25,JE-2023-0120,Transfer,Reserve Fund Transfer,RTXF-202311,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-11-25,JE-2023-0120,Transfer,Reserve Fund Transfer,RTXF-202311,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-11-25,JE-2023-0121,Journal Entry,Reserve Equity Allocation,REQ-202311,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-11-25,JE-2023-0121,Journal Entry,Reserve Equity Allocation,REQ-202311,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-11-30,JE-2023-0122,Interest,SoundFirst Bank,INT-202311,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-11-30,JE-2023-0122,Interest,SoundFirst Bank,INT-202311,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2023-12-01,JE-2023-0123,Invoice,All 12 Units,DUES-202312,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Dec 2023),Cleared
+2023-12-01,JE-2023-0123,Invoice,All 12 Units,DUES-202312,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Dec 2023),Cleared
+2023-12-01,JE-2023-0124,Credit Memo,Officers (Units 101 & 204),MGMT-202312,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2023-12-01,JE-2023-0124,Credit Memo,Officers (Units 101 & 204),MGMT-202312,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2023-12-12,JE-2023-0125,Payment,Member Payments Batch,RCPT-202312,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2023-12-12,JE-2023-0125,Payment,Member Payments Batch,RCPT-202312,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2023-12-18,JE-2023-0126,Deposit,Batch Bank Deposit,DEP-202312,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2023-12-18,JE-2023-0126,Deposit,Batch Bank Deposit,DEP-202312,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2023-12-18,JE-2023-0127,Bill Payment,Harbor Water & Sewer,AUTO-W-202312,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2023-12-18,JE-2023-0127,Bill Payment,Harbor Water & Sewer,AUTO-W-202312,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2023-12-18,JE-2023-0128,Bill Payment,Sound Waste Removal,AUTO-T-202312,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2023-12-18,JE-2023-0128,Bill Payment,Sound Waste Removal,AUTO-T-202312,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2023-12-18,JE-2023-0129,Bill Payment,Sound Power Utility,AUTO-E-202312,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2023-12-18,JE-2023-0129,Bill Payment,Sound Power Utility,AUTO-E-202312,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2023-12-25,JE-2023-0130,Bill Payment,GreenLeaf Landscaping,CHK-202312,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2023-12-25,JE-2023-0130,Bill Payment,GreenLeaf Landscaping,CHK-202312,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2023-12-25,JE-2023-0131,Transfer,Reserve Fund Transfer,RTXF-202312,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-12-25,JE-2023-0131,Transfer,Reserve Fund Transfer,RTXF-202312,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2023-12-25,JE-2023-0132,Journal Entry,Reserve Equity Allocation,REQ-202312,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2023-12-25,JE-2023-0132,Journal Entry,Reserve Equity Allocation,REQ-202312,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2023-12-25,JE-2023-0133,Bill Payment,Sound Shield HOA Insurance,INS-2023,Prepaid Insurance,14400.00,0.00,Annual master HOA policy 2024,Cleared
+2023-12-25,JE-2023-0133,Bill Payment,Sound Shield HOA Insurance,INS-2023,Operating Checking,0.00,14400.00,Annual master HOA policy 2024,Cleared
+2023-12-31,JE-2023-0134,Interest,SoundFirst Bank,INT-202312,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2023-12-31,JE-2023-0134,Interest,SoundFirst Bank,INT-202312,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-01-01,JE-2024-0135,Invoice,All 12 Units,DUES-202401,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jan 2024),Cleared
+2024-01-01,JE-2024-0135,Invoice,All 12 Units,DUES-202401,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jan 2024),Cleared
+2024-01-01,JE-2024-0136,Credit Memo,Officers (Units 101 & 204),MGMT-202401,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-01-01,JE-2024-0136,Credit Memo,Officers (Units 101 & 204),MGMT-202401,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-01-12,JE-2024-0137,Payment,Member Payments Batch,RCPT-202401,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-01-12,JE-2024-0137,Payment,Member Payments Batch,RCPT-202401,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-01-18,JE-2024-0138,Deposit,Batch Bank Deposit,DEP-202401,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-01-18,JE-2024-0138,Deposit,Batch Bank Deposit,DEP-202401,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-01-18,JE-2024-0139,Bill Payment,Harbor Water & Sewer,AUTO-W-202401,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-01-18,JE-2024-0139,Bill Payment,Harbor Water & Sewer,AUTO-W-202401,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-01-18,JE-2024-0140,Bill Payment,Sound Waste Removal,AUTO-T-202401,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-01-18,JE-2024-0140,Bill Payment,Sound Waste Removal,AUTO-T-202401,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-01-18,JE-2024-0141,Bill Payment,Sound Power Utility,AUTO-E-202401,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-01-18,JE-2024-0141,Bill Payment,Sound Power Utility,AUTO-E-202401,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-01-25,JE-2024-0142,Bill Payment,GreenLeaf Landscaping,CHK-202401,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-01-25,JE-2024-0142,Bill Payment,GreenLeaf Landscaping,CHK-202401,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-01-25,JE-2024-0143,Transfer,Reserve Fund Transfer,RTXF-202401,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-01-25,JE-2024-0143,Transfer,Reserve Fund Transfer,RTXF-202401,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-01-25,JE-2024-0144,Journal Entry,Reserve Equity Allocation,REQ-202401,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-01-25,JE-2024-0144,Journal Entry,Reserve Equity Allocation,REQ-202401,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-01-31,JE-2024-0145,Journal Entry,Insurance Amortization,AMZ-202401,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-01-31,JE-2024-0145,Journal Entry,Insurance Amortization,AMZ-202401,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-01-31,JE-2024-0146,Interest,SoundFirst Bank,INT-202401,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-01-31,JE-2024-0146,Interest,SoundFirst Bank,INT-202401,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-02-01,JE-2024-0147,Invoice,All 12 Units,DUES-202402,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Feb 2024),Cleared
+2024-02-01,JE-2024-0147,Invoice,All 12 Units,DUES-202402,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Feb 2024),Cleared
+2024-02-01,JE-2024-0148,Credit Memo,Officers (Units 101 & 204),MGMT-202402,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-02-01,JE-2024-0148,Credit Memo,Officers (Units 101 & 204),MGMT-202402,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-02-12,JE-2024-0149,Payment,Member Payments Batch,RCPT-202402,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-02-12,JE-2024-0149,Payment,Member Payments Batch,RCPT-202402,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-02-18,JE-2024-0150,Deposit,Batch Bank Deposit,DEP-202402,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-02-18,JE-2024-0150,Deposit,Batch Bank Deposit,DEP-202402,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-02-18,JE-2024-0151,Bill Payment,Harbor Water & Sewer,AUTO-W-202402,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-02-18,JE-2024-0151,Bill Payment,Harbor Water & Sewer,AUTO-W-202402,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-02-18,JE-2024-0152,Bill Payment,Sound Waste Removal,AUTO-T-202402,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-02-18,JE-2024-0152,Bill Payment,Sound Waste Removal,AUTO-T-202402,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-02-18,JE-2024-0153,Bill Payment,Sound Power Utility,AUTO-E-202402,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-02-18,JE-2024-0153,Bill Payment,Sound Power Utility,AUTO-E-202402,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-02-25,JE-2024-0154,Bill Payment,GreenLeaf Landscaping,CHK-202402,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-02-25,JE-2024-0154,Bill Payment,GreenLeaf Landscaping,CHK-202402,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-02-25,JE-2024-0155,Transfer,Reserve Fund Transfer,RTXF-202402,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-02-25,JE-2024-0155,Transfer,Reserve Fund Transfer,RTXF-202402,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-02-25,JE-2024-0156,Journal Entry,Reserve Equity Allocation,REQ-202402,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-02-25,JE-2024-0156,Journal Entry,Reserve Equity Allocation,REQ-202402,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-02-29,JE-2024-0157,Journal Entry,Insurance Amortization,AMZ-202402,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-02-29,JE-2024-0157,Journal Entry,Insurance Amortization,AMZ-202402,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-02-29,JE-2024-0158,Interest,SoundFirst Bank,INT-202402,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-02-29,JE-2024-0158,Interest,SoundFirst Bank,INT-202402,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-03-01,JE-2024-0159,Invoice,All 12 Units,DUES-202403,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Mar 2024),Cleared
+2024-03-01,JE-2024-0159,Invoice,All 12 Units,DUES-202403,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Mar 2024),Cleared
+2024-03-01,JE-2024-0160,Credit Memo,Officers (Units 101 & 204),MGMT-202403,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-03-01,JE-2024-0160,Credit Memo,Officers (Units 101 & 204),MGMT-202403,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-03-12,JE-2024-0161,Payment,Member Payments Batch,RCPT-202403,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-03-12,JE-2024-0161,Payment,Member Payments Batch,RCPT-202403,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-03-18,JE-2024-0162,Deposit,Batch Bank Deposit,DEP-202403,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-03-18,JE-2024-0162,Deposit,Batch Bank Deposit,DEP-202403,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-03-18,JE-2024-0163,Bill Payment,Harbor Water & Sewer,AUTO-W-202403,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-03-18,JE-2024-0163,Bill Payment,Harbor Water & Sewer,AUTO-W-202403,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-03-18,JE-2024-0164,Bill Payment,Sound Waste Removal,AUTO-T-202403,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-03-18,JE-2024-0164,Bill Payment,Sound Waste Removal,AUTO-T-202403,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-03-18,JE-2024-0165,Bill Payment,Sound Power Utility,AUTO-E-202403,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-03-18,JE-2024-0165,Bill Payment,Sound Power Utility,AUTO-E-202403,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-03-25,JE-2024-0166,Bill Payment,GreenLeaf Landscaping,CHK-202403,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-03-25,JE-2024-0166,Bill Payment,GreenLeaf Landscaping,CHK-202403,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-03-25,JE-2024-0167,Transfer,Reserve Fund Transfer,RTXF-202403,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-03-25,JE-2024-0167,Transfer,Reserve Fund Transfer,RTXF-202403,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-03-25,JE-2024-0168,Journal Entry,Reserve Equity Allocation,REQ-202403,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-03-25,JE-2024-0168,Journal Entry,Reserve Equity Allocation,REQ-202403,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-03-31,JE-2024-0169,Journal Entry,Insurance Amortization,AMZ-202403,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-03-31,JE-2024-0169,Journal Entry,Insurance Amortization,AMZ-202403,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-03-31,JE-2024-0170,Interest,SoundFirst Bank,INT-202403,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-03-31,JE-2024-0170,Interest,SoundFirst Bank,INT-202403,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-04-01,JE-2024-0171,Invoice,All 12 Units,DUES-202404,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Apr 2024),Cleared
+2024-04-01,JE-2024-0171,Invoice,All 12 Units,DUES-202404,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Apr 2024),Cleared
+2024-04-01,JE-2024-0172,Credit Memo,Officers (Units 101 & 204),MGMT-202404,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-04-01,JE-2024-0172,Credit Memo,Officers (Units 101 & 204),MGMT-202404,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-04-12,JE-2024-0173,Payment,Member Payments Batch,RCPT-202404,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-04-12,JE-2024-0173,Payment,Member Payments Batch,RCPT-202404,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-04-18,JE-2024-0174,Deposit,Batch Bank Deposit,DEP-202404,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-04-18,JE-2024-0174,Deposit,Batch Bank Deposit,DEP-202404,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-04-18,JE-2024-0175,Bill Payment,Harbor Water & Sewer,AUTO-W-202404,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-04-18,JE-2024-0175,Bill Payment,Harbor Water & Sewer,AUTO-W-202404,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-04-18,JE-2024-0176,Bill Payment,Sound Waste Removal,AUTO-T-202404,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-04-18,JE-2024-0176,Bill Payment,Sound Waste Removal,AUTO-T-202404,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-04-18,JE-2024-0177,Bill Payment,Sound Power Utility,AUTO-E-202404,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-04-18,JE-2024-0177,Bill Payment,Sound Power Utility,AUTO-E-202404,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-04-25,JE-2024-0178,Bill Payment,GreenLeaf Landscaping,CHK-202404,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-04-25,JE-2024-0178,Bill Payment,GreenLeaf Landscaping,CHK-202404,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-04-25,JE-2024-0179,Transfer,Reserve Fund Transfer,RTXF-202404,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-04-25,JE-2024-0179,Transfer,Reserve Fund Transfer,RTXF-202404,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-04-25,JE-2024-0180,Journal Entry,Reserve Equity Allocation,REQ-202404,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-04-25,JE-2024-0180,Journal Entry,Reserve Equity Allocation,REQ-202404,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-04-30,JE-2024-0181,Journal Entry,Insurance Amortization,AMZ-202404,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-04-30,JE-2024-0181,Journal Entry,Insurance Amortization,AMZ-202404,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-04-30,JE-2024-0182,Interest,SoundFirst Bank,INT-202404,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-04-30,JE-2024-0182,Interest,SoundFirst Bank,INT-202404,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-05-01,JE-2024-0183,Invoice,All 12 Units,DUES-202405,Member Assessments Receivable,4620.00,0.00,Monthly assessments (May 2024),Cleared
+2024-05-01,JE-2024-0183,Invoice,All 12 Units,DUES-202405,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (May 2024),Cleared
+2024-05-01,JE-2024-0184,Credit Memo,Officers (Units 101 & 204),MGMT-202405,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-05-01,JE-2024-0184,Credit Memo,Officers (Units 101 & 204),MGMT-202405,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-05-12,JE-2024-0185,Payment,Member Payments Batch,RCPT-202405,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-05-12,JE-2024-0185,Payment,Member Payments Batch,RCPT-202405,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-05-18,JE-2024-0186,Deposit,Batch Bank Deposit,DEP-202405,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-05-18,JE-2024-0186,Deposit,Batch Bank Deposit,DEP-202405,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-05-18,JE-2024-0187,Bill Payment,Harbor Water & Sewer,AUTO-W-202405,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-05-18,JE-2024-0187,Bill Payment,Harbor Water & Sewer,AUTO-W-202405,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-05-18,JE-2024-0188,Bill Payment,Sound Waste Removal,AUTO-T-202405,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-05-18,JE-2024-0188,Bill Payment,Sound Waste Removal,AUTO-T-202405,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-05-18,JE-2024-0189,Bill Payment,Sound Power Utility,AUTO-E-202405,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-05-18,JE-2024-0189,Bill Payment,Sound Power Utility,AUTO-E-202405,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-05-25,JE-2024-0190,Bill Payment,GreenLeaf Landscaping,CHK-202405,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-05-25,JE-2024-0190,Bill Payment,GreenLeaf Landscaping,CHK-202405,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-05-25,JE-2024-0191,Transfer,Reserve Fund Transfer,RTXF-202405,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-05-25,JE-2024-0191,Transfer,Reserve Fund Transfer,RTXF-202405,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-05-25,JE-2024-0192,Journal Entry,Reserve Equity Allocation,REQ-202405,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-05-25,JE-2024-0192,Journal Entry,Reserve Equity Allocation,REQ-202405,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-05-31,JE-2024-0193,Journal Entry,Insurance Amortization,AMZ-202405,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-05-31,JE-2024-0193,Journal Entry,Insurance Amortization,AMZ-202405,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-05-31,JE-2024-0194,Interest,SoundFirst Bank,INT-202405,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-05-31,JE-2024-0194,Interest,SoundFirst Bank,INT-202405,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-06-01,JE-2024-0195,Invoice,All 12 Units,DUES-202406,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jun 2024),Cleared
+2024-06-01,JE-2024-0195,Invoice,All 12 Units,DUES-202406,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jun 2024),Cleared
+2024-06-01,JE-2024-0196,Credit Memo,Officers (Units 101 & 204),MGMT-202406,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-06-01,JE-2024-0196,Credit Memo,Officers (Units 101 & 204),MGMT-202406,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-06-12,JE-2024-0197,Payment,Member Payments Batch,RCPT-202406,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-06-12,JE-2024-0197,Payment,Member Payments Batch,RCPT-202406,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-06-18,JE-2024-0198,Deposit,Batch Bank Deposit,DEP-202406,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-06-18,JE-2024-0198,Deposit,Batch Bank Deposit,DEP-202406,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-06-18,JE-2024-0199,Bill Payment,Harbor Water & Sewer,AUTO-W-202406,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-06-18,JE-2024-0199,Bill Payment,Harbor Water & Sewer,AUTO-W-202406,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-06-18,JE-2024-0200,Bill Payment,Sound Waste Removal,AUTO-T-202406,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-06-18,JE-2024-0200,Bill Payment,Sound Waste Removal,AUTO-T-202406,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-06-18,JE-2024-0201,Bill Payment,Sound Power Utility,AUTO-E-202406,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-06-18,JE-2024-0201,Bill Payment,Sound Power Utility,AUTO-E-202406,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-06-25,JE-2024-0202,Bill Payment,GreenLeaf Landscaping,CHK-202406,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-06-25,JE-2024-0202,Bill Payment,GreenLeaf Landscaping,CHK-202406,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-06-25,JE-2024-0203,Transfer,Reserve Fund Transfer,RTXF-202406,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-06-25,JE-2024-0203,Transfer,Reserve Fund Transfer,RTXF-202406,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-06-25,JE-2024-0204,Journal Entry,Reserve Equity Allocation,REQ-202406,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-06-25,JE-2024-0204,Journal Entry,Reserve Equity Allocation,REQ-202406,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-06-30,JE-2024-0205,Journal Entry,Insurance Amortization,AMZ-202406,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-06-30,JE-2024-0205,Journal Entry,Insurance Amortization,AMZ-202406,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-06-30,JE-2024-0206,Interest,SoundFirst Bank,INT-202406,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-06-30,JE-2024-0206,Interest,SoundFirst Bank,INT-202406,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-07-01,JE-2024-0207,Invoice,All 12 Units,DUES-202407,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jul 2024),Cleared
+2024-07-01,JE-2024-0207,Invoice,All 12 Units,DUES-202407,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jul 2024),Cleared
+2024-07-01,JE-2024-0208,Credit Memo,Officers (Units 101 & 204),MGMT-202407,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-07-01,JE-2024-0208,Credit Memo,Officers (Units 101 & 204),MGMT-202407,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-07-12,JE-2024-0209,Payment,Member Payments Batch,RCPT-202407,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-07-12,JE-2024-0209,Payment,Member Payments Batch,RCPT-202407,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-07-18,JE-2024-0210,Deposit,Batch Bank Deposit,DEP-202407,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-07-18,JE-2024-0210,Deposit,Batch Bank Deposit,DEP-202407,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-07-18,JE-2024-0211,Bill Payment,Harbor Water & Sewer,AUTO-W-202407,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-07-18,JE-2024-0211,Bill Payment,Harbor Water & Sewer,AUTO-W-202407,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-07-18,JE-2024-0212,Bill Payment,Sound Waste Removal,AUTO-T-202407,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-07-18,JE-2024-0212,Bill Payment,Sound Waste Removal,AUTO-T-202407,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-07-18,JE-2024-0213,Bill Payment,Sound Power Utility,AUTO-E-202407,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-07-18,JE-2024-0213,Bill Payment,Sound Power Utility,AUTO-E-202407,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-07-25,JE-2024-0214,Bill Payment,GreenLeaf Landscaping,CHK-202407,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-07-25,JE-2024-0214,Bill Payment,GreenLeaf Landscaping,CHK-202407,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-07-25,JE-2024-0215,Transfer,Reserve Fund Transfer,RTXF-202407,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-07-25,JE-2024-0215,Transfer,Reserve Fund Transfer,RTXF-202407,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-07-25,JE-2024-0216,Journal Entry,Reserve Equity Allocation,REQ-202407,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-07-25,JE-2024-0216,Journal Entry,Reserve Equity Allocation,REQ-202407,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-07-31,JE-2024-0217,Journal Entry,Insurance Amortization,AMZ-202407,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-07-31,JE-2024-0217,Journal Entry,Insurance Amortization,AMZ-202407,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-07-31,JE-2024-0218,Interest,SoundFirst Bank,INT-202407,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-07-31,JE-2024-0218,Interest,SoundFirst Bank,INT-202407,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-08-01,JE-2024-0219,Invoice,All 12 Units,DUES-202408,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Aug 2024),Cleared
+2024-08-01,JE-2024-0219,Invoice,All 12 Units,DUES-202408,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Aug 2024),Cleared
+2024-08-01,JE-2024-0220,Credit Memo,Officers (Units 101 & 204),MGMT-202408,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-08-01,JE-2024-0220,Credit Memo,Officers (Units 101 & 204),MGMT-202408,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-08-12,JE-2024-0221,Payment,Member Payments Batch,RCPT-202408,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-08-12,JE-2024-0221,Payment,Member Payments Batch,RCPT-202408,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-08-18,JE-2024-0222,Deposit,Batch Bank Deposit,DEP-202408,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-08-18,JE-2024-0222,Deposit,Batch Bank Deposit,DEP-202408,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-08-18,JE-2024-0223,Bill Payment,Harbor Water & Sewer,AUTO-W-202408,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-08-18,JE-2024-0223,Bill Payment,Harbor Water & Sewer,AUTO-W-202408,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-08-18,JE-2024-0224,Bill Payment,Sound Waste Removal,AUTO-T-202408,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-08-18,JE-2024-0224,Bill Payment,Sound Waste Removal,AUTO-T-202408,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-08-18,JE-2024-0225,Bill Payment,Sound Power Utility,AUTO-E-202408,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-08-18,JE-2024-0225,Bill Payment,Sound Power Utility,AUTO-E-202408,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-08-19,JE-2024-0557,Check,Legacy Key Copy Co,2109,Office Supplies & Reimbursements,35.50,0.00,Spare gate keys (STALE UNCLEARED CHECK),Uncleared
+2024-08-19,JE-2024-0557,Check,Legacy Key Copy Co,2109,Operating Checking,0.00,35.50,Spare gate keys (STALE UNCLEARED CHECK),Uncleared
+2024-08-25,JE-2024-0226,Bill Payment,GreenLeaf Landscaping,CHK-202408,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-08-25,JE-2024-0226,Bill Payment,GreenLeaf Landscaping,CHK-202408,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-08-25,JE-2024-0227,Transfer,Reserve Fund Transfer,RTXF-202408,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-08-25,JE-2024-0227,Transfer,Reserve Fund Transfer,RTXF-202408,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-08-25,JE-2024-0228,Journal Entry,Reserve Equity Allocation,REQ-202408,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-08-25,JE-2024-0228,Journal Entry,Reserve Equity Allocation,REQ-202408,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-08-31,JE-2024-0229,Journal Entry,Insurance Amortization,AMZ-202408,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-08-31,JE-2024-0229,Journal Entry,Insurance Amortization,AMZ-202408,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-08-31,JE-2024-0230,Interest,SoundFirst Bank,INT-202408,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-08-31,JE-2024-0230,Interest,SoundFirst Bank,INT-202408,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-09-01,JE-2024-0231,Invoice,All 12 Units,DUES-202409,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Sep 2024),Cleared
+2024-09-01,JE-2024-0231,Invoice,All 12 Units,DUES-202409,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Sep 2024),Cleared
+2024-09-01,JE-2024-0232,Credit Memo,Officers (Units 101 & 204),MGMT-202409,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-09-01,JE-2024-0232,Credit Memo,Officers (Units 101 & 204),MGMT-202409,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-09-12,JE-2024-0233,Payment,Member Payments Batch,RCPT-202409,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-09-12,JE-2024-0233,Payment,Member Payments Batch,RCPT-202409,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-09-18,JE-2024-0234,Deposit,Batch Bank Deposit,DEP-202409,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-09-18,JE-2024-0234,Deposit,Batch Bank Deposit,DEP-202409,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-09-18,JE-2024-0235,Bill Payment,Harbor Water & Sewer,AUTO-W-202409,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-09-18,JE-2024-0235,Bill Payment,Harbor Water & Sewer,AUTO-W-202409,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-09-18,JE-2024-0236,Bill Payment,Sound Waste Removal,AUTO-T-202409,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-09-18,JE-2024-0236,Bill Payment,Sound Waste Removal,AUTO-T-202409,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-09-18,JE-2024-0237,Bill Payment,Sound Power Utility,AUTO-E-202409,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-09-18,JE-2024-0237,Bill Payment,Sound Power Utility,AUTO-E-202409,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-09-25,JE-2024-0238,Bill Payment,GreenLeaf Landscaping,CHK-202409,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-09-25,JE-2024-0238,Bill Payment,GreenLeaf Landscaping,CHK-202409,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-09-25,JE-2024-0239,Transfer,Reserve Fund Transfer,RTXF-202409,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-09-25,JE-2024-0239,Transfer,Reserve Fund Transfer,RTXF-202409,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-09-25,JE-2024-0240,Journal Entry,Reserve Equity Allocation,REQ-202409,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-09-25,JE-2024-0240,Journal Entry,Reserve Equity Allocation,REQ-202409,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-09-30,JE-2024-0241,Journal Entry,Insurance Amortization,AMZ-202409,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-09-30,JE-2024-0241,Journal Entry,Insurance Amortization,AMZ-202409,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-09-30,JE-2024-0242,Interest,SoundFirst Bank,INT-202409,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-09-30,JE-2024-0242,Interest,SoundFirst Bank,INT-202409,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-10-01,JE-2024-0243,Invoice,All 12 Units,DUES-202410,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Oct 2024),Cleared
+2024-10-01,JE-2024-0243,Invoice,All 12 Units,DUES-202410,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Oct 2024),Cleared
+2024-10-01,JE-2024-0244,Credit Memo,Officers (Units 101 & 204),MGMT-202410,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-10-01,JE-2024-0244,Credit Memo,Officers (Units 101 & 204),MGMT-202410,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-10-12,JE-2024-0245,Payment,Member Payments Batch,RCPT-202410,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-10-12,JE-2024-0245,Payment,Member Payments Batch,RCPT-202410,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-10-18,JE-2024-0246,Deposit,Batch Bank Deposit,DEP-202410,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-10-18,JE-2024-0246,Deposit,Batch Bank Deposit,DEP-202410,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-10-18,JE-2024-0247,Bill Payment,Harbor Water & Sewer,AUTO-W-202410,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-10-18,JE-2024-0247,Bill Payment,Harbor Water & Sewer,AUTO-W-202410,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-10-18,JE-2024-0248,Bill Payment,Sound Waste Removal,AUTO-T-202410,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-10-18,JE-2024-0248,Bill Payment,Sound Waste Removal,AUTO-T-202410,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-10-18,JE-2024-0249,Bill Payment,Sound Power Utility,AUTO-E-202410,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-10-18,JE-2024-0249,Bill Payment,Sound Power Utility,AUTO-E-202410,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-10-25,JE-2024-0250,Bill Payment,GreenLeaf Landscaping,CHK-202410,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-10-25,JE-2024-0250,Bill Payment,GreenLeaf Landscaping,CHK-202410,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-10-25,JE-2024-0251,Transfer,Reserve Fund Transfer,RTXF-202410,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-10-25,JE-2024-0251,Transfer,Reserve Fund Transfer,RTXF-202410,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-10-25,JE-2024-0252,Journal Entry,Reserve Equity Allocation,REQ-202410,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-10-25,JE-2024-0252,Journal Entry,Reserve Equity Allocation,REQ-202410,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-10-31,JE-2024-0253,Journal Entry,Insurance Amortization,AMZ-202410,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-10-31,JE-2024-0253,Journal Entry,Insurance Amortization,AMZ-202410,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-10-31,JE-2024-0254,Interest,SoundFirst Bank,INT-202410,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-10-31,JE-2024-0254,Interest,SoundFirst Bank,INT-202410,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-11-01,JE-2024-0255,Invoice,All 12 Units,DUES-202411,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Nov 2024),Cleared
+2024-11-01,JE-2024-0255,Invoice,All 12 Units,DUES-202411,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Nov 2024),Cleared
+2024-11-01,JE-2024-0256,Credit Memo,Officers (Units 101 & 204),MGMT-202411,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-11-01,JE-2024-0256,Credit Memo,Officers (Units 101 & 204),MGMT-202411,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-11-12,JE-2024-0257,Payment,Member Payments Batch,RCPT-202411,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-11-12,JE-2024-0257,Payment,Member Payments Batch,RCPT-202411,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-11-18,JE-2024-0258,Deposit,Batch Bank Deposit,DEP-202411,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-11-18,JE-2024-0258,Deposit,Batch Bank Deposit,DEP-202411,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-11-18,JE-2024-0259,Bill Payment,Harbor Water & Sewer,AUTO-W-202411,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-11-18,JE-2024-0259,Bill Payment,Harbor Water & Sewer,AUTO-W-202411,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-11-18,JE-2024-0260,Bill Payment,Sound Waste Removal,AUTO-T-202411,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-11-18,JE-2024-0260,Bill Payment,Sound Waste Removal,AUTO-T-202411,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-11-18,JE-2024-0261,Bill Payment,Sound Power Utility,AUTO-E-202411,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-11-18,JE-2024-0261,Bill Payment,Sound Power Utility,AUTO-E-202411,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-11-25,JE-2024-0262,Bill Payment,GreenLeaf Landscaping,CHK-202411,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-11-25,JE-2024-0262,Bill Payment,GreenLeaf Landscaping,CHK-202411,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-11-25,JE-2024-0263,Transfer,Reserve Fund Transfer,RTXF-202411,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-11-25,JE-2024-0263,Transfer,Reserve Fund Transfer,RTXF-202411,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-11-25,JE-2024-0264,Journal Entry,Reserve Equity Allocation,REQ-202411,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-11-25,JE-2024-0264,Journal Entry,Reserve Equity Allocation,REQ-202411,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-11-30,JE-2024-0265,Journal Entry,Insurance Amortization,AMZ-202411,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-11-30,JE-2024-0265,Journal Entry,Insurance Amortization,AMZ-202411,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-11-30,JE-2024-0266,Interest,SoundFirst Bank,INT-202411,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-11-30,JE-2024-0266,Interest,SoundFirst Bank,INT-202411,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2024-12-01,JE-2024-0267,Invoice,All 12 Units,DUES-202412,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Dec 2024),Cleared
+2024-12-01,JE-2024-0267,Invoice,All 12 Units,DUES-202412,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Dec 2024),Cleared
+2024-12-01,JE-2024-0268,Credit Memo,Officers (Units 101 & 204),MGMT-202412,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2024-12-01,JE-2024-0268,Credit Memo,Officers (Units 101 & 204),MGMT-202412,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2024-12-12,JE-2024-0269,Payment,Member Payments Batch,RCPT-202412,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2024-12-12,JE-2024-0269,Payment,Member Payments Batch,RCPT-202412,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2024-12-18,JE-2024-0270,Deposit,Batch Bank Deposit,DEP-202412,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2024-12-18,JE-2024-0270,Deposit,Batch Bank Deposit,DEP-202412,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2024-12-18,JE-2024-0271,Bill Payment,Harbor Water & Sewer,AUTO-W-202412,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2024-12-18,JE-2024-0271,Bill Payment,Harbor Water & Sewer,AUTO-W-202412,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2024-12-18,JE-2024-0272,Bill Payment,Sound Waste Removal,AUTO-T-202412,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2024-12-18,JE-2024-0272,Bill Payment,Sound Waste Removal,AUTO-T-202412,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2024-12-18,JE-2024-0273,Bill Payment,Sound Power Utility,AUTO-E-202412,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2024-12-18,JE-2024-0273,Bill Payment,Sound Power Utility,AUTO-E-202412,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2024-12-25,JE-2024-0274,Bill Payment,GreenLeaf Landscaping,CHK-202412,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2024-12-25,JE-2024-0274,Bill Payment,GreenLeaf Landscaping,CHK-202412,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2024-12-25,JE-2024-0275,Transfer,Reserve Fund Transfer,RTXF-202412,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-12-25,JE-2024-0275,Transfer,Reserve Fund Transfer,RTXF-202412,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2024-12-25,JE-2024-0276,Journal Entry,Reserve Equity Allocation,REQ-202412,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2024-12-25,JE-2024-0276,Journal Entry,Reserve Equity Allocation,REQ-202412,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2024-12-25,JE-2024-0277,Bill Payment,Sound Shield HOA Insurance,INS-2024,Prepaid Insurance,14400.00,0.00,Annual master HOA policy 2025,Cleared
+2024-12-25,JE-2024-0277,Bill Payment,Sound Shield HOA Insurance,INS-2024,Operating Checking,0.00,14400.00,Annual master HOA policy 2025,Cleared
+2024-12-31,JE-2024-0278,Journal Entry,Insurance Amortization,AMZ-202412,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-12-31,JE-2024-0278,Journal Entry,Insurance Amortization,AMZ-202412,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2024-12-31,JE-2024-0279,Interest,SoundFirst Bank,INT-202412,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2024-12-31,JE-2024-0279,Interest,SoundFirst Bank,INT-202412,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-01-01,JE-2025-0280,Invoice,All 12 Units,DUES-202501,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jan 2025),Cleared
+2025-01-01,JE-2025-0280,Invoice,All 12 Units,DUES-202501,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jan 2025),Cleared
+2025-01-01,JE-2025-0281,Credit Memo,Officers (Units 101 & 204),MGMT-202501,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-01-01,JE-2025-0281,Credit Memo,Officers (Units 101 & 204),MGMT-202501,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-01-12,JE-2025-0282,Payment,Member Payments Batch,RCPT-202501,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-01-12,JE-2025-0282,Payment,Member Payments Batch,RCPT-202501,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-01-18,JE-2025-0283,Deposit,Batch Bank Deposit,DEP-202501,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-01-18,JE-2025-0283,Deposit,Batch Bank Deposit,DEP-202501,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-01-18,JE-2025-0284,Bill Payment,Harbor Water & Sewer,AUTO-W-202501,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-01-18,JE-2025-0284,Bill Payment,Harbor Water & Sewer,AUTO-W-202501,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-01-18,JE-2025-0285,Bill Payment,Sound Waste Removal,AUTO-T-202501,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-01-18,JE-2025-0285,Bill Payment,Sound Waste Removal,AUTO-T-202501,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-01-18,JE-2025-0286,Bill Payment,Sound Power Utility,AUTO-E-202501,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-01-18,JE-2025-0286,Bill Payment,Sound Power Utility,AUTO-E-202501,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-01-25,JE-2025-0287,Bill Payment,GreenLeaf Landscaping,CHK-202501,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-01-25,JE-2025-0287,Bill Payment,GreenLeaf Landscaping,CHK-202501,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-01-25,JE-2025-0288,Transfer,Reserve Fund Transfer,RTXF-202501,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-01-25,JE-2025-0288,Transfer,Reserve Fund Transfer,RTXF-202501,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-01-25,JE-2025-0289,Journal Entry,Reserve Equity Allocation,REQ-202501,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-01-25,JE-2025-0289,Journal Entry,Reserve Equity Allocation,REQ-202501,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-01-31,JE-2025-0290,Journal Entry,Insurance Amortization,AMZ-202501,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-01-31,JE-2025-0290,Journal Entry,Insurance Amortization,AMZ-202501,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-01-31,JE-2025-0291,Interest,SoundFirst Bank,INT-202501,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-01-31,JE-2025-0291,Interest,SoundFirst Bank,INT-202501,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-02-01,JE-2025-0292,Invoice,All 12 Units,DUES-202502,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Feb 2025),Cleared
+2025-02-01,JE-2025-0292,Invoice,All 12 Units,DUES-202502,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Feb 2025),Cleared
+2025-02-01,JE-2025-0293,Credit Memo,Officers (Units 101 & 204),MGMT-202502,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-02-01,JE-2025-0293,Credit Memo,Officers (Units 101 & 204),MGMT-202502,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-02-12,JE-2025-0294,Payment,Member Payments Batch,RCPT-202502,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-02-12,JE-2025-0294,Payment,Member Payments Batch,RCPT-202502,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-02-18,JE-2025-0295,Deposit,Batch Bank Deposit,DEP-202502,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-02-18,JE-2025-0295,Deposit,Batch Bank Deposit,DEP-202502,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-02-18,JE-2025-0296,Bill Payment,Harbor Water & Sewer,AUTO-W-202502,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-02-18,JE-2025-0296,Bill Payment,Harbor Water & Sewer,AUTO-W-202502,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-02-18,JE-2025-0297,Bill Payment,Sound Waste Removal,AUTO-T-202502,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-02-18,JE-2025-0297,Bill Payment,Sound Waste Removal,AUTO-T-202502,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-02-18,JE-2025-0298,Bill Payment,Sound Power Utility,AUTO-E-202502,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-02-18,JE-2025-0298,Bill Payment,Sound Power Utility,AUTO-E-202502,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-02-25,JE-2025-0299,Bill Payment,GreenLeaf Landscaping,CHK-202502,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-02-25,JE-2025-0299,Bill Payment,GreenLeaf Landscaping,CHK-202502,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-02-25,JE-2025-0300,Transfer,Reserve Fund Transfer,RTXF-202502,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-02-25,JE-2025-0300,Transfer,Reserve Fund Transfer,RTXF-202502,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-02-25,JE-2025-0301,Journal Entry,Reserve Equity Allocation,REQ-202502,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-02-25,JE-2025-0301,Journal Entry,Reserve Equity Allocation,REQ-202502,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-02-28,JE-2025-0302,Journal Entry,Insurance Amortization,AMZ-202502,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-02-28,JE-2025-0302,Journal Entry,Insurance Amortization,AMZ-202502,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-02-28,JE-2025-0303,Interest,SoundFirst Bank,INT-202502,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-02-28,JE-2025-0303,Interest,SoundFirst Bank,INT-202502,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-03-01,JE-2025-0304,Invoice,All 12 Units,DUES-202503,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Mar 2025),Cleared
+2025-03-01,JE-2025-0304,Invoice,All 12 Units,DUES-202503,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Mar 2025),Cleared
+2025-03-01,JE-2025-0305,Credit Memo,Officers (Units 101 & 204),MGMT-202503,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-03-01,JE-2025-0305,Credit Memo,Officers (Units 101 & 204),MGMT-202503,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-03-12,JE-2025-0306,Payment,Member Payments Batch,RCPT-202503,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-03-12,JE-2025-0306,Payment,Member Payments Batch,RCPT-202503,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-03-18,JE-2025-0307,Deposit,Batch Bank Deposit,DEP-202503,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-03-18,JE-2025-0307,Deposit,Batch Bank Deposit,DEP-202503,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-03-18,JE-2025-0308,Bill Payment,Harbor Water & Sewer,AUTO-W-202503,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-03-18,JE-2025-0308,Bill Payment,Harbor Water & Sewer,AUTO-W-202503,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-03-18,JE-2025-0309,Bill Payment,Sound Waste Removal,AUTO-T-202503,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-03-18,JE-2025-0309,Bill Payment,Sound Waste Removal,AUTO-T-202503,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-03-18,JE-2025-0310,Bill Payment,Sound Power Utility,AUTO-E-202503,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-03-18,JE-2025-0310,Bill Payment,Sound Power Utility,AUTO-E-202503,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-03-25,JE-2025-0311,Bill Payment,GreenLeaf Landscaping,CHK-202503,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-03-25,JE-2025-0311,Bill Payment,GreenLeaf Landscaping,CHK-202503,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-03-25,JE-2025-0312,Transfer,Reserve Fund Transfer,RTXF-202503,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-03-25,JE-2025-0312,Transfer,Reserve Fund Transfer,RTXF-202503,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-03-25,JE-2025-0313,Journal Entry,Reserve Equity Allocation,REQ-202503,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-03-25,JE-2025-0313,Journal Entry,Reserve Equity Allocation,REQ-202503,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-03-31,JE-2025-0314,Journal Entry,Insurance Amortization,AMZ-202503,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-03-31,JE-2025-0314,Journal Entry,Insurance Amortization,AMZ-202503,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-03-31,JE-2025-0315,Interest,SoundFirst Bank,INT-202503,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-03-31,JE-2025-0315,Interest,SoundFirst Bank,INT-202503,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-04-01,JE-2025-0316,Invoice,All 12 Units,DUES-202504,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Apr 2025),Cleared
+2025-04-01,JE-2025-0316,Invoice,All 12 Units,DUES-202504,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Apr 2025),Cleared
+2025-04-01,JE-2025-0317,Credit Memo,Officers (Units 101 & 204),MGMT-202504,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-04-01,JE-2025-0317,Credit Memo,Officers (Units 101 & 204),MGMT-202504,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-04-12,JE-2025-0318,Payment,Member Payments Batch,RCPT-202504,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-04-12,JE-2025-0318,Payment,Member Payments Batch,RCPT-202504,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-04-18,JE-2025-0319,Deposit,Batch Bank Deposit,DEP-202504,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-04-18,JE-2025-0319,Deposit,Batch Bank Deposit,DEP-202504,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-04-18,JE-2025-0320,Bill Payment,Harbor Water & Sewer,AUTO-W-202504,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-04-18,JE-2025-0320,Bill Payment,Harbor Water & Sewer,AUTO-W-202504,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-04-18,JE-2025-0321,Bill Payment,Sound Waste Removal,AUTO-T-202504,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-04-18,JE-2025-0321,Bill Payment,Sound Waste Removal,AUTO-T-202504,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-04-18,JE-2025-0322,Bill Payment,Sound Power Utility,AUTO-E-202504,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-04-18,JE-2025-0322,Bill Payment,Sound Power Utility,AUTO-E-202504,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-04-25,JE-2025-0323,Bill Payment,GreenLeaf Landscaping,CHK-202504,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-04-25,JE-2025-0323,Bill Payment,GreenLeaf Landscaping,CHK-202504,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-04-25,JE-2025-0324,Transfer,Reserve Fund Transfer,RTXF-202504,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-04-25,JE-2025-0324,Transfer,Reserve Fund Transfer,RTXF-202504,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-04-25,JE-2025-0325,Journal Entry,Reserve Equity Allocation,REQ-202504,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-04-25,JE-2025-0325,Journal Entry,Reserve Equity Allocation,REQ-202504,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-04-30,JE-2025-0326,Journal Entry,Insurance Amortization,AMZ-202504,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-04-30,JE-2025-0326,Journal Entry,Insurance Amortization,AMZ-202504,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-04-30,JE-2025-0327,Interest,SoundFirst Bank,INT-202504,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-04-30,JE-2025-0327,Interest,SoundFirst Bank,INT-202504,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-05-01,JE-2025-0328,Invoice,All 12 Units,DUES-202505,Member Assessments Receivable,4620.00,0.00,Monthly assessments (May 2025),Cleared
+2025-05-01,JE-2025-0328,Invoice,All 12 Units,DUES-202505,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (May 2025),Cleared
+2025-05-01,JE-2025-0329,Credit Memo,Officers (Units 101 & 204),MGMT-202505,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-05-01,JE-2025-0329,Credit Memo,Officers (Units 101 & 204),MGMT-202505,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-05-12,JE-2025-0330,Payment,Member Payments Batch,RCPT-202505,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-05-12,JE-2025-0330,Payment,Member Payments Batch,RCPT-202505,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-05-18,JE-2025-0331,Deposit,Batch Bank Deposit,DEP-202505,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-05-18,JE-2025-0331,Deposit,Batch Bank Deposit,DEP-202505,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-05-18,JE-2025-0332,Bill Payment,Harbor Water & Sewer,AUTO-W-202505,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-05-18,JE-2025-0332,Bill Payment,Harbor Water & Sewer,AUTO-W-202505,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-05-18,JE-2025-0333,Bill Payment,Sound Waste Removal,AUTO-T-202505,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-05-18,JE-2025-0333,Bill Payment,Sound Waste Removal,AUTO-T-202505,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-05-18,JE-2025-0334,Bill Payment,Sound Power Utility,AUTO-E-202505,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-05-18,JE-2025-0334,Bill Payment,Sound Power Utility,AUTO-E-202505,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-05-25,JE-2025-0335,Bill Payment,GreenLeaf Landscaping,CHK-202505,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-05-25,JE-2025-0335,Bill Payment,GreenLeaf Landscaping,CHK-202505,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-05-25,JE-2025-0336,Transfer,Reserve Fund Transfer,RTXF-202505,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-05-25,JE-2025-0336,Transfer,Reserve Fund Transfer,RTXF-202505,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-05-25,JE-2025-0337,Journal Entry,Reserve Equity Allocation,REQ-202505,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-05-25,JE-2025-0337,Journal Entry,Reserve Equity Allocation,REQ-202505,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-05-31,JE-2025-0338,Journal Entry,Insurance Amortization,AMZ-202505,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-05-31,JE-2025-0338,Journal Entry,Insurance Amortization,AMZ-202505,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-05-31,JE-2025-0339,Interest,SoundFirst Bank,INT-202505,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-05-31,JE-2025-0339,Interest,SoundFirst Bank,INT-202505,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-06-01,JE-2025-0340,Invoice,All 12 Units,DUES-202506,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jun 2025),Cleared
+2025-06-01,JE-2025-0340,Invoice,All 12 Units,DUES-202506,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jun 2025),Cleared
+2025-06-01,JE-2025-0341,Credit Memo,Officers (Units 101 & 204),MGMT-202506,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-06-01,JE-2025-0341,Credit Memo,Officers (Units 101 & 204),MGMT-202506,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-06-12,JE-2025-0342,Payment,Member Payments Batch,RCPT-202506,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-06-12,JE-2025-0342,Payment,Member Payments Batch,RCPT-202506,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-06-18,JE-2025-0343,Deposit,Batch Bank Deposit,DEP-202506,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-06-18,JE-2025-0343,Deposit,Batch Bank Deposit,DEP-202506,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-06-18,JE-2025-0344,Bill Payment,Harbor Water & Sewer,AUTO-W-202506,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-06-18,JE-2025-0344,Bill Payment,Harbor Water & Sewer,AUTO-W-202506,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-06-18,JE-2025-0345,Bill Payment,Sound Waste Removal,AUTO-T-202506,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-06-18,JE-2025-0345,Bill Payment,Sound Waste Removal,AUTO-T-202506,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-06-18,JE-2025-0346,Bill Payment,Sound Power Utility,AUTO-E-202506,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-06-18,JE-2025-0346,Bill Payment,Sound Power Utility,AUTO-E-202506,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-06-25,JE-2025-0347,Bill Payment,GreenLeaf Landscaping,CHK-202506,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-06-25,JE-2025-0347,Bill Payment,GreenLeaf Landscaping,CHK-202506,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-06-25,JE-2025-0348,Transfer,Reserve Fund Transfer,RTXF-202506,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-06-25,JE-2025-0348,Transfer,Reserve Fund Transfer,RTXF-202506,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-06-25,JE-2025-0349,Journal Entry,Reserve Equity Allocation,REQ-202506,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-06-25,JE-2025-0349,Journal Entry,Reserve Equity Allocation,REQ-202506,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-06-30,JE-2025-0350,Journal Entry,Insurance Amortization,AMZ-202506,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-06-30,JE-2025-0350,Journal Entry,Insurance Amortization,AMZ-202506,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-06-30,JE-2025-0351,Interest,SoundFirst Bank,INT-202506,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-06-30,JE-2025-0351,Interest,SoundFirst Bank,INT-202506,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-07-01,JE-2025-0352,Invoice,All 12 Units,DUES-202507,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jul 2025),Cleared
+2025-07-01,JE-2025-0352,Invoice,All 12 Units,DUES-202507,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jul 2025),Cleared
+2025-07-01,JE-2025-0353,Credit Memo,Officers (Units 101 & 204),MGMT-202507,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-07-01,JE-2025-0353,Credit Memo,Officers (Units 101 & 204),MGMT-202507,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-07-12,JE-2025-0354,Payment,Member Payments Batch,RCPT-202507,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-07-12,JE-2025-0354,Payment,Member Payments Batch,RCPT-202507,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-07-18,JE-2025-0355,Deposit,Batch Bank Deposit,DEP-202507,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-07-18,JE-2025-0355,Deposit,Batch Bank Deposit,DEP-202507,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-07-18,JE-2025-0356,Bill Payment,Harbor Water & Sewer,AUTO-W-202507,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-07-18,JE-2025-0356,Bill Payment,Harbor Water & Sewer,AUTO-W-202507,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-07-18,JE-2025-0357,Bill Payment,Sound Waste Removal,AUTO-T-202507,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-07-18,JE-2025-0357,Bill Payment,Sound Waste Removal,AUTO-T-202507,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-07-18,JE-2025-0358,Bill Payment,Sound Power Utility,AUTO-E-202507,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-07-18,JE-2025-0358,Bill Payment,Sound Power Utility,AUTO-E-202507,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-07-25,JE-2025-0359,Bill Payment,GreenLeaf Landscaping,CHK-202507,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-07-25,JE-2025-0359,Bill Payment,GreenLeaf Landscaping,CHK-202507,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-07-25,JE-2025-0360,Transfer,Reserve Fund Transfer,RTXF-202507,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-07-25,JE-2025-0360,Transfer,Reserve Fund Transfer,RTXF-202507,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-07-25,JE-2025-0361,Journal Entry,Reserve Equity Allocation,REQ-202507,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-07-25,JE-2025-0361,Journal Entry,Reserve Equity Allocation,REQ-202507,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-07-31,JE-2025-0362,Journal Entry,Insurance Amortization,AMZ-202507,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-07-31,JE-2025-0362,Journal Entry,Insurance Amortization,AMZ-202507,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-07-31,JE-2025-0363,Interest,SoundFirst Bank,INT-202507,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-07-31,JE-2025-0363,Interest,SoundFirst Bank,INT-202507,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-08-01,JE-2025-0364,Invoice,All 12 Units,DUES-202508,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Aug 2025),Cleared
+2025-08-01,JE-2025-0364,Invoice,All 12 Units,DUES-202508,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Aug 2025),Cleared
+2025-08-01,JE-2025-0365,Credit Memo,Officers (Units 101 & 204),MGMT-202508,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-08-01,JE-2025-0365,Credit Memo,Officers (Units 101 & 204),MGMT-202508,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-08-12,JE-2025-0366,Payment,Member Payments Batch,RCPT-202508,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-08-12,JE-2025-0366,Payment,Member Payments Batch,RCPT-202508,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-08-18,JE-2025-0367,Deposit,Batch Bank Deposit,DEP-202508,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-08-18,JE-2025-0367,Deposit,Batch Bank Deposit,DEP-202508,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-08-18,JE-2025-0368,Bill Payment,Harbor Water & Sewer,AUTO-W-202508,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-08-18,JE-2025-0368,Bill Payment,Harbor Water & Sewer,AUTO-W-202508,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-08-18,JE-2025-0369,Bill Payment,Sound Waste Removal,AUTO-T-202508,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-08-18,JE-2025-0369,Bill Payment,Sound Waste Removal,AUTO-T-202508,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-08-18,JE-2025-0370,Bill Payment,Sound Power Utility,AUTO-E-202508,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-08-18,JE-2025-0370,Bill Payment,Sound Power Utility,AUTO-E-202508,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-08-25,JE-2025-0371,Bill Payment,GreenLeaf Landscaping,CHK-202508,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-08-25,JE-2025-0371,Bill Payment,GreenLeaf Landscaping,CHK-202508,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-08-25,JE-2025-0372,Transfer,Reserve Fund Transfer,RTXF-202508,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-08-25,JE-2025-0372,Transfer,Reserve Fund Transfer,RTXF-202508,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-08-25,JE-2025-0373,Journal Entry,Reserve Equity Allocation,REQ-202508,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-08-25,JE-2025-0373,Journal Entry,Reserve Equity Allocation,REQ-202508,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-08-31,JE-2025-0374,Journal Entry,Insurance Amortization,AMZ-202508,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-08-31,JE-2025-0374,Journal Entry,Insurance Amortization,AMZ-202508,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-08-31,JE-2025-0375,Interest,SoundFirst Bank,INT-202508,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-08-31,JE-2025-0375,Interest,SoundFirst Bank,INT-202508,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-09-01,JE-2025-0376,Invoice,All 12 Units,DUES-202509,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Sep 2025),Cleared
+2025-09-01,JE-2025-0376,Invoice,All 12 Units,DUES-202509,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Sep 2025),Cleared
+2025-09-01,JE-2025-0377,Credit Memo,Officers (Units 101 & 204),MGMT-202509,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-09-01,JE-2025-0377,Credit Memo,Officers (Units 101 & 204),MGMT-202509,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-09-12,JE-2025-0378,Payment,Member Payments Batch,RCPT-202509,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-09-12,JE-2025-0378,Payment,Member Payments Batch,RCPT-202509,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-09-18,JE-2025-0379,Deposit,Batch Bank Deposit,DEP-202509,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-09-18,JE-2025-0379,Deposit,Batch Bank Deposit,DEP-202509,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-09-18,JE-2025-0380,Bill Payment,Harbor Water & Sewer,AUTO-W-202509,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-09-18,JE-2025-0380,Bill Payment,Harbor Water & Sewer,AUTO-W-202509,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-09-18,JE-2025-0381,Bill Payment,Sound Waste Removal,AUTO-T-202509,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-09-18,JE-2025-0381,Bill Payment,Sound Waste Removal,AUTO-T-202509,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-09-18,JE-2025-0382,Bill Payment,Sound Power Utility,AUTO-E-202509,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-09-18,JE-2025-0382,Bill Payment,Sound Power Utility,AUTO-E-202509,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-09-25,JE-2025-0383,Bill Payment,GreenLeaf Landscaping,CHK-202509,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-09-25,JE-2025-0383,Bill Payment,GreenLeaf Landscaping,CHK-202509,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-09-25,JE-2025-0384,Transfer,Reserve Fund Transfer,RTXF-202509,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-09-25,JE-2025-0384,Transfer,Reserve Fund Transfer,RTXF-202509,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-09-25,JE-2025-0385,Journal Entry,Reserve Equity Allocation,REQ-202509,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-09-25,JE-2025-0385,Journal Entry,Reserve Equity Allocation,REQ-202509,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-09-30,JE-2025-0386,Journal Entry,Insurance Amortization,AMZ-202509,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-09-30,JE-2025-0386,Journal Entry,Insurance Amortization,AMZ-202509,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-09-30,JE-2025-0387,Interest,SoundFirst Bank,INT-202509,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-09-30,JE-2025-0387,Interest,SoundFirst Bank,INT-202509,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-10-01,JE-2025-0388,Invoice,All 12 Units,DUES-202510,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Oct 2025),Cleared
+2025-10-01,JE-2025-0388,Invoice,All 12 Units,DUES-202510,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Oct 2025),Cleared
+2025-10-01,JE-2025-0389,Credit Memo,Officers (Units 101 & 204),MGMT-202510,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-10-01,JE-2025-0389,Credit Memo,Officers (Units 101 & 204),MGMT-202510,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-10-12,JE-2025-0390,Payment,Member Payments Batch,RCPT-202510,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-10-12,JE-2025-0390,Payment,Member Payments Batch,RCPT-202510,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-10-18,JE-2025-0391,Deposit,Batch Bank Deposit,DEP-202510,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-10-18,JE-2025-0391,Deposit,Batch Bank Deposit,DEP-202510,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-10-18,JE-2025-0392,Bill Payment,Harbor Water & Sewer,AUTO-W-202510,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-10-18,JE-2025-0392,Bill Payment,Harbor Water & Sewer,AUTO-W-202510,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-10-18,JE-2025-0393,Bill Payment,Sound Waste Removal,AUTO-T-202510,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-10-18,JE-2025-0393,Bill Payment,Sound Waste Removal,AUTO-T-202510,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-10-18,JE-2025-0394,Bill Payment,Sound Power Utility,AUTO-E-202510,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-10-18,JE-2025-0394,Bill Payment,Sound Power Utility,AUTO-E-202510,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-10-25,JE-2025-0395,Bill Payment,GreenLeaf Landscaping,CHK-202510,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-10-25,JE-2025-0395,Bill Payment,GreenLeaf Landscaping,CHK-202510,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-10-25,JE-2025-0396,Transfer,Reserve Fund Transfer,RTXF-202510,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-10-25,JE-2025-0396,Transfer,Reserve Fund Transfer,RTXF-202510,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-10-25,JE-2025-0397,Journal Entry,Reserve Equity Allocation,REQ-202510,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-10-25,JE-2025-0397,Journal Entry,Reserve Equity Allocation,REQ-202510,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-10-31,JE-2025-0398,Journal Entry,Insurance Amortization,AMZ-202510,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-10-31,JE-2025-0398,Journal Entry,Insurance Amortization,AMZ-202510,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-10-31,JE-2025-0399,Interest,SoundFirst Bank,INT-202510,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-10-31,JE-2025-0399,Interest,SoundFirst Bank,INT-202510,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-11-01,JE-2025-0400,Invoice,All 12 Units,DUES-202511,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Nov 2025),Cleared
+2025-11-01,JE-2025-0400,Invoice,All 12 Units,DUES-202511,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Nov 2025),Cleared
+2025-11-01,JE-2025-0401,Credit Memo,Officers (Units 101 & 204),MGMT-202511,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-11-01,JE-2025-0401,Credit Memo,Officers (Units 101 & 204),MGMT-202511,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-11-12,JE-2025-0402,Payment,Member Payments Batch,RCPT-202511,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-11-12,JE-2025-0402,Payment,Member Payments Batch,RCPT-202511,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-11-18,JE-2025-0403,Deposit,Batch Bank Deposit,DEP-202511,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-11-18,JE-2025-0403,Deposit,Batch Bank Deposit,DEP-202511,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-11-18,JE-2025-0404,Bill Payment,Harbor Water & Sewer,AUTO-W-202511,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-11-18,JE-2025-0404,Bill Payment,Harbor Water & Sewer,AUTO-W-202511,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-11-18,JE-2025-0405,Bill Payment,Sound Waste Removal,AUTO-T-202511,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-11-18,JE-2025-0405,Bill Payment,Sound Waste Removal,AUTO-T-202511,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-11-18,JE-2025-0406,Bill Payment,Sound Power Utility,AUTO-E-202511,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-11-18,JE-2025-0406,Bill Payment,Sound Power Utility,AUTO-E-202511,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-11-25,JE-2025-0407,Bill Payment,GreenLeaf Landscaping,CHK-202511,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-11-25,JE-2025-0407,Bill Payment,GreenLeaf Landscaping,CHK-202511,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-11-25,JE-2025-0408,Transfer,Reserve Fund Transfer,RTXF-202511,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-11-25,JE-2025-0408,Transfer,Reserve Fund Transfer,RTXF-202511,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-11-25,JE-2025-0409,Journal Entry,Reserve Equity Allocation,REQ-202511,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-11-25,JE-2025-0409,Journal Entry,Reserve Equity Allocation,REQ-202511,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-11-30,JE-2025-0410,Journal Entry,Insurance Amortization,AMZ-202511,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-11-30,JE-2025-0410,Journal Entry,Insurance Amortization,AMZ-202511,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-11-30,JE-2025-0411,Interest,SoundFirst Bank,INT-202511,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-11-30,JE-2025-0411,Interest,SoundFirst Bank,INT-202511,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2025-12-01,JE-2025-0412,Invoice,All 12 Units,DUES-202512,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Dec 2025),Cleared
+2025-12-01,JE-2025-0412,Invoice,All 12 Units,DUES-202512,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Dec 2025),Cleared
+2025-12-01,JE-2025-0413,Credit Memo,Officers (Units 101 & 204),MGMT-202512,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2025-12-01,JE-2025-0413,Credit Memo,Officers (Units 101 & 204),MGMT-202512,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2025-12-12,JE-2025-0414,Payment,Member Payments Batch,RCPT-202512,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2025-12-12,JE-2025-0414,Payment,Member Payments Batch,RCPT-202512,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2025-12-18,JE-2025-0415,Deposit,Batch Bank Deposit,DEP-202512,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2025-12-18,JE-2025-0415,Deposit,Batch Bank Deposit,DEP-202512,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2025-12-18,JE-2025-0416,Bill Payment,Harbor Water & Sewer,AUTO-W-202512,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2025-12-18,JE-2025-0416,Bill Payment,Harbor Water & Sewer,AUTO-W-202512,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2025-12-18,JE-2025-0417,Bill Payment,Sound Waste Removal,AUTO-T-202512,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2025-12-18,JE-2025-0417,Bill Payment,Sound Waste Removal,AUTO-T-202512,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2025-12-18,JE-2025-0418,Bill Payment,Sound Power Utility,AUTO-E-202512,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2025-12-18,JE-2025-0418,Bill Payment,Sound Power Utility,AUTO-E-202512,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2025-12-25,JE-2025-0419,Bill Payment,GreenLeaf Landscaping,CHK-202512,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2025-12-25,JE-2025-0419,Bill Payment,GreenLeaf Landscaping,CHK-202512,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2025-12-25,JE-2025-0420,Transfer,Reserve Fund Transfer,RTXF-202512,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-12-25,JE-2025-0420,Transfer,Reserve Fund Transfer,RTXF-202512,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2025-12-25,JE-2025-0421,Journal Entry,Reserve Equity Allocation,REQ-202512,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2025-12-25,JE-2025-0421,Journal Entry,Reserve Equity Allocation,REQ-202512,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2025-12-25,JE-2025-0422,Bill Payment,Sound Shield HOA Insurance,INS-2025,Prepaid Insurance,14400.00,0.00,Annual master HOA policy 2026,Cleared
+2025-12-25,JE-2025-0422,Bill Payment,Sound Shield HOA Insurance,INS-2025,Operating Checking,0.00,14400.00,Annual master HOA policy 2026,Cleared
+2025-12-31,JE-2025-0423,Journal Entry,Insurance Amortization,AMZ-202512,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-12-31,JE-2025-0423,Journal Entry,Insurance Amortization,AMZ-202512,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2025-12-31,JE-2025-0424,Interest,SoundFirst Bank,INT-202512,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2025-12-31,JE-2025-0424,Interest,SoundFirst Bank,INT-202512,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-01-01,JE-2026-0425,Invoice,All 12 Units,DUES-202601,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jan 2026),Cleared
+2026-01-01,JE-2026-0425,Invoice,All 12 Units,DUES-202601,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jan 2026),Cleared
+2026-01-01,JE-2026-0426,Credit Memo,Officers (Units 101 & 204),MGMT-202601,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-01-01,JE-2026-0426,Credit Memo,Officers (Units 101 & 204),MGMT-202601,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-01-12,JE-2026-0427,Payment,Member Payments Batch,RCPT-202601,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-01-12,JE-2026-0427,Payment,Member Payments Batch,RCPT-202601,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-01-18,JE-2026-0428,Deposit,Batch Bank Deposit,DEP-202601,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-01-18,JE-2026-0428,Deposit,Batch Bank Deposit,DEP-202601,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-01-18,JE-2026-0429,Bill Payment,Harbor Water & Sewer,AUTO-W-202601,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-01-18,JE-2026-0429,Bill Payment,Harbor Water & Sewer,AUTO-W-202601,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-01-18,JE-2026-0430,Bill Payment,Sound Waste Removal,AUTO-T-202601,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-01-18,JE-2026-0430,Bill Payment,Sound Waste Removal,AUTO-T-202601,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-01-18,JE-2026-0431,Bill Payment,Sound Power Utility,AUTO-E-202601,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-01-18,JE-2026-0431,Bill Payment,Sound Power Utility,AUTO-E-202601,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-01-25,JE-2026-0432,Bill Payment,GreenLeaf Landscaping,CHK-202601,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-01-25,JE-2026-0432,Bill Payment,GreenLeaf Landscaping,CHK-202601,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-01-25,JE-2026-0433,Transfer,Reserve Fund Transfer,RTXF-202601,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-01-25,JE-2026-0433,Transfer,Reserve Fund Transfer,RTXF-202601,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-01-25,JE-2026-0434,Journal Entry,Reserve Equity Allocation,REQ-202601,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-01-25,JE-2026-0434,Journal Entry,Reserve Equity Allocation,REQ-202601,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-01-31,JE-2026-0435,Journal Entry,Insurance Amortization,AMZ-202601,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-01-31,JE-2026-0435,Journal Entry,Insurance Amortization,AMZ-202601,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-01-31,JE-2026-0436,Interest,SoundFirst Bank,INT-202601,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-01-31,JE-2026-0436,Interest,SoundFirst Bank,INT-202601,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-02-01,JE-2026-0437,Invoice,All 12 Units,DUES-202602,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Feb 2026),Cleared
+2026-02-01,JE-2026-0437,Invoice,All 12 Units,DUES-202602,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Feb 2026),Cleared
+2026-02-01,JE-2026-0438,Credit Memo,Officers (Units 101 & 204),MGMT-202602,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-02-01,JE-2026-0438,Credit Memo,Officers (Units 101 & 204),MGMT-202602,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-02-12,JE-2026-0439,Payment,Member Payments Batch,RCPT-202602,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-02-12,JE-2026-0439,Payment,Member Payments Batch,RCPT-202602,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-02-18,JE-2026-0440,Deposit,Batch Bank Deposit,DEP-202602,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-02-18,JE-2026-0440,Deposit,Batch Bank Deposit,DEP-202602,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-02-18,JE-2026-0441,Bill Payment,Harbor Water & Sewer,AUTO-W-202602,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-02-18,JE-2026-0441,Bill Payment,Harbor Water & Sewer,AUTO-W-202602,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-02-18,JE-2026-0442,Bill Payment,Sound Waste Removal,AUTO-T-202602,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-02-18,JE-2026-0442,Bill Payment,Sound Waste Removal,AUTO-T-202602,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-02-18,JE-2026-0443,Bill Payment,Sound Power Utility,AUTO-E-202602,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-02-18,JE-2026-0443,Bill Payment,Sound Power Utility,AUTO-E-202602,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-02-25,JE-2026-0444,Bill Payment,GreenLeaf Landscaping,CHK-202602,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-02-25,JE-2026-0444,Bill Payment,GreenLeaf Landscaping,CHK-202602,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-02-25,JE-2026-0445,Transfer,Reserve Fund Transfer,RTXF-202602,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-02-25,JE-2026-0445,Transfer,Reserve Fund Transfer,RTXF-202602,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-02-25,JE-2026-0446,Journal Entry,Reserve Equity Allocation,REQ-202602,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-02-25,JE-2026-0446,Journal Entry,Reserve Equity Allocation,REQ-202602,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-02-28,JE-2026-0447,Journal Entry,Insurance Amortization,AMZ-202602,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-02-28,JE-2026-0447,Journal Entry,Insurance Amortization,AMZ-202602,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-02-28,JE-2026-0448,Interest,SoundFirst Bank,INT-202602,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-02-28,JE-2026-0448,Interest,SoundFirst Bank,INT-202602,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-03-01,JE-2026-0449,Invoice,All 12 Units,DUES-202603,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Mar 2026),Cleared
+2026-03-01,JE-2026-0449,Invoice,All 12 Units,DUES-202603,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Mar 2026),Cleared
+2026-03-01,JE-2026-0450,Credit Memo,Officers (Units 101 & 204),MGMT-202603,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-03-01,JE-2026-0450,Credit Memo,Officers (Units 101 & 204),MGMT-202603,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-03-12,JE-2026-0451,Payment,Member Payments Batch,RCPT-202603,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-03-12,JE-2026-0451,Payment,Member Payments Batch,RCPT-202603,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-03-18,JE-2026-0452,Deposit,Batch Bank Deposit,DEP-202603,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-03-18,JE-2026-0452,Deposit,Batch Bank Deposit,DEP-202603,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-03-18,JE-2026-0453,Bill Payment,Harbor Water & Sewer,AUTO-W-202603,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-03-18,JE-2026-0453,Bill Payment,Harbor Water & Sewer,AUTO-W-202603,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-03-18,JE-2026-0454,Bill Payment,Sound Waste Removal,AUTO-T-202603,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-03-18,JE-2026-0454,Bill Payment,Sound Waste Removal,AUTO-T-202603,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-03-18,JE-2026-0455,Bill Payment,Sound Power Utility,AUTO-E-202603,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-03-18,JE-2026-0455,Bill Payment,Sound Power Utility,AUTO-E-202603,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-03-25,JE-2026-0456,Bill Payment,GreenLeaf Landscaping,CHK-202603,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-03-25,JE-2026-0456,Bill Payment,GreenLeaf Landscaping,CHK-202603,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-03-25,JE-2026-0457,Transfer,Reserve Fund Transfer,RTXF-202603,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-03-25,JE-2026-0457,Transfer,Reserve Fund Transfer,RTXF-202603,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-03-25,JE-2026-0458,Journal Entry,Reserve Equity Allocation,REQ-202603,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-03-25,JE-2026-0458,Journal Entry,Reserve Equity Allocation,REQ-202603,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-03-31,JE-2026-0459,Journal Entry,Insurance Amortization,AMZ-202603,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-03-31,JE-2026-0459,Journal Entry,Insurance Amortization,AMZ-202603,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-03-31,JE-2026-0460,Interest,SoundFirst Bank,INT-202603,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-03-31,JE-2026-0460,Interest,SoundFirst Bank,INT-202603,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-04-01,JE-2026-0461,Invoice,All 12 Units,DUES-202604,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Apr 2026),Cleared
+2026-04-01,JE-2026-0461,Invoice,All 12 Units,DUES-202604,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Apr 2026),Cleared
+2026-04-01,JE-2026-0462,Credit Memo,Officers (Units 101 & 204),MGMT-202604,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-04-01,JE-2026-0462,Credit Memo,Officers (Units 101 & 204),MGMT-202604,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-04-12,JE-2026-0463,Payment,Member Payments Batch,RCPT-202604,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-04-12,JE-2026-0463,Payment,Member Payments Batch,RCPT-202604,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-04-18,JE-2026-0464,Deposit,Batch Bank Deposit,DEP-202604,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-04-18,JE-2026-0464,Deposit,Batch Bank Deposit,DEP-202604,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-04-18,JE-2026-0465,Bill Payment,Harbor Water & Sewer,AUTO-W-202604,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-04-18,JE-2026-0465,Bill Payment,Harbor Water & Sewer,AUTO-W-202604,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-04-18,JE-2026-0466,Bill Payment,Sound Waste Removal,AUTO-T-202604,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-04-18,JE-2026-0466,Bill Payment,Sound Waste Removal,AUTO-T-202604,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-04-18,JE-2026-0467,Bill Payment,Sound Power Utility,AUTO-E-202604,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-04-18,JE-2026-0467,Bill Payment,Sound Power Utility,AUTO-E-202604,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-04-25,JE-2026-0468,Bill Payment,GreenLeaf Landscaping,CHK-202604,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-04-25,JE-2026-0468,Bill Payment,GreenLeaf Landscaping,CHK-202604,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-04-25,JE-2026-0469,Transfer,Reserve Fund Transfer,RTXF-202604,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-04-25,JE-2026-0469,Transfer,Reserve Fund Transfer,RTXF-202604,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-04-25,JE-2026-0470,Journal Entry,Reserve Equity Allocation,REQ-202604,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-04-25,JE-2026-0470,Journal Entry,Reserve Equity Allocation,REQ-202604,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-04-30,JE-2026-0471,Journal Entry,Insurance Amortization,AMZ-202604,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-04-30,JE-2026-0471,Journal Entry,Insurance Amortization,AMZ-202604,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-04-30,JE-2026-0472,Interest,SoundFirst Bank,INT-202604,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-04-30,JE-2026-0472,Interest,SoundFirst Bank,INT-202604,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-05-01,JE-2026-0473,Invoice,All 12 Units,DUES-202605,Member Assessments Receivable,4620.00,0.00,Monthly assessments (May 2026),Cleared
+2026-05-01,JE-2026-0473,Invoice,All 12 Units,DUES-202605,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (May 2026),Cleared
+2026-05-01,JE-2026-0474,Credit Memo,Officers (Units 101 & 204),MGMT-202605,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-05-01,JE-2026-0474,Credit Memo,Officers (Units 101 & 204),MGMT-202605,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-05-12,JE-2026-0475,Payment,Member Payments Batch,RCPT-202605,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-05-12,JE-2026-0475,Payment,Member Payments Batch,RCPT-202605,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-05-18,JE-2026-0476,Deposit,Batch Bank Deposit,DEP-202605,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-05-18,JE-2026-0476,Deposit,Batch Bank Deposit,DEP-202605,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-05-18,JE-2026-0477,Bill Payment,Harbor Water & Sewer,AUTO-W-202605,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-05-18,JE-2026-0477,Bill Payment,Harbor Water & Sewer,AUTO-W-202605,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-05-18,JE-2026-0478,Bill Payment,Sound Waste Removal,AUTO-T-202605,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-05-18,JE-2026-0478,Bill Payment,Sound Waste Removal,AUTO-T-202605,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-05-18,JE-2026-0479,Bill Payment,Sound Power Utility,AUTO-E-202605,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-05-18,JE-2026-0479,Bill Payment,Sound Power Utility,AUTO-E-202605,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-05-25,JE-2026-0480,Bill Payment,GreenLeaf Landscaping,CHK-202605,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-05-25,JE-2026-0480,Bill Payment,GreenLeaf Landscaping,CHK-202605,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-05-25,JE-2026-0481,Transfer,Reserve Fund Transfer,RTXF-202605,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-05-25,JE-2026-0481,Transfer,Reserve Fund Transfer,RTXF-202605,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-05-25,JE-2026-0482,Journal Entry,Reserve Equity Allocation,REQ-202605,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-05-25,JE-2026-0482,Journal Entry,Reserve Equity Allocation,REQ-202605,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-05-31,JE-2026-0483,Journal Entry,Insurance Amortization,AMZ-202605,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-05-31,JE-2026-0483,Journal Entry,Insurance Amortization,AMZ-202605,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-05-31,JE-2026-0484,Interest,SoundFirst Bank,INT-202605,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-05-31,JE-2026-0484,Interest,SoundFirst Bank,INT-202605,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-06-01,JE-2026-0485,Invoice,All 12 Units,DUES-202606,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jun 2026),Cleared
+2026-06-01,JE-2026-0485,Invoice,All 12 Units,DUES-202606,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jun 2026),Cleared
+2026-06-01,JE-2026-0486,Credit Memo,Officers (Units 101 & 204),MGMT-202606,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-06-01,JE-2026-0486,Credit Memo,Officers (Units 101 & 204),MGMT-202606,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-06-12,JE-2026-0487,Payment,Member Payments Batch,RCPT-202606,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-06-12,JE-2026-0487,Payment,Member Payments Batch,RCPT-202606,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-06-18,JE-2026-0488,Deposit,Batch Bank Deposit,DEP-202606,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-06-18,JE-2026-0488,Deposit,Batch Bank Deposit,DEP-202606,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-06-18,JE-2026-0489,Bill Payment,Harbor Water & Sewer,AUTO-W-202606,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-06-18,JE-2026-0489,Bill Payment,Harbor Water & Sewer,AUTO-W-202606,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-06-18,JE-2026-0490,Bill Payment,Sound Waste Removal,AUTO-T-202606,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-06-18,JE-2026-0490,Bill Payment,Sound Waste Removal,AUTO-T-202606,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-06-18,JE-2026-0491,Bill Payment,Sound Power Utility,AUTO-E-202606,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-06-18,JE-2026-0491,Bill Payment,Sound Power Utility,AUTO-E-202606,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-06-25,JE-2026-0492,Bill Payment,GreenLeaf Landscaping,CHK-202606,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-06-25,JE-2026-0492,Bill Payment,GreenLeaf Landscaping,CHK-202606,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-06-25,JE-2026-0493,Transfer,Reserve Fund Transfer,RTXF-202606,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-06-25,JE-2026-0493,Transfer,Reserve Fund Transfer,RTXF-202606,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-06-25,JE-2026-0494,Journal Entry,Reserve Equity Allocation,REQ-202606,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-06-25,JE-2026-0494,Journal Entry,Reserve Equity Allocation,REQ-202606,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-06-30,JE-2026-0495,Journal Entry,Insurance Amortization,AMZ-202606,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-06-30,JE-2026-0495,Journal Entry,Insurance Amortization,AMZ-202606,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-06-30,JE-2026-0496,Interest,SoundFirst Bank,INT-202606,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-06-30,JE-2026-0496,Interest,SoundFirst Bank,INT-202606,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-07-01,JE-2026-0497,Invoice,All 12 Units,DUES-202607,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Jul 2026),Cleared
+2026-07-01,JE-2026-0497,Invoice,All 12 Units,DUES-202607,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Jul 2026),Cleared
+2026-07-01,JE-2026-0498,Credit Memo,Officers (Units 101 & 204),MGMT-202607,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-07-01,JE-2026-0498,Credit Memo,Officers (Units 101 & 204),MGMT-202607,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-07-12,JE-2026-0499,Payment,Member Payments Batch,RCPT-202607,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-07-12,JE-2026-0499,Payment,Member Payments Batch,RCPT-202607,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-07-18,JE-2026-0500,Deposit,Batch Bank Deposit,DEP-202607,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-07-18,JE-2026-0500,Deposit,Batch Bank Deposit,DEP-202607,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-07-18,JE-2026-0501,Bill Payment,Harbor Water & Sewer,AUTO-W-202607,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-07-18,JE-2026-0501,Bill Payment,Harbor Water & Sewer,AUTO-W-202607,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-07-18,JE-2026-0502,Bill Payment,Sound Waste Removal,AUTO-T-202607,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-07-18,JE-2026-0502,Bill Payment,Sound Waste Removal,AUTO-T-202607,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-07-18,JE-2026-0503,Bill Payment,Sound Power Utility,AUTO-E-202607,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-07-18,JE-2026-0503,Bill Payment,Sound Power Utility,AUTO-E-202607,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-07-25,JE-2026-0504,Bill Payment,GreenLeaf Landscaping,CHK-202607,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-07-25,JE-2026-0504,Bill Payment,GreenLeaf Landscaping,CHK-202607,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-07-25,JE-2026-0505,Transfer,Reserve Fund Transfer,RTXF-202607,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-07-25,JE-2026-0505,Transfer,Reserve Fund Transfer,RTXF-202607,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-07-25,JE-2026-0506,Journal Entry,Reserve Equity Allocation,REQ-202607,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-07-25,JE-2026-0506,Journal Entry,Reserve Equity Allocation,REQ-202607,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-07-31,JE-2026-0507,Journal Entry,Insurance Amortization,AMZ-202607,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-07-31,JE-2026-0507,Journal Entry,Insurance Amortization,AMZ-202607,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-07-31,JE-2026-0508,Interest,SoundFirst Bank,INT-202607,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-07-31,JE-2026-0508,Interest,SoundFirst Bank,INT-202607,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-08-01,JE-2026-0509,Invoice,All 12 Units,DUES-202608,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Aug 2026),Cleared
+2026-08-01,JE-2026-0509,Invoice,All 12 Units,DUES-202608,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Aug 2026),Cleared
+2026-08-01,JE-2026-0510,Credit Memo,Officers (Units 101 & 204),MGMT-202608,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-08-01,JE-2026-0510,Credit Memo,Officers (Units 101 & 204),MGMT-202608,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-08-12,JE-2026-0511,Payment,Member Payments Batch,RCPT-202608,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-08-12,JE-2026-0511,Payment,Member Payments Batch,RCPT-202608,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-08-18,JE-2026-0512,Deposit,Batch Bank Deposit,DEP-202608,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-08-18,JE-2026-0512,Deposit,Batch Bank Deposit,DEP-202608,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-08-18,JE-2026-0513,Bill Payment,Harbor Water & Sewer,AUTO-W-202608,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-08-18,JE-2026-0513,Bill Payment,Harbor Water & Sewer,AUTO-W-202608,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-08-18,JE-2026-0514,Bill Payment,Sound Waste Removal,AUTO-T-202608,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-08-18,JE-2026-0514,Bill Payment,Sound Waste Removal,AUTO-T-202608,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-08-18,JE-2026-0515,Bill Payment,Sound Power Utility,AUTO-E-202608,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-08-18,JE-2026-0515,Bill Payment,Sound Power Utility,AUTO-E-202608,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-08-25,JE-2026-0516,Bill Payment,GreenLeaf Landscaping,CHK-202608,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-08-25,JE-2026-0516,Bill Payment,GreenLeaf Landscaping,CHK-202608,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-08-25,JE-2026-0517,Transfer,Reserve Fund Transfer,RTXF-202608,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-08-25,JE-2026-0517,Transfer,Reserve Fund Transfer,RTXF-202608,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-08-25,JE-2026-0518,Journal Entry,Reserve Equity Allocation,REQ-202608,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-08-25,JE-2026-0518,Journal Entry,Reserve Equity Allocation,REQ-202608,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-08-31,JE-2026-0519,Journal Entry,Insurance Amortization,AMZ-202608,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-08-31,JE-2026-0519,Journal Entry,Insurance Amortization,AMZ-202608,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-08-31,JE-2026-0520,Interest,SoundFirst Bank,INT-202608,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-08-31,JE-2026-0520,Interest,SoundFirst Bank,INT-202608,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-09-01,JE-2026-0521,Invoice,All 12 Units,DUES-202609,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Sep 2026),Cleared
+2026-09-01,JE-2026-0521,Invoice,All 12 Units,DUES-202609,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Sep 2026),Cleared
+2026-09-01,JE-2026-0522,Credit Memo,Officers (Units 101 & 204),MGMT-202609,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-09-01,JE-2026-0522,Credit Memo,Officers (Units 101 & 204),MGMT-202609,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-09-12,JE-2026-0523,Payment,Member Payments Batch,RCPT-202609,Undeposited Funds,4520.00,0.00,Monthly dues collected,Cleared
+2026-09-12,JE-2026-0523,Payment,Member Payments Batch,RCPT-202609,Member Assessments Receivable,0.00,4520.00,Monthly dues collected,Cleared
+2026-09-18,JE-2026-0524,Deposit,Batch Bank Deposit,DEP-202609,Operating Checking,4520.00,0.00,Grouped member dues deposit,Cleared
+2026-09-18,JE-2026-0524,Deposit,Batch Bank Deposit,DEP-202609,Undeposited Funds,0.00,4520.00,Grouped member dues deposit,Cleared
+2026-09-18,JE-2026-0525,Bill Payment,Harbor Water & Sewer,AUTO-W-202609,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-09-18,JE-2026-0525,Bill Payment,Harbor Water & Sewer,AUTO-W-202609,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-09-18,JE-2026-0526,Bill Payment,Sound Waste Removal,AUTO-T-202609,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-09-18,JE-2026-0526,Bill Payment,Sound Waste Removal,AUTO-T-202609,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-09-18,JE-2026-0527,Bill Payment,Sound Power Utility,AUTO-E-202609,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-09-18,JE-2026-0527,Bill Payment,Sound Power Utility,AUTO-E-202609,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-09-25,JE-2026-0528,Bill Payment,GreenLeaf Landscaping,CHK-202609,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-09-25,JE-2026-0528,Bill Payment,GreenLeaf Landscaping,CHK-202609,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-09-25,JE-2026-0529,Transfer,Reserve Fund Transfer,RTXF-202609,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-09-25,JE-2026-0529,Transfer,Reserve Fund Transfer,RTXF-202609,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-09-25,JE-2026-0530,Journal Entry,Reserve Equity Allocation,REQ-202609,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-09-25,JE-2026-0530,Journal Entry,Reserve Equity Allocation,REQ-202609,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-09-30,JE-2026-0531,Journal Entry,Insurance Amortization,AMZ-202609,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-09-30,JE-2026-0531,Journal Entry,Insurance Amortization,AMZ-202609,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-09-30,JE-2026-0532,Interest,SoundFirst Bank,INT-202609,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-09-30,JE-2026-0532,Interest,SoundFirst Bank,INT-202609,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-10-01,JE-2026-0533,Invoice,All 12 Units,DUES-202610,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Oct 2026),Cleared
+2026-10-01,JE-2026-0533,Invoice,All 12 Units,DUES-202610,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Oct 2026),Cleared
+2026-10-01,JE-2026-0534,Credit Memo,Officers (Units 101 & 204),MGMT-202610,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-10-01,JE-2026-0534,Credit Memo,Officers (Units 101 & 204),MGMT-202610,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-10-12,JE-2026-0535,Payment,Member Payments Batch,RCPT-202610,Undeposited Funds,4135.00,0.00,Monthly dues collected,Cleared
+2026-10-12,JE-2026-0535,Payment,Member Payments Batch,RCPT-202610,Member Assessments Receivable,0.00,4135.00,Monthly dues collected,Cleared
+2026-10-18,JE-2026-0536,Deposit,Batch Bank Deposit,DEP-202610,Operating Checking,4135.00,0.00,Grouped member dues deposit,Cleared
+2026-10-18,JE-2026-0536,Deposit,Batch Bank Deposit,DEP-202610,Undeposited Funds,0.00,4135.00,Grouped member dues deposit,Cleared
+2026-10-18,JE-2026-0537,Bill Payment,Harbor Water & Sewer,AUTO-W-202610,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-10-18,JE-2026-0537,Bill Payment,Harbor Water & Sewer,AUTO-W-202610,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-10-18,JE-2026-0538,Bill Payment,Sound Waste Removal,AUTO-T-202610,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-10-18,JE-2026-0538,Bill Payment,Sound Waste Removal,AUTO-T-202610,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-10-18,JE-2026-0539,Bill Payment,Sound Power Utility,AUTO-E-202610,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-10-18,JE-2026-0539,Bill Payment,Sound Power Utility,AUTO-E-202610,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-10-25,JE-2026-0540,Bill Payment,GreenLeaf Landscaping,CHK-202610,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-10-25,JE-2026-0540,Bill Payment,GreenLeaf Landscaping,CHK-202610,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-10-25,JE-2026-0541,Transfer,Reserve Fund Transfer,RTXF-202610,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-10-25,JE-2026-0541,Transfer,Reserve Fund Transfer,RTXF-202610,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-10-25,JE-2026-0542,Journal Entry,Reserve Equity Allocation,REQ-202610,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-10-25,JE-2026-0542,Journal Entry,Reserve Equity Allocation,REQ-202610,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-10-31,JE-2026-0543,Journal Entry,Insurance Amortization,AMZ-202610,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-10-31,JE-2026-0543,Journal Entry,Insurance Amortization,AMZ-202610,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-10-31,JE-2026-0544,Interest,SoundFirst Bank,INT-202610,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-10-31,JE-2026-0544,Interest,SoundFirst Bank,INT-202610,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared
+2026-11-01,JE-2026-0545,Invoice,All 12 Units,DUES-202611,Member Assessments Receivable,4620.00,0.00,Monthly assessments (Nov 2026),Cleared
+2026-11-01,JE-2026-0545,Invoice,All 12 Units,DUES-202611,Monthly HOA Member Dues,0.00,4620.00,Monthly assessments (Nov 2026),Cleared
+2026-11-01,JE-2026-0546,Credit Memo,Officers (Units 101 & 204),MGMT-202611,Management Fee Discounts,100.00,0.00,2 officer credits @ $50/mo,Cleared
+2026-11-01,JE-2026-0546,Credit Memo,Officers (Units 101 & 204),MGMT-202611,Member Assessments Receivable,0.00,100.00,2 officer credits @ $50/mo,Cleared
+2026-11-12,JE-2026-0547,Payment,Member Payments Batch,RCPT-202611,Undeposited Funds,4135.00,0.00,Monthly dues collected,Cleared
+2026-11-12,JE-2026-0547,Payment,Member Payments Batch,RCPT-202611,Member Assessments Receivable,0.00,4135.00,Monthly dues collected,Cleared
+2026-11-18,JE-2026-0548,Deposit,Batch Bank Deposit,DEP-202611,Operating Checking,4135.00,0.00,Grouped member dues deposit,Cleared
+2026-11-18,JE-2026-0548,Deposit,Batch Bank Deposit,DEP-202611,Undeposited Funds,0.00,4135.00,Grouped member dues deposit,Cleared
+2026-11-18,JE-2026-0549,Bill Payment,Harbor Water & Sewer,AUTO-W-202611,Water & Sewer,920.00,0.00,Monthly water & sewer,Cleared
+2026-11-18,JE-2026-0549,Bill Payment,Harbor Water & Sewer,AUTO-W-202611,Operating Checking,0.00,920.00,Monthly water & sewer,Cleared
+2026-11-18,JE-2026-0550,Bill Payment,Sound Waste Removal,AUTO-T-202611,Trash Collection,340.00,0.00,Monthly trash pickup,Cleared
+2026-11-18,JE-2026-0550,Bill Payment,Sound Waste Removal,AUTO-T-202611,Operating Checking,0.00,340.00,Monthly trash pickup,Cleared
+2026-11-18,JE-2026-0551,Bill Payment,Sound Power Utility,AUTO-E-202611,Common Area Electric,115.00,0.00,Hallway & exterior lighting,Cleared
+2026-11-18,JE-2026-0551,Bill Payment,Sound Power Utility,AUTO-E-202611,Operating Checking,0.00,115.00,Hallway & exterior lighting,Cleared
+2026-11-23,JE-2026-0559,Expense,David Morales (Board Reimbursement),REIMB-2026-11,Office Supplies & Reimbursements,94.75,0.00,LED bulbs ($52.50) + meeting postage ($42.25) — 2 receipts attached,Cleared
+2026-11-23,JE-2026-0559,Expense,David Morales (Board Reimbursement),REIMB-2026-11,Operating Checking,0.00,94.75,LED bulbs ($52.50) + meeting postage ($42.25) — 2 receipts attached,Cleared
+2026-11-25,JE-2026-0552,Bill Payment,GreenLeaf Landscaping,CHK-202611,Landscaping & Maintenance,380.00,0.00,Monthly grounds maintenance,Cleared
+2026-11-25,JE-2026-0552,Bill Payment,GreenLeaf Landscaping,CHK-202611,Operating Checking,0.00,380.00,Monthly grounds maintenance,Cleared
+2026-11-25,JE-2026-0553,Transfer,Reserve Fund Transfer,RTXF-202611,Reserve Fund Savings,300.00,0.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-11-25,JE-2026-0553,Transfer,Reserve Fund Transfer,RTXF-202611,Operating Checking,0.00,300.00,Monthly cash transfer to Reserve Savings,Cleared
+2026-11-25,JE-2026-0554,Journal Entry,Reserve Equity Allocation,REQ-202611,Transfers to Reserves,300.00,0.00,Budgeted reserve fund equity transfer,Cleared
+2026-11-25,JE-2026-0554,Journal Entry,Reserve Equity Allocation,REQ-202611,Capital Reserve Fund Balance,0.00,300.00,Budgeted reserve fund equity transfer,Cleared
+2026-11-28,JE-2026-0558,Bill,ClearFlow Gutter & Roof,BILL-GF-2026-11,Landscaping & Maintenance,1280.00,0.00,Fall gutter & roof cleaning (due 2026-12-15),Cleared
+2026-11-28,JE-2026-0558,Bill,ClearFlow Gutter & Roof,BILL-GF-2026-11,Accounts Payable,0.00,1280.00,Fall gutter & roof cleaning (due 2026-12-15),Cleared
+2026-11-30,JE-2026-0555,Journal Entry,Insurance Amortization,AMZ-202611,Insurance Expense,1200.00,0.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-11-30,JE-2026-0555,Journal Entry,Insurance Amortization,AMZ-202611,Prepaid Insurance,0.00,1200.00,Monthly 1/12 prepaid insurance amortization,Cleared
+2026-11-30,JE-2026-0556,Interest,SoundFirst Bank,INT-202611,Reserve Fund Savings,18.50,0.00,Monthly reserve savings interest,Cleared
+2026-11-30,JE-2026-0556,Interest,SoundFirst Bank,INT-202611,Reserve Interest Income,0.00,18.50,Monthly reserve savings interest,Cleared

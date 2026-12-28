@@ -1,0 +1,20 @@
+AccountName,AccountType,Debit,Credit,EndingBalance
+Operating Checking,Asset,225870.00,139915.25,85954.75
+Reserve Fund Savings,Asset,46469.50,0.00,46469.50
+Undeposited Funds,Asset,211670.00,211670.00,0.00
+Member Assessments Receivable,Asset,217140.00,216370.00,770.00
+Prepaid Insurance,Asset,43200.00,42000.00,1200.00
+Accounts Payable,Liability,0.00,1280.00,1280.00
+Operating Fund Balance,Equity,0.00,14200.00,14200.00
+Capital Reserve Fund Balance,Equity,0.00,45600.00,45600.00
+Monthly HOA Member Dues,Income,0.00,217140.00,217140.00
+Reserve Interest Income,Income,0.00,869.50,869.50
+Water & Sewer,Expense,43240.00,0.00,43240.00
+Trash Collection,Expense,15980.00,0.00,15980.00
+Common Area Electric,Expense,5405.00,0.00,5405.00
+Insurance Expense,Expense,42000.00,0.00,42000.00
+Landscaping & Maintenance,Expense,19140.00,0.00,19140.00
+Management Fee Discounts,Expense,4700.00,0.00,4700.00
+Office Supplies & Reimbursements,Expense,130.25,0.00,130.25
+Bank & Payment Fees,Expense,0.00,0.00,0.00
+Transfers to Reserves,Expense,14100.00,0.00,14100.00

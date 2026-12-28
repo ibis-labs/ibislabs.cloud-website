@@ -1,0 +1,13 @@
+Unit,OwnerName,MonthlyDues,MgmtDiscount,BalanceDue,Notes
+Unit 101,Owner 101,385.00,50.00,0.00,Treasurer discount
+Unit 102,Owner 102,385.00,0.00,0.00,Current
+Unit 103,Owner 103,385.00,0.00,0.00,Current
+Unit 104,Owner 104,385.00,0.00,0.00,Current
+Unit 201,Owner 201,385.00,0.00,0.00,Current
+Unit 202,Owner 202,385.00,0.00,0.00,Current
+Unit 203,Owner 203,385.00,0.00,0.00,Current
+Unit 204,Owner 204,385.00,50.00,0.00,Secretary discount
+Unit 301,Owner 301,385.00,0.00,0.00,Current
+Unit 302,Owner 302,385.00,0.00,770.00,60 days past due
+Unit 303,Owner 303,385.00,0.00,0.00,Current
+Unit 304,Owner 304,385.00,0.00,0.00,Current

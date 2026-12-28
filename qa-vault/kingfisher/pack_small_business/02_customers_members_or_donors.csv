@@ -1,0 +1,9 @@
+ClientName,Status,MonthlyRetainer,BalanceDue,Notes
+Northwind Roasters,Active,2500.00,0.00,Auto-pay ACH
+Salish Sea Kayak Co,Active,1800.00,0.00,Monthly UI sprint
+Olympic Bike Tours,Past Due 60+,0.00,1450.00,INV-2026-PAST unpaid
+Elliott Bay Bakery,Active,0.00,0.00,Project client
+Fremont Books,Active,0.00,0.00,Project client
+Ballard Florals,Active,0.00,0.00,Project client
+Rainier Roastery,Active,0.00,0.00,Seasonal
+Alki Surf Shop,Inactive,0.00,0.00,Completed 2024
