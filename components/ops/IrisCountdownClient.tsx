@@ -137,7 +137,7 @@ const REFERENCE_LINKS = [
   { label: 'Publication 5718 (A2A Specs)', url: 'https://www.irs.gov/forms-pubs/about-publication-5718' },
   { label: 'Publication 5719 (ATS Tests)', url: 'https://www.irs.gov/forms-pubs/about-publication-5719' },
   { label: 'Kingfisher Live App', url: 'https://kingfisher.ibislabs.cloud' },
-  { label: 'HOA-hub Live App', url: 'https://hoa-hub.cloud' },
+  { label: 'Heron HOA Live App', url: 'https://www.heronhoa.cloud' },
 ];
 
 const PROGRESS_WIDTH_CLASSES = [

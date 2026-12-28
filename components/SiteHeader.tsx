@@ -21,8 +21,8 @@ const PRIMARY_NAV: NavItem[] = [
     desc: "Digital Stewardship, Core Values & Software Lineup",
   },
   {
-    label: "HOA-hub.cloud",
-    href: "/hoa-hub",
+    label: "Heron HOA",
+    href: "/heron-hoa",
     desc: "Calm HOA Governance, WUCIOA Disclosures & WA Founding Beta",
     badge: "Beta",
   },
@@ -52,7 +52,7 @@ const PORTFOLIO_SHORTCUTS = [
 ];
 
 const LIVE_PLATFORMS = [
-  { label: "HOA-hub.cloud", href: "https://www.hoa-hub.cloud/", status: "Beta" },
+  { label: "Heron HOA", href: "https://www.heronhoa.cloud/", status: "Beta" },
   { label: "Kingfisher", href: "https://kingfisher.ibislabs.cloud", status: "Live" },
   { label: "Thoth's Notebook", href: "https://thoths-notebook.ibislabs.cloud", status: "Live" },
   { label: "Trainer Notebook Pro", href: "https://trainer-notebook-pro.ibislabs.cloud", status: "Live" },
@@ -200,14 +200,14 @@ export default function SiteHeader() {
                 Home
               </Link>
               <Link
-                href="/hoa-hub"
+                href="/heron-hoa"
                 className={`transition-colors ${
-                  pathname?.startsWith("/hoa-hub")
+                  pathname?.startsWith("/heron-hoa")
                     ? "text-cyber-cyan drop-shadow-[0_0_6px_rgba(31,170,254,0.7)]"
                     : "text-gray-300 hover:text-cyber-cyan"
                 }`}
               >
-                HOA-hub
+                Heron HOA
               </Link>
               <Link
                 href="/kingfisher"

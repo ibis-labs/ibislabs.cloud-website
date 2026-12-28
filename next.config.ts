@@ -2,6 +2,15 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  async redirects() {
+    return [
+      {
+        source: '/hoa-hub',
+        destination: '/heron-hoa',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

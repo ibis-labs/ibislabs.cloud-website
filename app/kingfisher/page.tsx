@@ -38,9 +38,9 @@ const KINGFISHER_FEATURES = [
     body: "Migrate off expensive legacy subscriptions with native QuickBooks Desktop (.xlsx, .iif, Multi-Year Trial Balance) and QuickBooks Online importers — plus a Guided Duplicate-Category Scanner & Merge tool.",
   },
   {
-    tag: "CPA & HOA-hub",
+    tag: "CPA & Heron HOA",
     title: "Time-Boxed CPA Access & KF-SIG Publishing",
-    body: "Grant your CPA or bookkeeper auto-expiring month-end or year-end review access, and publish SHA-256 signed Month-End Financial Packets and Proposed Budgets directly to HOA-hub.cloud.",
+    body: "Grant your CPA or bookkeeper auto-expiring month-end or year-end review access, and publish SHA-256 signed Month-End Financial Packets and Proposed Budgets directly to Heron HOA.",
   },
 ];
 
@@ -133,10 +133,10 @@ export default function KingfisherProductPage() {
             Book Walkthrough / Migration Help
           </a>
           <Link
-            href="/hoa-hub"
+            href="/heron-hoa"
             className="border border-gray-700 hover:border-cyber-cyan text-gray-200 hover:text-cyber-cyan px-5 py-3 rounded uppercase tracking-widest transition-colors"
           >
-            Explore HOA-hub Governance →
+            Explore Heron HOA Governance →
           </Link>
         </div>
       </header>
@@ -216,8 +216,8 @@ export default function KingfisherProductPage() {
             </h2>
             <p className="text-gray-300 text-sm leading-relaxed">
               Kingfisher is built around a straightforward, small-organization subscription — with guided QuickBooks Desktop &amp; Online migration support directly from Ibis Labs LLC and discounted bundling when paired with{" "}
-              <Link href="/hoa-hub" className="text-cyber-cyan hover:underline">
-                HOA-hub.cloud
+              <Link href="/heron-hoa" className="text-cyber-cyan hover:underline">
+                Heron HOA
               </Link>
               .
             </p>
@@ -245,8 +245,8 @@ export default function KingfisherProductPage() {
       <section className="w-full max-w-5xl border border-gray-800 bg-black/60 rounded-lg p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="flex items-center gap-4">
           <Image
-            src="/HOA-hub-icon-512x512.png"
-            alt="HOA-hub Great Blue Heron emblem"
+            src="/heron-hoa-icon-128.png"
+            alt="Heron HOA Great Blue Heron emblem"
             width={52}
             height={52}
             className="rounded-lg shrink-0"
@@ -256,15 +256,15 @@ export default function KingfisherProductPage() {
               Running an HOA or Condo Board?
             </p>
             <p className="text-sm text-gray-300 leading-relaxed">
-              Publish signed Month-End Financial Packets and Proposed Budgets directly from Kingfisher into <strong>HOA-hub.cloud</strong> for homeowners, Realtors, and escrow disclosures.
+              Publish signed Month-End Financial Packets and Proposed Budgets directly from Kingfisher into <strong>Heron HOA</strong> for homeowners, Realtors, and escrow disclosures.
             </p>
           </div>
         </div>
         <Link
-          href="/hoa-hub"
+          href="/heron-hoa"
           className="shrink-0 font-display text-xs border border-cyber-cyan bg-black hover:bg-cyber-cyan hover:text-black text-cyber-cyan px-5 py-2.5 rounded uppercase tracking-widest transition-colors"
         >
-          Explore HOA-hub.cloud →
+          Explore Heron HOA →
         </Link>
       </section>
     </main>

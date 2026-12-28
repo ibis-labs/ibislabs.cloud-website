@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Privacy Policy | Ibis Labs LLC",
   description:
-    "Privacy Policy for Ibis Labs LLC products including HOA-hub.cloud, Kingfisher, Trainer Notebook Pro, and Thoth's Notebook.",
+    "Privacy Policy for Ibis Labs LLC products including Heron HOA, Kingfisher, Trainer Notebook Pro, and Thoth's Notebook.",
   alternates: {
     canonical: "https://www.ibislabs.cloud/privacy",
   },
@@ -44,7 +44,7 @@ export default function PrivacyPolicy() {
             Introduction
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            Ibis Labs LLC is a boutique software company committed to the idea that the digital tools we provide should serve and protect you, the customer, and your data. This Privacy Policy applies to ibislabs.cloud and all products offered by Ibis Labs LLC, including HOA-hub.cloud, Kingfisher, Trainer Notebook Pro, and Thoth&apos;s Notebook. By using our services, you entrust us with your business and personal data, and we take that responsibility seriously.
+            Ibis Labs LLC is a boutique software company committed to the idea that the digital tools we provide should serve and protect you, the customer, and your data. This Privacy Policy applies to ibislabs.cloud and all products offered by Ibis Labs LLC, including Heron HOA (heronhoa.cloud), Kingfisher, Trainer Notebook Pro, and Thoth&apos;s Notebook. By using our services, you entrust us with your business and personal data, and we take that responsibility seriously.
           </p>
         </section>
 
@@ -71,7 +71,7 @@ export default function PrivacyPolicy() {
             <li className="flex gap-3">
               <span className="text-cyber-cyan mt-0.5 shrink-0">▹</span>
               <span>
-                <span className="text-white font-semibold">Electronic Signature &amp; Statutory Consent Attribution (HOA-hub.cloud &amp; Kingfisher):</span> When you affirmatively execute a legally binding electronic signature (such as an HH-SIG / KF-SIG cryptographic document seal, Power of Attorney acknowledgment, or statutory Electronic Notification Consent), the platform records your authenticated account identifier, UTC timestamp, SHA-256 document hash, IP address, and browser User-Agent string strictly as part of the association&apos;s or organization&apos;s immutable compliance and audit certificate under the U.S. ESIGN Act, UETA, and applicable state HOA statutes.
+                <span className="text-white font-semibold">Electronic Signature &amp; Statutory Consent Attribution (Heron HOA &amp; Kingfisher):</span> When you affirmatively execute a legally binding electronic signature (such as an HH-SIG / KF-SIG cryptographic document seal, Power of Attorney acknowledgment, or statutory Electronic Notification Consent), the platform records your authenticated account identifier, UTC timestamp, SHA-256 document hash, IP address, and browser User-Agent string strictly as part of the association&apos;s or organization&apos;s immutable compliance and audit certificate under the U.S. ESIGN Act, UETA, and applicable state HOA statutes.
               </span>
             </li>
             <li className="flex gap-3">
@@ -94,10 +94,10 @@ export default function PrivacyPolicy() {
 
         <section id="entity-workspaces" className="mb-10">
           <h2 className="text-cyber-cyan uppercase tracking-widest text-sm border-b border-gray-800 pb-2 mb-4">
-            Entity-Owned Governance &amp; Financial Workspaces (HOA-hub.cloud &amp; Kingfisher)
+            Entity-Owned Governance &amp; Financial Workspaces (Heron HOA &amp; Kingfisher)
           </h2>
           <p className="text-gray-300 text-sm leading-relaxed">
-            For HOA-hub.cloud and Kingfisher, community governance documents, accounting ledgers, budgets, meeting records, and official communications belong to the community association or organization as an ongoing legal entity and must remain accessible to authorized succeeding Boards, treasurers, and statutory records inspections. Accordingly, HOA-hub.cloud and Kingfisher utilize strict multi-tenant access controls, TLS encryption in transit, and Google Cloud AES-256 encryption at rest rather than single-user zero-knowledge keys. Temporary Professional and Prospective Buyer accounts (such as real estate agents, escrow officers, CPAs, and home shoppers) are restricted to time-boxed, read-only disclosure views and are strictly segregated from private homeowner directories, personal unit dossiers, voting, and community messaging.
+            For Heron HOA and Kingfisher, community governance documents, accounting ledgers, budgets, meeting records, and official communications belong to the community association or organization as an ongoing legal entity and must remain accessible to authorized succeeding Boards, treasurers, and statutory records inspections. Accordingly, Heron HOA and Kingfisher utilize strict multi-tenant access controls, TLS encryption in transit, and Google Cloud AES-256 encryption at rest rather than single-user zero-knowledge keys. Temporary Professional and Prospective Buyer accounts (such as real estate agents, escrow officers, CPAs, and home shoppers) are restricted to time-boxed, read-only disclosure views and are strictly segregated from private homeowner directories, personal unit dossiers, voting, and community messaging.
           </p>
         </section>
 
@@ -133,7 +133,7 @@ export default function PrivacyPolicy() {
             For individual personal accounts, your data is only maintained as long as your account is active, plus a 90-day grace period to allow for account restoration or in accordance with applicable state laws. You may request the deletion of your account and associated data at any time by contacting us directly.
           </p>
           <p className="text-gray-300 text-sm leading-relaxed">
-            For HOA-hub.cloud and Kingfisher organizational workspaces, community association governance records, financial packets, budgets, meeting minutes, electronic notice consents, and cryptographic e-signature audit ledgers are retained in secure archive storage for a minimum of five (5) to seven (7) years to support statutory HOA record-retention requirements (such as RCW 64.90.495 and applicable tax/audit laws). For HOA-hub and Kingfisher, permanent deletion requests for association-owned records must come from an authorized HOA representative or workspace owner, and we reserve the right to require signed confirmation for all HOA-hub data deletion requests.
+            For Heron HOA and Kingfisher organizational workspaces, community association governance records, financial packets, budgets, meeting minutes, electronic notice consents, and cryptographic e-signature audit ledgers are retained in secure archive storage for a minimum of five (5) to seven (7) years to support statutory HOA record-retention requirements (such as RCW 64.90.495 and applicable tax/audit laws). For Heron HOA and Kingfisher, permanent deletion requests for association-owned records must come from an authorized HOA representative or workspace owner, and we reserve the right to require signed confirmation for all Heron HOA data deletion requests.
           </p>
         </section>
 

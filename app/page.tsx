@@ -87,19 +87,19 @@ export default function Home() {
           </h3>
           <p className="text-gray-400 text-sm max-w-2xl mx-auto leading-relaxed">
             Top-tier professional platforms at a price point that makes sense — from the{" "}
-            <span className="text-white font-medium">Ibis Labs Operations Suite</span> (HOA-hub.cloud + Kingfisher) to zero-knowledge personal &amp; coaching workspaces.
+            <span className="text-white font-medium">Ibis Labs Operations Suite</span> (Heron HOA + Kingfisher) to zero-knowledge personal &amp; coaching workspaces.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Card 1: HOA-hub.cloud */}
+          {/* Card 1: Heron HOA */}
           <div className="group border border-cyber-cyan ring-1 ring-cyber-cyan/40 ring-offset-2 ring-offset-black bg-black/50 p-6 rounded hover:ring-2 hover:ring-cyber-cyan hover:shadow-[0_0_28px_rgba(0,255,255,0.35)] transition-all duration-200 flex flex-col justify-between">
             <div>
               <div className="flex justify-between items-start mb-4 gap-2">
-                <Link href="/hoa-hub" className="flex items-center gap-3">
-                  <Image src="/HOA-hub-icon-512x512.png" alt="HOA-hub Great Blue Heron logo" width={38} height={38} className="rounded" />
+                <Link href="/heron-hoa" className="flex items-center gap-3">
+                  <Image src="/heron-hoa-icon-128.png" alt="Heron HOA Great Blue Heron logo" width={38} height={38} className="rounded" />
                   <h4 className="text-lg sm:text-xl text-white group-hover:text-cyber-cyan transition-colors">
-                    HOA-hub.cloud
+                    Heron HOA
                   </h4>
                 </Link>
                 <span className="font-display text-[10px] uppercase tracking-wider border border-cyber-cyan text-cyber-cyan px-2 py-1 rounded shrink-0">
@@ -116,20 +116,20 @@ export default function Home() {
             <div className="mt-5 pt-3 border-t border-gray-800/80 flex flex-wrap items-center justify-between gap-2 text-xs font-display">
               <div className="flex items-center gap-2">
                 <Link
-                  href="/hoa-hub"
+                  href="/heron-hoa"
                   className="text-cyber-cyan border border-cyber-cyan/60 hover:bg-cyber-cyan hover:text-black px-2.5 py-1 rounded tracking-wider uppercase transition-colors"
                 >
                   Overview &amp; Pricing
                 </Link>
                 <a
-                  href="mailto:pete@ibislabs.cloud?subject=HOA-hub.cloud%20Demo%20Request&body=Hi%20Pete%2C%0A%0AI%27d%20like%20to%20schedule%20a%20walkthrough%20for%20HOA-hub.cloud.%0A%0A---%20Association%20%2F%20Contact%20Info%20---%0AName%3A%20%0AAssociation%20Name%20%26%20Unit%20Count%3A%20%0APhone%3A%20%0AEmail%3A%20%0A"
+                  href="mailto:pete@ibislabs.cloud?subject=Heron%20HOA%20Demo%20Request&body=Hi%20Pete%2C%0A%0AI%27d%20like%20to%20schedule%20a%20walkthrough%20for%20Heron%20HOA%20(www.heronhoa.cloud).%0A%0A---%20Association%20%2F%20Contact%20Info%20---%0AName%3A%20%0AAssociation%20Name%20%26%20Unit%20Count%3A%20%0APhone%3A%20%0AEmail%3A%20%0A"
                   className="text-gray-300 hover:text-cyber-cyan border border-gray-700 hover:border-cyber-cyan/60 px-2.5 py-1 rounded tracking-wider uppercase transition-colors"
                 >
                   Demo
                 </a>
               </div>
               <a
-                href="https://www.hoa-hub.cloud/"
+                href="https://www.heronhoa.cloud/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1 text-cyber-cyan hover:drop-shadow-[0_0_6px_rgba(0,255,255,0.9)] transition-all"
@@ -158,7 +158,7 @@ export default function Home() {
                 Lean, audit-ready double-entry accounting for HOAs, very small businesses, and nonprofits — all the accounting you need, and none of what you don&apos;t. Guided 12-month budget builder, bank statement reconciliation &amp; Audit Vault packets, board-ready PDFs, and native QuickBooks migration.
               </p>
               <div className="mt-3 border border-cyber-cyan/30 bg-cyber-cyan/5 rounded px-3 py-2 text-xs text-cyber-cyan leading-relaxed">
-                <span className="font-bold">Operations Suite Ready:</span> Use standalone or publish signed Month-End Financial Packets &amp; Proposed Budgets directly into HOA-hub.cloud.
+                <span className="font-bold">Operations Suite Ready:</span> Use standalone or publish signed Month-End Financial Packets &amp; Proposed Budgets directly into Heron HOA.
               </div>
             </div>
             <div className="mt-5 pt-3 border-t border-gray-800/80 flex flex-wrap items-center justify-between gap-2 text-xs font-display">
